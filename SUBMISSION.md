@@ -33,3 +33,9 @@ Must not sound AI-written. Write like a high-school student who built this in a 
 - Say what it does not do and what was not tested. Honest weak spots, like October's winner did.
 - Nothing about Samir that is not true: he is a USACO Bronze student; do not invent a backstory, users, quotes or results.
 - Plain ASCII punctuation.
+
+## Draft status (2026-12-20 evening) - NOT submitted; Samir submits himself
+Saved in the Devpost draft (id 1357732, "USACO Coach"): name, tagline B, About text (docs/devpost-about.md), 15 built-with tags,
+6 screenshots, track AI + Education, the AI-use answer, "No" to existing project.
+Still empty: video demo link (required), try-it-out links (repo, live site), thumbnail, the student/age checkbox (Samir's),
+the terms checkbox and Submit on the final page (Samir's).
