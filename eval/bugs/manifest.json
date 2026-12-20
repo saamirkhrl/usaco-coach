@@ -1,0 +1,322 @@
+[
+  {
+    "file": "tuned/lamp-switches__r-exclusive.py",
+    "problem": "lamp-switches",
+    "language": "python",
+    "label": "off_by_one",
+    "split": "tuned",
+    "note": "toggles l..r-1"
+  },
+  {
+    "file": "tuned/lamp-switches__zero-index.java",
+    "problem": "lamp-switches",
+    "language": "java",
+    "label": "crash",
+    "split": "tuned",
+    "note": "boolean array sized n indexed by lamp number 1..n"
+  },
+  {
+    "file": "tuned/longest-climb__non-strict.cpp",
+    "problem": "longest-climb",
+    "language": "cpp",
+    "label": "ties",
+    "split": "tuned",
+    "note": "uses >= instead of >"
+  },
+  {
+    "file": "tuned/longest-climb__no-final-max.py",
+    "problem": "longest-climb",
+    "language": "python",
+    "label": "edge_case",
+    "split": "tuned",
+    "note": "updates best only when a run breaks"
+  },
+  {
+    "file": "tuned/pair-budget__int-sum.java",
+    "problem": "pair-budget",
+    "language": "java",
+    "label": "overflow",
+    "split": "tuned",
+    "note": "int a+b compared to long B"
+  },
+  {
+    "file": "tuned/pair-budget__strict-less.py",
+    "problem": "pair-budget",
+    "language": "python",
+    "label": "ties",
+    "split": "tuned",
+    "note": "uses < instead of <="
+  },
+  {
+    "file": "tuned/race-podium__time-only.py",
+    "problem": "race-podium",
+    "language": "python",
+    "label": "ties",
+    "split": "tuned",
+    "note": "sorts by time only, ignores name ties"
+  },
+  {
+    "file": "tuned/race-podium__top-two.cpp",
+    "problem": "race-podium",
+    "language": "cpp",
+    "label": "off_by_one",
+    "split": "tuned",
+    "note": "prints only 2 names"
+  },
+  {
+    "file": "tuned/palindrome-fix__full-loop.py",
+    "problem": "palindrome-fix",
+    "language": "python",
+    "label": "other",
+    "split": "tuned",
+    "note": "counts mismatches over all i (no /2)"
+  },
+  {
+    "file": "tuned/palindrome-fix__skip-last-pair.java",
+    "problem": "palindrome-fix",
+    "language": "java",
+    "label": "off_by_one",
+    "split": "tuned",
+    "note": "loops i < n/2 - 1"
+  },
+  {
+    "file": "tuned/pencil-packs__floor-div.py",
+    "problem": "pencil-packs",
+    "language": "python",
+    "label": "off_by_one",
+    "split": "tuned",
+    "note": "uses n*k//p"
+  },
+  {
+    "file": "tuned/pencil-packs__int-mult.cpp",
+    "problem": "pencil-packs",
+    "language": "cpp",
+    "label": "overflow",
+    "split": "tuned",
+    "note": "int n,k,p and n*k computed in int"
+  },
+  {
+    "file": "tuned/lonely-cows__no-bounds.java",
+    "problem": "lonely-cows",
+    "language": "java",
+    "label": "crash",
+    "split": "tuned",
+    "note": "reads neighbors without bounds checks"
+  },
+  {
+    "file": "tuned/lonely-cows__diagonals.py",
+    "problem": "lonely-cows",
+    "language": "python",
+    "label": "misread",
+    "split": "tuned",
+    "note": "also checks the 4 diagonal neighbors"
+  },
+  {
+    "file": "tuned/clerk-queue__no-sort.py",
+    "problem": "clerk-queue",
+    "language": "python",
+    "label": "misread",
+    "split": "tuned",
+    "note": "serves in input order"
+  },
+  {
+    "file": "tuned/clerk-queue__quadratic.py",
+    "problem": "clerk-queue",
+    "language": "python",
+    "label": "too_slow",
+    "split": "tuned",
+    "note": "O(N^2) min + list.remove each step"
+  },
+  {
+    "file": "correct/lamp-switches.cpp",
+    "problem": "lamp-switches",
+    "language": "cpp",
+    "label": "none",
+    "split": "correct",
+    "note": "correct control"
+  },
+  {
+    "file": "correct/longest-climb.java",
+    "problem": "longest-climb",
+    "language": "java",
+    "label": "none",
+    "split": "correct",
+    "note": "correct control"
+  },
+  {
+    "file": "correct/pair-budget.cpp",
+    "problem": "pair-budget",
+    "language": "cpp",
+    "label": "none",
+    "split": "correct",
+    "note": "correct control"
+  },
+  {
+    "file": "correct/race-podium.java",
+    "problem": "race-podium",
+    "language": "java",
+    "label": "none",
+    "split": "correct",
+    "note": "correct control"
+  },
+  {
+    "file": "correct/palindrome-fix.cpp",
+    "problem": "palindrome-fix",
+    "language": "cpp",
+    "label": "none",
+    "split": "correct",
+    "note": "correct control"
+  },
+  {
+    "file": "correct/pencil-packs.java",
+    "problem": "pencil-packs",
+    "language": "java",
+    "label": "none",
+    "split": "correct",
+    "note": "correct control"
+  },
+  {
+    "file": "correct/lonely-cows.cpp",
+    "problem": "lonely-cows",
+    "language": "cpp",
+    "label": "none",
+    "split": "correct",
+    "note": "correct control"
+  },
+  {
+    "file": "correct/clerk-queue.java",
+    "problem": "clerk-queue",
+    "language": "java",
+    "label": "none",
+    "split": "correct",
+    "note": "correct control"
+  },
+  {
+    "file": "heldout/lamp-switches__set-on.py",
+    "problem": "lamp-switches",
+    "language": "python",
+    "label": "misread",
+    "split": "heldout",
+    "note": "sets lamps on instead of toggling"
+  },
+  {
+    "file": "heldout/lamp-switches__m-minus-one.cpp",
+    "problem": "lamp-switches",
+    "language": "cpp",
+    "label": "off_by_one",
+    "split": "heldout",
+    "note": "operation loop runs M-1 times"
+  },
+  {
+    "file": "heldout/longest-climb__start-zero.java",
+    "problem": "longest-climb",
+    "language": "java",
+    "label": "wrong_init",
+    "split": "heldout",
+    "note": "streak counter starts at 0 so the first streak is one short"
+  },
+  {
+    "file": "heldout/longest-climb__read-h1.py",
+    "problem": "longest-climb",
+    "language": "python",
+    "label": "crash",
+    "split": "heldout",
+    "note": "reads h[1] first, crashes when N=1"
+  },
+  {
+    "file": "heldout/pair-budget__ordered.cpp",
+    "problem": "pair-budget",
+    "language": "cpp",
+    "label": "misread",
+    "split": "heldout",
+    "note": "counts ordered pairs, every set twice"
+  },
+  {
+    "file": "heldout/pair-budget__include-self.java",
+    "problem": "pair-budget",
+    "language": "java",
+    "label": "misread",
+    "split": "heldout",
+    "note": "includes i==j pairs"
+  },
+  {
+    "file": "heldout/race-podium__descending.py",
+    "problem": "race-podium",
+    "language": "python",
+    "label": "misread",
+    "split": "heldout",
+    "note": "sorts descending, prints the slowest three"
+  },
+  {
+    "file": "heldout/race-podium__tie-reverse.java",
+    "problem": "race-podium",
+    "language": "java",
+    "label": "ties",
+    "split": "heldout",
+    "note": "ties broken by reverse alphabetical order"
+  },
+  {
+    "file": "heldout/palindrome-fix__loop-le.cpp",
+    "problem": "palindrome-fix",
+    "language": "cpp",
+    "label": "off_by_one",
+    "split": "heldout",
+    "note": "loop runs i <= n/2, middle pair counted twice for even n"
+  },
+  {
+    "file": "heldout/palindrome-fix__n-minus-matches.py",
+    "problem": "palindrome-fix",
+    "language": "python",
+    "label": "misread",
+    "split": "heldout",
+    "note": "prints n minus matching pairs"
+  },
+  {
+    "file": "heldout/pencil-packs__always-plus-one.java",
+    "problem": "pencil-packs",
+    "language": "java",
+    "label": "off_by_one",
+    "split": "heldout",
+    "note": "n*k/p + 1 even when it divides exactly"
+  },
+  {
+    "file": "heldout/pencil-packs__float-ceil.py",
+    "problem": "pencil-packs",
+    "language": "python",
+    "label": "overflow",
+    "split": "heldout",
+    "note": "float division and ceil loses precision on big values"
+  },
+  {
+    "file": "heldout/lonely-cows__swap-rc.cpp",
+    "problem": "lonely-cows",
+    "language": "cpp",
+    "label": "misread",
+    "split": "heldout",
+    "note": "bounds check uses R and C swapped"
+  },
+  {
+    "file": "heldout/lonely-cows__at-most-one.java",
+    "problem": "lonely-cows",
+    "language": "java",
+    "label": "misread",
+    "split": "heldout",
+    "note": "counts cows with at most one neighbor"
+  },
+  {
+    "file": "heldout/clerk-queue__ignore-queue.py",
+    "problem": "clerk-queue",
+    "language": "python",
+    "label": "misread",
+    "split": "heldout",
+    "note": "answer is max(a+d), ignores the queue"
+  },
+  {
+    "file": "heldout/clerk-queue__int-time.java",
+    "problem": "clerk-queue",
+    "language": "java",
+    "label": "overflow",
+    "split": "heldout",
+    "note": "finish time kept in an int"
+  }
+]

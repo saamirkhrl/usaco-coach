@@ -1,0 +1,6 @@
+Here's how it found that. My code runs in a locked sandbox with no internet. Every problem also has a correct solution, checked against a second one written a different way. The judge runs both on small random inputs and on the real tests, and compares the answers. When they disagree, it keeps cutting that input down, as long as my code still fails. No AI is involved in any of that. It's just code running.
+The AI comes in after. Claude Haiku reads the failing run and writes three hints. A nudge. The first steps. And the full answer, only if I ask for it. It writes the words. It never decides if my code is right.
+Int to long long. Submit. Accepted.
+It also keeps track of the mistakes I make the most.
+To test it, it got solutions with planted bugs it had never seen, mixed in with correct ones. Here's how it did.
+USACO Coach.

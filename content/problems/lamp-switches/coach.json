@@ -1,0 +1,9 @@
+{
+  "nudge": "Think about what happens to one single lamp when it gets flipped several times. Does the order of the flips matter, or only how many there are?",
+  "steps": [
+    "Make a list with one slot per lamp, all starting as off (for example 0 means off, 1 means on).",
+    "Read the operations one at a time, and for each one go through lamps l to r and flip each slot.",
+    "After the last operation, think about what you need to count in your list to get the answer."
+  ],
+  "explanation": "Each operation flips every lamp in a range, so the simplest plan is to keep an array of lamp states and flip every lamp in the range for each operation. With N and M at most 1000 that is at most about a million flips, which is fast. At the end count the lamps that are on. A second way to see it: a lamp is on exactly when it was flipped an odd number of times, so you could also count, for each lamp, how many operations cover it. Both give the same answer, and no big numbers are involved here."
+}

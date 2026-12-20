@@ -1,0 +1,9 @@
+{
+  "nudge": "Look at the diary one day at a time and ask: does today continue the climb from yesterday, or does a new climb start here?",
+  "steps": [
+    "Keep a variable for the length of the climb that ends at the current day. It starts at 1 on the first day.",
+    "For each next day, compare it with the day before. Decide what happens to your current length if it is higher, and what happens if it is not.",
+    "Also keep a second variable for the best length you have seen so far, and update it as you go."
+  ],
+  "explanation": "Walk through the heights once from left to right while tracking the length of the current climb. If today is strictly higher than yesterday, the climb grows by one; otherwise a new climb starts and the length resets to 1. After every day, update the best length seen so far. Equal heights must reset the climb, which is the classic trap. Start with a length of 1 so that a diary with a single day (or all equal days) answers 1. This is a single pass, so it is fast even for 100000 days, and heights up to 10^9 fit in a 32-bit int."
+}

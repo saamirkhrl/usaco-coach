@@ -1,0 +1,797 @@
+[
+ {
+  "word": "Here's",
+  "start": 0.084,
+  "end": 0.324
+ },
+ {
+  "word": "how",
+  "start": 0.364,
+  "end": 0.404
+ },
+ {
+  "word": "it",
+  "start": 0.484,
+  "end": 0.564
+ },
+ {
+  "word": "found",
+  "start": 0.644,
+  "end": 0.884
+ },
+ {
+  "word": "that.",
+  "start": 1.004,
+  "end": 1.364
+ },
+ {
+  "word": "My",
+  "start": 1.604,
+  "end": 1.764
+ },
+ {
+  "word": "code",
+  "start": 1.884,
+  "end": 2.004
+ },
+ {
+  "word": "runs",
+  "start": 2.084,
+  "end": 2.324
+ },
+ {
+  "word": "in",
+  "start": 2.404,
+  "end": 2.484
+ },
+ {
+  "word": "a",
+  "start": 2.564,
+  "end": 2.644
+ },
+ {
+  "word": "locked",
+  "start": 2.724,
+  "end": 2.964
+ },
+ {
+  "word": "sandbox",
+  "start": 3.044,
+  "end": 3.604
+ },
+ {
+  "word": "with",
+  "start": 3.684,
+  "end": 3.764
+ },
+ {
+  "word": "no",
+  "start": 3.924,
+  "end": 4.084
+ },
+ {
+  "word": "internet.",
+  "start": 4.164,
+  "end": 4.804
+ },
+ {
+  "word": "Every",
+  "start": 5.044,
+  "end": 5.204
+ },
+ {
+  "word": "problem",
+  "start": 5.284,
+  "end": 5.684
+ },
+ {
+  "word": "also",
+  "start": 5.764,
+  "end": 6.004
+ },
+ {
+  "word": "has",
+  "start": 6.084,
+  "end": 6.164
+ },
+ {
+  "word": "a",
+  "start": 6.244,
+  "end": 6.284
+ },
+ {
+  "word": "correct",
+  "start": 6.324,
+  "end": 6.644
+ },
+ {
+  "word": "solution,",
+  "start": 6.724,
+  "end": 7.324
+ },
+ {
+  "word": "checked",
+  "start": 7.444,
+  "end": 7.604
+ },
+ {
+  "word": "against",
+  "start": 7.684,
+  "end": 7.924
+ },
+ {
+  "word": "a",
+  "start": 8.004,
+  "end": 8.084
+ },
+ {
+  "word": "second",
+  "start": 8.244,
+  "end": 8.404
+ },
+ {
+  "word": "one",
+  "start": 8.484,
+  "end": 8.644
+ },
+ {
+  "word": "written",
+  "start": 8.724,
+  "end": 8.964
+ },
+ {
+  "word": "a",
+  "start": 9.044,
+  "end": 9.124
+ },
+ {
+  "word": "different",
+  "start": 9.284,
+  "end": 9.444
+ },
+ {
+  "word": "way.",
+  "start": 9.524,
+  "end": 9.924
+ },
+ {
+  "word": "The",
+  "start": 10.164,
+  "end": 10.244
+ },
+ {
+  "word": "judge",
+  "start": 10.324,
+  "end": 10.564
+ },
+ {
+  "word": "runs",
+  "start": 10.724,
+  "end": 10.884
+ },
+ {
+  "word": "both",
+  "start": 11.004,
+  "end": 11.124
+ },
+ {
+  "word": "on",
+  "start": 11.204,
+  "end": 11.284
+ },
+ {
+  "word": "small",
+  "start": 11.364,
+  "end": 11.604
+ },
+ {
+  "word": "random",
+  "start": 11.684,
+  "end": 12.004
+ },
+ {
+  "word": "inputs",
+  "start": 12.084,
+  "end": 12.484
+ },
+ {
+  "word": "and",
+  "start": 12.644,
+  "end": 12.804
+ },
+ {
+  "word": "on",
+  "start": 12.884,
+  "end": 12.964
+ },
+ {
+  "word": "the",
+  "start": 13.044,
+  "end": 13.124
+ },
+ {
+  "word": "real",
+  "start": 13.244,
+  "end": 13.364
+ },
+ {
+  "word": "tests,",
+  "start": 13.444,
+  "end": 13.964
+ },
+ {
+  "word": "and",
+  "start": 14.004,
+  "end": 14.164
+ },
+ {
+  "word": "compares",
+  "start": 14.244,
+  "end": 14.564
+ },
+ {
+  "word": "the",
+  "start": 14.604,
+  "end": 14.644
+ },
+ {
+  "word": "answers.",
+  "start": 14.724,
+  "end": 15.564
+ },
+ {
+  "word": "When",
+  "start": 15.604,
+  "end": 15.684
+ },
+ {
+  "word": "they",
+  "start": 15.724,
+  "end": 15.764
+ },
+ {
+  "word": "disagree,",
+  "start": 15.844,
+  "end": 16.617
+ },
+ {
+  "word": "it",
+  "start": 16.671,
+  "end": 16.724
+ },
+ {
+  "word": "keeps",
+  "start": 16.804,
+  "end": 17.044
+ },
+ {
+  "word": "cutting",
+  "start": 17.124,
+  "end": 17.284
+ },
+ {
+  "word": "that",
+  "start": 17.364,
+  "end": 17.444
+ },
+ {
+  "word": "input",
+  "start": 17.524,
+  "end": 17.844
+ },
+ {
+  "word": "down,",
+  "start": 17.924,
+  "end": 18.377
+ },
+ {
+  "word": "as",
+  "start": 18.431,
+  "end": 18.484
+ },
+ {
+  "word": "long",
+  "start": 18.564,
+  "end": 18.724
+ },
+ {
+  "word": "as",
+  "start": 18.764,
+  "end": 18.804
+ },
+ {
+  "word": "my",
+  "start": 18.884,
+  "end": 19.044
+ },
+ {
+  "word": "code",
+  "start": 19.164,
+  "end": 19.284
+ },
+ {
+  "word": "still",
+  "start": 19.364,
+  "end": 19.604
+ },
+ {
+  "word": "fails.",
+  "start": 19.684,
+  "end": 20.484
+ },
+ {
+  "word": "No",
+  "start": 20.564,
+  "end": 20.724
+ },
+ {
+  "word": "AI",
+  "start": 20.884,
+  "end": 21.124
+ },
+ {
+  "word": "is",
+  "start": 21.164,
+  "end": 21.204
+ },
+ {
+  "word": "involved",
+  "start": 21.284,
+  "end": 21.684
+ },
+ {
+  "word": "in",
+  "start": 21.804,
+  "end": 21.924
+ },
+ {
+  "word": "any",
+  "start": 22.004,
+  "end": 22.164
+ },
+ {
+  "word": "of",
+  "start": 22.244,
+  "end": 22.324
+ },
+ {
+  "word": "that.",
+  "start": 22.404,
+  "end": 22.844
+ },
+ {
+  "word": "It's",
+  "start": 22.884,
+  "end": 23.044
+ },
+ {
+  "word": "just",
+  "start": 23.124,
+  "end": 23.284
+ },
+ {
+  "word": "code",
+  "start": 23.404,
+  "end": 23.524
+ },
+ {
+  "word": "running.",
+  "start": 23.604,
+  "end": 24.284
+ },
+ {
+  "word": "The",
+  "start": 24.324,
+  "end": 24.404
+ },
+ {
+  "word": "AI",
+  "start": 24.484,
+  "end": 24.884
+ },
+ {
+  "word": "comes",
+  "start": 25.004,
+  "end": 25.124
+ },
+ {
+  "word": "in",
+  "start": 25.204,
+  "end": 25.284
+ },
+ {
+  "word": "after.",
+  "start": 25.444,
+  "end": 26.204
+ },
+ {
+  "word": "Claude",
+  "start": 26.244,
+  "end": 26.484
+ },
+ {
+  "word": "Haiku",
+  "start": 26.524,
+  "end": 26.964
+ },
+ {
+  "word": "reads",
+  "start": 27.084,
+  "end": 27.204
+ },
+ {
+  "word": "the",
+  "start": 27.284,
+  "end": 27.364
+ },
+ {
+  "word": "failing",
+  "start": 27.444,
+  "end": 27.684
+ },
+ {
+  "word": "run",
+  "start": 27.764,
+  "end": 28.004
+ },
+ {
+  "word": "and",
+  "start": 28.084,
+  "end": 28.164
+ },
+ {
+  "word": "writes",
+  "start": 28.324,
+  "end": 28.484
+ },
+ {
+  "word": "three",
+  "start": 28.604,
+  "end": 28.724
+ },
+ {
+  "word": "hints.",
+  "start": 28.804,
+  "end": 29.524
+ },
+ {
+  "word": "A",
+  "start": 29.564,
+  "end": 29.604
+ },
+ {
+  "word": "nudge.",
+  "start": 29.684,
+  "end": 30.404
+ },
+ {
+  "word": "The",
+  "start": 30.444,
+  "end": 30.484
+ },
+ {
+  "word": "first",
+  "start": 30.564,
+  "end": 30.804
+ },
+ {
+  "word": "steps.",
+  "start": 31.044,
+  "end": 31.604
+ },
+ {
+  "word": "And",
+  "start": 31.764,
+  "end": 31.924
+ },
+ {
+  "word": "the",
+  "start": 32.004,
+  "end": 32.084
+ },
+ {
+  "word": "full",
+  "start": 32.164,
+  "end": 32.404
+ },
+ {
+  "word": "answer,",
+  "start": 32.484,
+  "end": 33.044
+ },
+ {
+  "word": "only",
+  "start": 33.124,
+  "end": 33.364
+ },
+ {
+  "word": "if",
+  "start": 33.404,
+  "end": 33.444
+ },
+ {
+  "word": "I",
+  "start": 33.524,
+  "end": 33.604
+ },
+ {
+  "word": "ask",
+  "start": 33.724,
+  "end": 33.844
+ },
+ {
+  "word": "for",
+  "start": 33.924,
+  "end": 34.004
+ },
+ {
+  "word": "it.",
+  "start": 34.084,
+  "end": 34.564
+ },
+ {
+  "word": "It",
+  "start": 34.644,
+  "end": 34.724
+ },
+ {
+  "word": "writes",
+  "start": 34.804,
+  "end": 35.124
+ },
+ {
+  "word": "the",
+  "start": 35.164,
+  "end": 35.204
+ },
+ {
+  "word": "words.",
+  "start": 35.284,
+  "end": 36.004
+ },
+ {
+  "word": "It",
+  "start": 36.044,
+  "end": 36.084
+ },
+ {
+  "word": "never",
+  "start": 36.244,
+  "end": 36.484
+ },
+ {
+  "word": "decides",
+  "start": 36.604,
+  "end": 36.884
+ },
+ {
+  "word": "if",
+  "start": 36.964,
+  "end": 37.044
+ },
+ {
+  "word": "my",
+  "start": 37.124,
+  "end": 37.204
+ },
+ {
+  "word": "code",
+  "start": 37.284,
+  "end": 37.364
+ },
+ {
+  "word": "is",
+  "start": 37.444,
+  "end": 37.524
+ },
+ {
+  "word": "right.",
+  "start": 37.604,
+  "end": 38.124
+ },
+ {
+  "word": "Int",
+  "start": 38.404,
+  "end": 38.644
+ },
+ {
+  "word": "to",
+  "start": 38.724,
+  "end": 38.804
+ },
+ {
+  "word": "long",
+  "start": 38.884,
+  "end": 39.124
+ },
+ {
+  "word": "long.",
+  "start": 39.204,
+  "end": 39.764
+ },
+ {
+  "word": "Submit.",
+  "start": 40.004,
+  "end": 40.484
+ },
+ {
+  "word": "Accepted.",
+  "start": 40.884,
+  "end": 41.684
+ },
+ {
+  "word": "It",
+  "start": 41.924,
+  "end": 42.004
+ },
+ {
+  "word": "also",
+  "start": 42.084,
+  "end": 42.244
+ },
+ {
+  "word": "keeps",
+  "start": 42.324,
+  "end": 42.484
+ },
+ {
+  "word": "track",
+  "start": 42.564,
+  "end": 42.804
+ },
+ {
+  "word": "of",
+  "start": 42.844,
+  "end": 42.884
+ },
+ {
+  "word": "the",
+  "start": 42.924,
+  "end": 42.964
+ },
+ {
+  "word": "mistakes",
+  "start": 43.124,
+  "end": 43.444
+ },
+ {
+  "word": "I",
+  "start": 43.484,
+  "end": 43.524
+ },
+ {
+  "word": "make",
+  "start": 43.604,
+  "end": 43.764
+ },
+ {
+  "word": "the",
+  "start": 43.804,
+  "end": 43.844
+ },
+ {
+  "word": "most.",
+  "start": 43.924,
+  "end": 44.644
+ },
+ {
+  "word": "To",
+  "start": 44.724,
+  "end": 44.804
+ },
+ {
+  "word": "test",
+  "start": 44.924,
+  "end": 45.044
+ },
+ {
+  "word": "it,",
+  "start": 45.124,
+  "end": 45.364
+ },
+ {
+  "word": "it",
+  "start": 45.444,
+  "end": 45.524
+ },
+ {
+  "word": "got",
+  "start": 45.604,
+  "end": 45.684
+ },
+ {
+  "word": "solutions",
+  "start": 45.724,
+  "end": 46.164
+ },
+ {
+  "word": "with",
+  "start": 46.244,
+  "end": 46.324
+ },
+ {
+  "word": "planted",
+  "start": 46.404,
+  "end": 46.724
+ },
+ {
+  "word": "bugs",
+  "start": 46.804,
+  "end": 47.044
+ },
+ {
+  "word": "it",
+  "start": 47.084,
+  "end": 47.124
+ },
+ {
+  "word": "had",
+  "start": 47.204,
+  "end": 47.364
+ },
+ {
+  "word": "never",
+  "start": 47.444,
+  "end": 47.684
+ },
+ {
+  "word": "seen,",
+  "start": 47.844,
+  "end": 48.164
+ },
+ {
+  "word": "mixed",
+  "start": 48.244,
+  "end": 48.484
+ },
+ {
+  "word": "in",
+  "start": 48.564,
+  "end": 48.644
+ },
+ {
+  "word": "with",
+  "start": 48.724,
+  "end": 48.804
+ },
+ {
+  "word": "correct",
+  "start": 48.884,
+  "end": 49.124
+ },
+ {
+  "word": "ones.",
+  "start": 49.204,
+  "end": 49.644
+ },
+ {
+  "word": "Here's",
+  "start": 49.844,
+  "end": 50.084
+ },
+ {
+  "word": "how",
+  "start": 50.124,
+  "end": 50.164
+ },
+ {
+  "word": "it",
+  "start": 50.244,
+  "end": 50.324
+ },
+ {
+  "word": "did.",
+  "start": 50.404,
+  "end": 50.644
+ },
+ {
+  "word": "USACO",
+  "start": 51.204,
+  "end": 52.564
+ },
+ {
+  "word": "Coach.",
+  "start": 52.804,
+  "end": 53.524
+ }
+]

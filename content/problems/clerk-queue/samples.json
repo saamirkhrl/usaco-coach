@@ -1,0 +1,12 @@
+[
+  {
+    "input": "3\n5 2\n0 4\n3 3\n",
+    "output": "9\n",
+    "explanation": "Sorted by arrival: (0,4) ends at 4, then (3,3) starts at 4 and ends at 7, then (5,2) starts at 7 and ends at 9."
+  },
+  {
+    "input": "2\n0 1\n10 2\n",
+    "output": "12\n",
+    "explanation": "The first customer ends at minute 1. The clerk is idle until minute 10, then serves the second customer until minute 12."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "input": "7\n2 4 6 6 7 9 10\n",
+    "output": "4\n",
+    "explanation": "The days 6, 7, 9, 10 are strictly increasing and make a streak of 4. The streak 2, 4, 6 is only 3 long."
+  },
+  {
+    "input": "3\n5 5 5\n",
+    "output": "1\n",
+    "explanation": "No day is higher than the one before, so the best streak is a single day."
+  }
+]

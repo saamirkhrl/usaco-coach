@@ -1,0 +1,12 @@
+{
+  "id": "longest-climb",
+  "title": "Longest Climb",
+  "topic": "ad hoc",
+  "difficulty": 1,
+  "lessonId": "edge-cases",
+  "order": 2,
+  "timeLimitMs": 2000,
+  "memoryLimitMb": 256,
+  "inputFormat": "Line 1: one integer `N` (1 <= N <= 100000).\nLine 2: N integers `h_1 ... h_N` (1 <= h_i <= 1000000000), the heights in day order.",
+  "outputFormat": "One integer: the length of the longest run of consecutive days in which every day is strictly higher than the day before."
+}

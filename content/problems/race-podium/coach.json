@@ -1,0 +1,9 @@
+{
+  "nudge": "Each runner is really a pair of things that must travel together. What order would put the podium runners at the front of a list?",
+  "steps": [
+    "Store every runner as a pair (time, name) so the two values stay together.",
+    "Think about how to sort so that smaller times come first, and when times are equal, smaller names come first.",
+    "After sorting, look at which positions of the list hold the podium and print their names."
+  ],
+  "explanation": "Put each runner into a list as a pair of finish time and name, then sort the list. If the time is the first part of the pair and the name is the second, the normal sorting order already does what we want: smaller times first and, on a tie, names in alphabetical order. After sorting, the first three entries are the podium, so print their names in order. Do not forget that the output is names, not times. With at most 1000 runners any normal sort is fast enough."
+}

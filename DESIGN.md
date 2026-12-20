@@ -15,7 +15,7 @@ A mix of Khan Academy and LeetCode for USACO Bronze beginners.
 ## Why it can win (keep these true)
 October winners kept the AI away from facts. Same here:
 - Verdicts and counterexamples come from REAL code runs, never from the model.
-- Each library problem ships a hand-checked reference solution, a brute force, an input generator
+- Each library problem ships a reference solution (cross-checked against a brute force), a brute force, an input generator
   and an input validator. The counterexample is found by stress testing and then shrunk.
 - The model only writes words (hints, explanations, bug-habit label), grounded in the failing run.
 - Model output is untrusted: schema-validated, hint levels 1-2 are screened so they contain no full solution.
@@ -29,7 +29,7 @@ October winners kept the AI away from facts. Same here:
 - frontend: Vite + React + TypeScript + Tailwind, Monaco editor. Folder `web/`. Port 5173, proxies /api to 8787.
 - LLM: Anthropic API through one small provider interface. Key from `ANTHROPIC_API_KEY` in `.env` (gitignored).
   The key is NOT available yet: there must be a deterministic fake provider so everything runs and tests pass
-  without a key. Model id configurable, default `claude-sonnet-5-5`.
+  without a key. Haiku only: `claude-haiku-5-5` (user rule).
 - One command starts both: `./dev.sh`.
 
 ## API contract (frontend and backend both build to this; JSON, camelCase)

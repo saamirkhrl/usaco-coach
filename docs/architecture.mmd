@@ -1,0 +1,11 @@
+flowchart LR
+    B["Browser: React, Monaco editor"] -->|"code + language"| A["FastAPI server"]
+    A --> J["Judge"]
+    P[("Problem pack: reference solution, brute force, input generator, validator, hidden tests")] --> J
+    J -->|"compile, run hidden tests, stress search, shrink"| S["Docker sandbox: no network, read-only, CPU/mem/time limits"]
+    S -->|"real outputs"| J
+    J -->|"verdict + smallest breaking input"| A
+    A -->|"failing run only"| H["Claude Haiku: hint text + bug-habit label"]
+    H -->|"checked: JSON schema, leak screen, label needs a quoted line of your code"| A
+    A --> D[("SQLite: submissions, hints, progress")]
+    A -->|"verdict, input, expected vs actual, hint ladder"| B

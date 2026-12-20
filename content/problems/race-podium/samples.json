@@ -1,0 +1,12 @@
+[
+  {
+    "input": "5\nmoo 30\nbess 25\ndaisy 30\nclover 40\nabby 28\n",
+    "output": "bess\nabby\ndaisy\n",
+    "explanation": "bess (25) and abby (28) are the two fastest. Then moo and daisy both ran 30, and daisy comes first in the alphabet."
+  },
+  {
+    "input": "3\nzed 5\namy 5\nbob 5\n",
+    "output": "amy\nbob\nzed\n",
+    "explanation": "Everyone has the same time, so the alphabet decides the whole podium."
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "id": "lonely-cows",
+  "title": "Lonely Cows",
+  "topic": "ad hoc",
+  "difficulty": 2,
+  "lessonId": "complete-search",
+  "order": 7,
+  "timeLimitMs": 2000,
+  "memoryLimitMb": 256,
+  "inputFormat": "Line 1: two integers `R C` (1 <= R, C <= 100).\nNext R lines: a row of exactly C characters, each `.` (empty) or `C` (a cow).",
+  "outputFormat": "One integer: the number of lonely cows."
+}

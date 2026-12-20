@@ -1,0 +1,12 @@
+{
+  "id": "clerk-queue",
+  "title": "Clerk Queue",
+  "topic": "simulation",
+  "difficulty": 3,
+  "lessonId": "simulation",
+  "order": 8,
+  "timeLimitMs": 2000,
+  "memoryLimitMb": 256,
+  "inputFormat": "Line 1: one integer `N` (1 <= N <= 100000).\nNext N lines: two integers `a d` (0 <= a <= 1000000000, 1 <= d <= 100000), the arrival minute and the service time of one customer. The lines are NOT sorted.",
+  "outputFormat": "One integer: the minute at which the last customer finishes. This can exceed 32 bits, so use 64-bit integers."
+}

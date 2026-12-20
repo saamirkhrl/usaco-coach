@@ -1,0 +1,9 @@
+{
+  "nudge": "A letter only has to match its mirror partner on the other side. How many separate pairs like that are there, and does the middle letter of an odd word need a partner?",
+  "steps": [
+    "Write down which position is the mirror of position i in a word of length n (the first letter pairs with the last one).",
+    "Decide which positions you need to look at so that you check each mirror pair exactly once, not twice.",
+    "Count the pairs whose two letters are different. Think about what one change can do to such a pair."
+  ],
+  "explanation": "Each letter in the first half of the word must equal its mirror letter in the second half. For every pair that already matches you need nothing; for every pair that differs, changing just one of the two letters fixes the pair, and one change can never fix two pairs. So the answer is the number of mismatching pairs. Only loop over the first half (positions 0 up to length/2 rounded down); the middle letter of an odd word pairs with itself. If you loop over the whole word you count every mismatch twice, which is a common mistake."
+}

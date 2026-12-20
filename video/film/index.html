@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>USACO Coach demo film</title>
+<style>
+@font-face{font-family:"Instrument Sans Variable";src:url("fonts/instrument-sans-latin-wght-normal.woff2") format("woff2");font-weight:400 700;font-style:normal}
+@font-face{font-family:"JetBrains Mono Variable";src:url("fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2");font-weight:100 800;font-style:normal}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#121a2b}
+body{font-family:"Instrument Sans Variable",sans-serif;color:#eef1f6;-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#121a2b}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 35% 30%,#1c2742 0%,#121a2b 100%)}
+.abs{position:absolute}
+.card{position:absolute;width:1920px;height:1080px}
+.face{position:absolute;left:0;top:0;width:1920px;height:1080px;border-radius:14px;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.5);background:#fff}
+.shot{position:absolute;left:0;top:0;width:1920px;height:1080px;display:block}
+.fb{position:absolute;overflow:hidden}
+.fb img{position:absolute;left:0;top:0;width:100%;height:100%;display:none}
+.mono{font-family:"JetBrains Mono Variable",monospace}
+.node{position:absolute;border:1px solid #2c3a58;background:#18223a;border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;justify-content:center}
+.node .t{font-weight:600;font-size:34px;line-height:1.15;color:#eef1f6}
+.node .s{font-family:"JetBrains Mono Variable",monospace;font-size:22px;line-height:1.3;color:#8b96a8;margin-top:8px;white-space:pre-line}
+.cap{position:absolute;left:0;width:1920px;text-align:center;font-weight:600;font-size:40px;line-height:48px;white-space:pre;color:#eef1f6;text-shadow:0 1px 4px rgba(0,0,0,.4)}
+.pill{display:inline-block;background:rgba(14,20,34,.82);border-radius:12px;padding:6px 16px}
+.chip{position:absolute;white-space:pre;font-family:"JetBrains Mono Variable",monospace;font-size:26px;line-height:1;border:2px solid #c58a4e;border-radius:12px;background:#121a2b;padding:11px 18px;display:flex;align-items:center}
+.chip span{display:inline-block;overflow:hidden;white-space:pre}
+.lbl{position:absolute;left:64px;top:24px;font-weight:600;font-size:44px;line-height:1.15;white-space:pre;background:rgba(18,26,43,.92);border-radius:14px;padding:10px 24px;color:#eef1f6}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script src="film.js"></script>
+</body>
+</html>

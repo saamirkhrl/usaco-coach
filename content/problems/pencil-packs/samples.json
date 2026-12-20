@@ -1,0 +1,12 @@
+[
+  {
+    "input": "3\n10 3 7\n4 5 20\n1 1 100\n",
+    "output": "5\n1\n1\n",
+    "explanation": "The first day needs 30 pencils, and 4 packs of 7 give only 28, so 5 packs are needed. The second day needs exactly 20, which is one pack. The third day needs 1 pencil and one pack is the minimum."
+  },
+  {
+    "input": "2\n1000000000 1000000000 1\n7 7 5\n",
+    "output": "1000000000000000000\n10\n",
+    "explanation": "The first day needs 10^18 pencils in packs of 1. The second day needs 49 pencils and 9 packs of 5 give only 45, so 10 packs."
+  }
+]

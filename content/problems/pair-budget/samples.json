@@ -1,0 +1,12 @@
+[
+  {
+    "input": "4 10\n3 7 5 9\n",
+    "output": "2\n",
+    "explanation": "Only 3+7=10 and 3+5=8 fit in the budget of 10. Every other pair costs 12 or more."
+  },
+  {
+    "input": "3 3000000000\n1500000000 1500000000 1500000000\n",
+    "output": "3\n",
+    "explanation": "Each of the three pairs costs 3000000000, which is exactly the budget, so all 3 pairs are affordable."
+  }
+]
