@@ -92,7 +92,7 @@ Tests: `cd server && .venv/bin/python -m pytest` (111 tests, many use real Docke
 - Your code only ever runs in a Docker container: no network, read-only root, all Linux capabilities dropped except three, `no-new-privileges`, 1 GB memory, 256 processes, 4 CPUs, small tmpfs for writing. Student code runs as a separate unprivileged user, and leftover processes are killed after each run.
 - The API key stays on the server. It is never sent to the browser or into a container, and error logging only records exception class names. A test checks that a fake key never shows up in any response.
 - Rate limits: 6 submits and 20 runs per minute per browser, with lower per-IP caps, and a bounded queue so a burst of infinite loops gets "busy" instead of hanging the server. The model is capped at 30 calls per user per hour and 2000 calls a day for the whole server.
-- A security review (`REVIEW-2026-12-20.md`) found eight issues, two of them high. All eight are fixed in commit 7206a08.
+- A security review (`REVIEW-2026-12-20.md`) found eight issues, two of them high. All eight are fixed in commit 213ac3d.
 
 ## What it doesn't do
 
