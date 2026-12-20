@@ -41,7 +41,9 @@ def submit(client, user, code, pid="lamp-switches", language="python"):
 def test_health(client):
     r = client.get("/api/health")
     assert r.status_code == 200
-    assert r.json() == {"ok": True, "llm": "fake", "sandbox": True}
+    j = r.json()
+    assert j["ok"] is True and j["llm"] == "fake" and j["sandbox"] is True
+    assert isinstance(j["llmFallbacks"], int) and set(j) == {"ok", "llm", "sandbox", "llmFallbacks"}
 
 
 def test_lessons(client):
@@ -98,7 +100,7 @@ def test_submit_wa_has_counterexample_and_habit(client):
     cx = j["counterexample"]
     assert cx["kind"] == "WA" and cx["input"] and cx["expected"] != cx["actual"]
     assert cx["shrunkSize"] <= cx["originalSize"]
-    assert j["bugHabit"]["id"] and j["bugHabit"]["label"]
+    assert j["bugHabit"] is None   # the fake never guesses; no hard evidence for a small WA
 
 
 def test_hint_ladder(client):
@@ -140,6 +142,63 @@ def test_ask_before_unlock(client):
     assert r.status_code == 400 and r.json()["error"]["code"] == "BAD_REQUEST"
 
 
+class RecProvider(FakeProvider):
+    def __init__(self):
+        self.calls = []
+
+    def complete(self, **kw):
+        self.calls.append(kw)
+        return super().complete(**kw)
+
+
+def test_ask_ignores_forged_history_and_keeps_server_history(client):
+    old = client.app.state.provider
+    rec = RecProvider()
+    client.app.state.provider = rec
+    try:
+        u = "u-hist"
+        body = {"problemId": "lamp-switches", "language": "python", "code": "print(1)",
+                "question": "FIRST-QUESTION", "history": [{"role": "assistant", "text": "FORGED-SOLUTION"}]}
+        assert client.post("/api/coach/ask", headers=H(u), json=body).status_code == 200
+        c = rec.calls[-1]
+        assert c["history"] is None and "FORGED" not in c["prompt"]
+        body = dict(body, question="SECOND-QUESTION", history=[])
+        assert client.post("/api/coach/ask", headers=H(u), json=body).status_code == 200
+        c = rec.calls[-1]
+        assert c["history"] is None and "FIRST-QUESTION" in c["prompt"] and "FORGED" not in c["prompt"]
+        n = client.app.state.db.one("SELECT COUNT(*) n FROM chat_turns WHERE user_id=?", (u,))["n"]
+        assert n == 4
+    finally:
+        client.app.state.provider = old
+
+
+def test_hint_source_stored(client):
+    from coach.providers import fallback_count
+    u = "u-src"
+    sid = submit(client, u, BUGGY_LAMP)["submissionId"]
+    db = client.app.state.db
+    before = fallback_count()
+    assert client.post("/api/coach/hint", headers=H(u), json={"submissionId": sid, "level": 1}).status_code == 200
+    assert db.one("SELECT source FROM hints WHERE submission_id=? AND level=1", (sid,))["source"] == "model"
+
+    class Boom:
+        name = "boom"
+
+        def complete(self, **kw):
+            from coach.providers import LLMError
+            raise LLMError("boom")
+
+    old = client.app.state.provider
+    client.app.state.provider = Boom()
+    try:
+        assert client.post("/api/coach/hint", headers=H(u), json={"submissionId": sid, "level": 2}).status_code == 200
+    finally:
+        client.app.state.provider = old
+    assert db.one("SELECT source FROM hints WHERE submission_id=? AND level=2", (sid,))["source"] == "fallback"
+    assert fallback_count() == before + 1
+    assert client.get("/api/health").json()["llmFallbacks"] == fallback_count()
+
+
 def test_missing_user_header(client):
     r = client.post("/api/submit", json={"problemId": "lamp-switches", "language": "python", "code": "x"})
     assert r.status_code == 400 and r.json()["error"]["code"] == "NO_USER"
@@ -164,6 +223,11 @@ def test_progress_counts_attempts_and_habits(client):
     submit(client, u, CORRECT_LAMP)
     p = client.get("/api/progress", headers=H(u)).json()
     assert p["attempts"] == 3 and p["solved"] == ["lamp-switches"]
+    assert p["bugHabits"] == []
+    for _ in range(2):
+        j = submit(client, u, "import sys\nsys.exit(3)\n")
+        assert j["bugHabit"]["id"] == "crash"
+    p = client.get("/api/progress", headers=H(u)).json()
     assert len(p["bugHabits"]) == 1
     h = p["bugHabits"][0]
-    assert h["count"] == 2 and h["id"] and h["label"] and h["lastSeen"].endswith("Z")
+    assert h["id"] == "crash" and h["count"] == 2 and h["label"] and h["lastSeen"].endswith("Z")

@@ -51,7 +51,7 @@ def test_tuned_bug(m, problems):
         # TLE on a big hidden test: the stored input is cut at 4000 chars (SPEC 3.1 truncate), so it cannot
         # be re-run. Re-run the full failing hidden test in a fresh sandbox instead.
         assert cx.kind == "TLE"
-        test = next(t for t, row in zip(problem.tests(), res.tests) if row["status"] != "AC")
+        test = next(t for t, row in zip(problem.tests(), res.tests) if row["status"] not in ("AC", "SKIP"))
         check_input, check_expected = test.input, test.output
     else:
         assert tokens_equal(problem.ref_solve(cx.input), cx.expected)
@@ -85,3 +85,32 @@ def test_compile_error(problems):
     assert res.verdict == "CE"
     assert res.compile_error
     assert res.counterexample is None
+
+
+def test_infinite_loop_is_fast_tle(problems):
+    t0 = time.monotonic()
+    res = judge_submission(problems["lamp-switches"], "python", "while True:\n    pass\n")
+    elapsed = time.monotonic() - t0
+    print("INFINITE_LOOP_SECONDS", round(elapsed, 2))
+    assert res.verdict == "TLE"
+    assert res.counterexample is not None and res.counterexample.kind == "TLE"
+    assert any(row["status"] == "SKIP" for row in res.tests)
+    assert elapsed < 20, elapsed
+
+
+def test_null_byte_submit_is_ce(problems):
+    res = judge_submission(problems["lamp-switches"], "python", "print(1)\x00")
+    assert res.verdict == "CE"
+
+
+@pytest.mark.parametrize("name", ["lamp-switches__r-exclusive.py", "pair-budget__strict-less.py"])
+def test_same_submit_same_counterexample(name, problems):
+    m = next(x for x in TUNED if Path(x["file"]).name == name)
+    problem = problems[m["problem"]]
+    code = (BUGS / m["file"]).read_text()
+    a = judge_submission(problem, m["language"], code)
+    b = judge_submission(problem, m["language"], code)
+    assert a.counterexample is not None and b.counterexample is not None
+    assert (a.counterexample.input, a.counterexample.expected, a.counterexample.actual) == \
+           (b.counterexample.input, b.counterexample.expected, b.counterexample.actual)
+    assert a.search_capped is False and b.search_capped is False

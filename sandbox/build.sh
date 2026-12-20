@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 set -euo pipefail
-docker build -t usaco-coach-sandbox:1 "$(dirname "$0")"
+docker build -t usaco-coach-sandbox:2 "$(dirname "$0")"

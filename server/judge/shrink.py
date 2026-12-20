@@ -109,6 +109,10 @@ class Evaluator:
         self.max_evals = max_evals
         self.evals = 0
 
+    @property
+    def capped(self):
+        return time.monotonic() > self.deadline
+
     def out_of_budget(self):
         return time.monotonic() > self.deadline or self.evals >= self.max_evals
 

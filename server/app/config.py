@@ -33,3 +33,7 @@ def db_path() -> Path:
     p = Path(env) if env else SERVER_DIR / "data" / "coach.sqlite"
     p.parent.mkdir(parents=True, exist_ok=True)
     return p
+
+
+def trusted_proxies() -> set[str]:
+    return {x.strip() for x in os.environ.get("TRUSTED_PROXY", "").split(",") if x.strip()}

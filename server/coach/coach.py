@@ -1,7 +1,7 @@
 """Hints and chat with the coach (SPEC 4.4). Model output is screened; safe texts are author-written."""
 from __future__ import annotations
 
-from coach.providers import TextOut, parse_json
+from coach.providers import LLMError, TextOut, note_fallback, parse_json
 from coach.screen import screen
 
 HINT_SYSTEM = """You are a warm, patient coach for a beginner who is practicing USACO Bronze problems.
@@ -98,29 +98,51 @@ def render_ask_prompt(problem, language, code, question, history, unlocked) -> s
     )
 
 
-def get_hint(provider, level, ctx) -> str:
+def get_hint_src(provider, level, ctx):
+    """Returns (text, source); source is "model" or "fallback"."""
     try:
         raw = provider.complete(task="hint", system=HINT_SYSTEM, prompt=render_hint_prompt(ctx),
                                 context=ctx, max_tokens=2500 if level == 3 else 700)
         text = TextOut(**parse_json(raw)).text.strip()
+    except LLMError as e:
+        note_fallback("hint", str(e))
+        return safe_hint(level, ctx), "fallback"
     except Exception:
-        return safe_hint(level, ctx)
-    return text if screen(text, level=level, unlocked=False, ref_source=ctx["refSource"]) \
-        else safe_hint(level, ctx)
+        note_fallback("hint", "parse")
+        return safe_hint(level, ctx), "fallback"
+    if not screen(text, level=level, unlocked=False, ref_source=ctx["refSource"]):
+        note_fallback("hint", "screen")
+        return safe_hint(level, ctx), "fallback"
+    return text, "model"
 
 
-def ask_coach(provider, problem, language, code, question, history, unlocked) -> str:
+def get_hint(provider, level, ctx) -> str:
+    return get_hint_src(provider, level, ctx)[0]
+
+
+def ask_coach_src(provider, problem, language, code, question, history, unlocked):
+    """Returns (text, source); source is "model" or "fallback". history is the server-side transcript."""
     pack = problem.coach
     ctx = {"problem": {"id": problem.id, "title": problem.title, "statement_md": problem.statement_md},
            "language": language, "code": code, "question": question, "pack": pack,
            "unlocked": unlocked}
     prompt = render_ask_prompt(problem, language, code, question, history, unlocked)
     fallback = "I can't share the full solution until you unlock hint 3. Here is a nudge: " + pack["nudge"]
-    trimmed = [{"role": t.get("role", "user"), "text": str(t.get("text", ""))[:2000]} for t in history[-10:]]
     try:
         raw = provider.complete(task="ask", system=ASK_SYSTEM, prompt=prompt, context=ctx,
-                                history=trimmed, max_tokens=700)
+                                history=None, max_tokens=700)
         text = TextOut(**parse_json(raw)).text.strip()
+    except LLMError as e:
+        note_fallback("ask", str(e))
+        return fallback, "fallback"
     except Exception:
-        return fallback
-    return text if screen(text, level=None, unlocked=unlocked, ref_source=problem.ref_source()) else fallback
+        note_fallback("ask", "parse")
+        return fallback, "fallback"
+    if not screen(text, level=None, unlocked=unlocked, ref_source=problem.ref_source()):
+        note_fallback("ask", "screen")
+        return fallback, "fallback"
+    return text, "model"
+
+
+def ask_coach(provider, problem, language, code, question, history, unlocked) -> str:
+    return ask_coach_src(provider, problem, language, code, question, history, unlocked)[0]

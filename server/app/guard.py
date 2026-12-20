@@ -31,3 +31,19 @@ class SpendGuard:
     def record(self, user: str, ip: str, kind: str) -> None:
         self.db.write("INSERT INTO llm_calls(user_id,ip,kind,created_at) VALUES(?,?,?,?)",
                       (user, ip, kind, time.time()))
+
+    def try_acquire(self, user: str, ip: str, kind: str) -> bool:
+        now = time.time()
+        since_u, since_g = now - WINDOW_USER_S, now - WINDOW_GLOBAL_S
+        with self.db.tx() as c:
+            nu = c.execute("SELECT COUNT(*) AS n FROM llm_calls WHERE user_id=? AND created_at>=?",
+                           (user, since_u)).fetchone()["n"]
+            ni = c.execute("SELECT COUNT(*) AS n FROM llm_calls WHERE ip=? AND created_at>=?",
+                           (ip, since_u)).fetchone()["n"]
+            ng = c.execute("SELECT COUNT(*) AS n FROM llm_calls WHERE created_at>=?",
+                           (since_g,)).fetchone()["n"]
+            if nu >= PER_USER_LIMIT or ni >= PER_IP_LIMIT or ng >= GLOBAL_DAILY_LIMIT:
+                return False
+            c.execute("INSERT INTO llm_calls(user_id,ip,kind,created_at) VALUES(?,?,?,?)",
+                      (user, ip, kind, now))
+            return True

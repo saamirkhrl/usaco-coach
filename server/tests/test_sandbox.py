@@ -94,14 +94,17 @@ def test_network_blocked():
 def test_fs_isolation():
     code = ('import os\n'
             'print(os.path.exists("/Users"))\n'
-            'try:\n'
-            '    open("/etc/x", "w").write("1")\n'
-            '    print("rw")\n'
-            'except Exception:\n'
-            '    print("ro")\n')
+            'for p in ("/etc/x", "/work/x"):\n'
+            '    try:\n'
+            '        open(p, "w").write("1")\n'
+            '        print("rw")\n'
+            '    except Exception:\n'
+            '        print("ro")\n'
+            'open("/tmp/ok", "w").write("1")\n'
+            'print("tmp")\n')
     r = run_prog("python", code)
     assert r.status == "OK"
-    assert r.stdout.split() == ["False", "ro"]
+    assert r.stdout.split() == ["False", "ro", "ro", "tmp"]
 
 
 def test_output_cap():
@@ -145,3 +148,102 @@ def test_cleanup_stale_keeps_live_owner():
         cleanup_stale()
         p = subprocess.run(["docker", "ps", "-q", "--filter", f"id={sb.cid}"], capture_output=True, text=True)
         assert p.stdout.strip()
+
+
+SETSID_CODE = """import os, sys, time
+s = sys.stdin.read().strip()
+if s == "spawn":
+    if os.fork() == 0:
+        os.setsid()
+        if os.fork() == 0:
+            open("/tmp/d.pid", "w").write(str(os.getpid()))
+            time.sleep(60)
+        os._exit(0)
+    time.sleep(0.3)
+    print("spawned")
+else:
+    time.sleep(0.3)
+    pid = int(open("/tmp/d.pid").read())
+    print("alive" if os.path.exists("/proc/%d" % pid) else "dead")
+"""
+
+
+def test_setsid_survivor_killed():
+    with Sandbox("python") as sb:
+        assert sb.compile(SETSID_CODE).ok
+        res = sb.run_many(["spawn", "check"], 2000, 256, parallel=1)
+        assert [r.stdout.strip() for r in res] == ["spawned", "dead"], res
+        res = sb.run_many(["check"], 2000, 256, parallel=1)
+        assert [r.stdout.strip() for r in res] == ["dead"], res
+
+
+HARNESS_PROBE = """import os
+bad = []
+def attempt(label, fn):
+    try:
+        fn()
+        bad.append(label)
+    except Exception:
+        pass
+for d in os.listdir("/proc"):
+    if not d.isdigit():
+        continue
+    try:
+        cmd = open("/proc/%s/cmdline" % d, "rb").read()
+    except Exception:
+        continue
+    if b"harness.py" not in cmd:
+        continue
+    pid = int(d)
+    attempt("fd1", lambda: open("/proc/%d/fd/1" % pid, "w"))
+    attempt("mem", lambda: open("/proc/%d/mem" % pid, "rb"))
+    attempt("kill", lambda: os.kill(pid, 9))
+attempt("hs", lambda: open("/hs/cmd.json", "w"))
+attempt("work", lambda: open("/work/x", "w"))
+print("ok" if not bad else "leak:" + ",".join(bad))
+"""
+
+
+def test_cannot_touch_harness():
+    with Sandbox("python") as sb:
+        assert sb.compile(HARNESS_PROBE).ok
+        r = sb.run("", TL, MEM)
+        assert r.status == "OK", r
+        assert r.stdout.strip() == "ok", r
+        assert sb.compile(PY_HELLO).ok
+        r2 = sb.run("", TL, MEM)
+        assert r2.status == "OK" and r2.stdout.strip() == "hello"
+
+
+def test_python_null_byte_is_ce():
+    with Sandbox("python") as sb:
+        c = sb.compile("print(1)\x00\n")
+        assert not c.ok and c.error.strip()
+        c = sb.compile("(" * 200 + "1" + ")" * 200 + "\n")   # either outcome is fine, never an exception
+        assert c.ok in (True, False)
+
+
+def test_cpu_time_not_wall():
+    with Sandbox("python") as sb:
+        assert sb.compile("import time; time.sleep(1.5); print(1)\n").ok
+        assert sb.run("", 1000, MEM).status == "OK"
+    with Sandbox("python") as sb:
+        assert sb.compile("import time; time.sleep(5); print(1)\n").ok
+        assert sb.run("", 1000, MEM).status == "TLE"
+    with Sandbox("python") as sb:
+        assert sb.compile("while True: pass\n").ok
+        assert sb.run("", 1000, MEM).status == "TLE"
+
+
+def test_stop_on_tle():
+    # Spec used parallel=2, but then the idle second slot finishes the cheap inputs while "loop" spins
+    # (~2s of CPU before SIGXCPU), so nothing is left to skip. parallel=1 makes the order deterministic.
+    code = 'import sys\ns = sys.stdin.read().strip()\nwhile s == "loop": pass\nprint(s)\n'
+    with Sandbox("python") as sb:
+        assert sb.compile(code).ok
+        res = sb.run_many(["a", "b", "loop", "c", "d", "e"], 1000, MEM, parallel=1, stop_on=("TLE",))
+    st = [r.status for r in res]
+    assert st[:3] == ["OK", "OK", "TLE"], st
+    assert st[-2:] == ["SKIP", "SKIP"], st
+    assert "TLE" not in st[3:], st
+    assert all(r.stdout == "" and r.time_ms == 0 for r in res[3:])

@@ -13,8 +13,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "server"))
 
-from coach.habits import classify_habit  # noqa: E402
-from coach.providers import FakeProvider  # noqa: E402
+from app import config  # noqa: E402
+from coach.habits import classify_habit, evidence_habit  # noqa: E402
+from coach.providers import (STATS, FakeProvider, LLMError, fallback_count, get_provider,  # noqa: E402
+                             reset_provider)
 from judge.compare import classify, tokens_equal  # noqa: E402
 from judge.judge import judge_submission  # noqa: E402
 from library.loader import load_problems  # noqa: E402
@@ -22,6 +24,20 @@ from runner.sandbox import Sandbox, effective_time_limit, ensure_image  # noqa: 
 
 BUGS = ROOT / "eval" / "bugs"
 SPLIT_ORDER = ["tuned", "heldout", "correct"]
+
+
+class CappedProvider:
+    """Wraps a provider; raises LLMError("cap") after max_calls calls."""
+
+    def __init__(self, inner, max_calls):
+        self.inner, self.max_calls, self.n = inner, max_calls, 0
+        self.name = inner.name
+
+    def complete(self, **kw):
+        if self.n >= self.max_calls:
+            raise LLMError("cap")
+        self.n += 1
+        return self.inner.complete(**kw)
 
 
 def verify(problem, language, code, res):
@@ -54,7 +70,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--split")
     ap.add_argument("--problem")
+    ap.add_argument("--llm", choices=["fake", "anthropic"], default="fake")
+    ap.add_argument("--out")
+    ap.add_argument("--max-calls", type=int, default=40)
     args = ap.parse_args()
+    out_path = Path(args.out) if args.out else \
+        ROOT / "eval" / ("results.json" if args.llm == "fake" else "results-llm.json")
     manifest = json.loads((BUGS / "manifest.json").read_text())
     entries = [m for m in manifest
                if (not args.split or m["split"] == args.split)
@@ -62,7 +83,16 @@ def main():
     entries.sort(key=lambda m: SPLIT_ORDER.index(m["split"]))
     ensure_image()
     problems = load_problems()
-    provider = FakeProvider()
+    if args.llm == "anthropic":
+        config.load_env()
+        reset_provider()
+        real = get_provider()
+        if real.name != "anthropic":
+            print("no API key configured", file=sys.stderr)
+            sys.exit(2)
+        provider = CappedProvider(real, args.max_calls)
+    else:
+        provider = FakeProvider()
     rows = []
     for m in entries:
         problem = problems[m["problem"]]
@@ -72,10 +102,12 @@ def main():
         res = judge_submission(problem, m["language"], code)
         cx = res.counterexample
         habit = classify_habit(provider, problem, res.verdict, cx, code, m["language"])
+        habit_src = "none" if habit is None else \
+            ("evidence" if evidence_habit(res.verdict, cx, m["language"]) else "model")
         row = {"split": m["split"], "problem": m["problem"], "slug": slug, "language": m["language"],
                "label": m["label"], "verdict": res.verdict, "kind": cx.kind if cx else "-",
                "original": cx.original_size if cx else None, "shrunk": cx.shrunk_size if cx else None,
-               "src": None, "habit": habit or "-", "caught": False, "ok": None, "reason": ""}
+               "src": None, "habit": habit or "-", "habit_src": habit_src, "caught": False, "ok": None, "reason": ""}
         if m["split"] == "correct":
             row["ok"] = res.verdict == "AC"
             if not row["ok"]:
@@ -127,16 +159,24 @@ def main():
         ratios = [r["shrunk"] / r["original"] for r in nontle if r["original"]]
         sizes = [r["shrunk"] for r in nontle]
         habit_ok = [r for r in caught if r["habit"] == r["label"]]
+        labeled = [r for r in caught if r["habit"] != "-"]
+        abstain = 1 - len(labeled) / len(caught) if caught else None
         s = {"total": len(rs), "caught": len(caught),
              "catch_rate": round(len(caught) / len(rs), 3),
              "avg_shrink_ratio": round(statistics.mean(ratios), 4) if ratios else None,
              "median_shrunk_size": statistics.median(sizes) if sizes else None,
              "habit_accuracy": round(len(habit_ok) / len(caught), 3) if caught else None,
-             "habit_correct": len(habit_ok)}
+             "habit_correct": len(habit_ok),
+             "labeled": len(labeled), "label_correct": len(habit_ok),
+             "label_precision": round(len(habit_ok) / len(labeled), 3) if labeled else None,
+             "abstain_rate": round(abstain, 3) if abstain is not None else None}
         summary[split] = s
         print(f"[{split}] catch rate = {len(caught)}/{len(rs)} ({s['catch_rate']:.0%}); "
               f"avg shrink ratio = {s['avg_shrink_ratio']}; median shrunk size = {s['median_shrunk_size']}; "
               f"habit accuracy = {len(habit_ok)}/{len(caught)}")
+        ab = f"{abstain:.0%}" if abstain is not None else "n/a"
+        print(f"[{split}] labels: shown {len(labeled)}/{len(caught)} (abstain {ab}), "
+              f"precision {len(habit_ok)}/{len(labeled)}")
     misses = [r for r in rows if (r["split"] != "correct" and not r["caught"])
               or (r["split"] == "correct" and not r["ok"])]
     print("Misses:" + (" none" if not misses else ""))
@@ -147,10 +187,16 @@ def main():
     for r in wrong_habit:
         print(f"  - {r['split']}/{r['problem']}__{r['slug']}: predicted {r['habit']}, labeled {r['label']}")
 
-    out = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "rows": rows, "summary": summary,
+    with STATS.lock:
+        calls, tin, tout = STATS.calls, STATS.input_tokens, STATS.output_tokens
+    fb = fallback_count()
+    print(f"LLM calls: {calls} input tokens: {tin} output tokens: {tout} fallbacks: {fb}")
+
+    out = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "llm": args.llm, "rows": rows, "summary": summary,
+           "llm_calls": calls, "input_tokens": tin, "output_tokens": tout, "fallbacks": fb,
            "misses": [{"split": r["split"], "file": f"{r['problem']}__{r['slug']}", "reason": r["reason"]}
                       for r in misses]}
-    (ROOT / "eval" / "results.json").write_text(json.dumps(out, indent=2) + "\n")
+    out_path.write_text(json.dumps(out, indent=2) + "\n")
 
 
 if __name__ == "__main__":

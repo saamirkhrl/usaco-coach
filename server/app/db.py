@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import sqlite3
 import threading
+from contextlib import contextmanager
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS submissions(
@@ -13,6 +14,9 @@ CREATE TABLE IF NOT EXISTS hints(
   PRIMARY KEY(submission_id, level));
 CREATE TABLE IF NOT EXISTS llm_calls(
   id INTEGER PRIMARY KEY AUTOINCREMENT, user_id TEXT, ip TEXT, kind TEXT, created_at REAL);
+CREATE TABLE IF NOT EXISTS chat_turns(
+  id INTEGER PRIMARY KEY AUTOINCREMENT, user_id TEXT, problem_id TEXT, role TEXT, text TEXT, created_at REAL);
+CREATE INDEX IF NOT EXISTS idx_chat_user_problem ON chat_turns(user_id, problem_id, id);
 CREATE INDEX IF NOT EXISTS idx_llm_created ON llm_calls(created_at);
 CREATE INDEX IF NOT EXISTS idx_sub_user ON submissions(user_id);
 CREATE INDEX IF NOT EXISTS idx_sub_user_problem ON submissions(user_id, problem_id);
@@ -26,7 +30,20 @@ class Database:
         self.lock = threading.Lock()
         with self.lock:
             self.conn.executescript(SCHEMA)
+            cols = [r["name"] for r in self.conn.execute("PRAGMA table_info(hints)").fetchall()]
+            if "source" not in cols:
+                self.conn.execute("ALTER TABLE hints ADD COLUMN source TEXT")
             self.conn.commit()
+
+    @contextmanager
+    def tx(self):
+        with self.lock:
+            try:
+                yield self.conn
+                self.conn.commit()
+            except BaseException:
+                self.conn.rollback()
+                raise
 
     def write(self, sql: str, params=()):
         with self.lock:

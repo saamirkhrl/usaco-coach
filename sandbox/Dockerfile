@@ -5,5 +5,4 @@ RUN mkdir -p /usr/share/man/man1 && apt-get update \
 RUN useradd -u 1000 -m runner
 COPY harness.py /opt/harness/harness.py
 RUN chmod 755 /opt/harness && chmod 644 /opt/harness/harness.py
-USER 1000
 WORKDIR /work

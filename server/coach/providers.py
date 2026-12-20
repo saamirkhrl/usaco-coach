@@ -1,23 +1,55 @@
 """LLM providers: a deterministic fake and the Anthropic API (SPEC 4.2)."""
 from __future__ import annotations
 
+import collections
 import json
+import logging
 import os
+import threading
 from typing import Protocol
 
 from pydantic import BaseModel, Field
+
+
+log = logging.getLogger("usaco-coach")
 
 
 class LLMError(Exception):
     pass
 
 
+class _Stats:
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.fallbacks = 0
+        self.reasons = collections.Counter()
+        self.calls = 0
+        self.input_tokens = 0
+        self.output_tokens = 0
+
+
+STATS = _Stats()
+
+
+def note_fallback(task, reason):
+    reason = str(reason)[:64]
+    with STATS.lock:
+        STATS.fallbacks += 1
+        STATS.reasons[f"{task}:{reason}"] += 1
+    log.warning("llm fallback task=%s reason=%s", task, reason)  # reason is a class name or a fixed word
+
+
+def fallback_count():
+    with STATS.lock:
+        return STATS.fallbacks
+
+
 class TextOut(BaseModel):
     text: str = Field(min_length=1, max_length=8000)
 
 
-class HabitOut(BaseModel):
-    label: str
+HABIT_MODEL_LABELS = ["off_by_one", "ties", "edge_case", "wrong_init", "misread", "output_format",
+                      "overflow", "unclear"]
 
 
 class Provider(Protocol):
@@ -73,14 +105,17 @@ class FakeProvider:
             return json.dumps({"text": "Good question. Here is a nudge without the answer: "
                                        + context["pack"]["nudge"]})
         if task == "habit":
-            return json.dumps({"label": context.get("suggested", "other")})
+            return json.dumps({"label": "unclear", "confidence": "low", "evidence": ""})
         raise LLMError(f"unknown task {task}")
 
 
 _TEXT_SCHEMA = {"type": "object", "properties": {"text": {"type": "string"}},
                 "required": ["text"], "additionalProperties": False}
-_HABIT_SCHEMA = {"type": "object", "properties": {"label": {"type": "string"}},
-                 "required": ["label"], "additionalProperties": False}
+_HABIT_SCHEMA = {"type": "object",
+                 "properties": {"label": {"type": "string", "enum": HABIT_MODEL_LABELS},
+                                "confidence": {"type": "string", "enum": ["high", "medium", "low"]},
+                                "evidence": {"type": "string"}},
+                 "required": ["label", "confidence", "evidence"], "additionalProperties": False}
 SCHEMA = {"hint": _TEXT_SCHEMA, "ask": _TEXT_SCHEMA, "habit": _HABIT_SCHEMA}
 
 
@@ -116,6 +151,11 @@ class AnthropicProvider:
         except Exception as e:
             # Never include str(e): it could echo request details.
             raise LLMError(type(e).__name__) from None
+        usage = getattr(resp, "usage", None)
+        with STATS.lock:
+            STATS.calls += 1
+            STATS.input_tokens += int(getattr(usage, "input_tokens", 0) or 0)
+            STATS.output_tokens += int(getattr(usage, "output_tokens", 0) or 0)
         if getattr(resp, "stop_reason", None) in ("refusal", "max_tokens"):
             raise LLMError(str(resp.stop_reason))
         return "".join(b.text for b in resp.content if getattr(b, "type", None) == "text")

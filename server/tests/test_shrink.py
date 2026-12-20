@@ -31,7 +31,7 @@ def toy_buggy(text):
 
 
 class ToySandbox:
-    def run_many(self, inputs, tl, mem, parallel=1, output_limit=0):
+    def run_many(self, inputs, tl, mem, parallel=1, output_limit=0, stop_on=()):
         return [RunResult("OK", toy_buggy(t), "", 1) for t in inputs]
 
 

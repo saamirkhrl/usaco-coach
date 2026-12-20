@@ -10,10 +10,11 @@ import time
 from dataclasses import dataclass
 from pathlib import Path
 
-IMAGE = "usaco-coach-sandbox:1"
+IMAGE = "usaco-coach-sandbox:2"
 LANGUAGES = ("java", "cpp", "python")
 TIME_MULT = {"cpp": 1.0, "java": 2.0, "python": 2.0}   # USACO style: Java/Python get 2x
 OUTPUT_LIMIT = 1 << 20
+WALL_FACTOR = 2.0   # mirror of the harness wall backstop for CPU-timed languages
 
 BUILD_SCRIPT = Path(__file__).resolve().parents[2] / "sandbox" / "build.sh"
 
@@ -24,7 +25,7 @@ class SandboxError(Exception):
 
 @dataclass
 class RunResult:
-    status: str      # OK | RE | TLE
+    status: str      # OK | RE | TLE | SKIP
     stdout: str
     stderr: str
     time_ms: int
@@ -129,9 +130,11 @@ class Sandbox:
         cmd = ["docker", "run", "-d", "--rm", "--init", "--label", "usaco-coach=1",
                "--label", f"usaco-coach.owner={os.getpid()}",
                "--network", "none", "--read-only",
-               "--tmpfs", "/work:rw,exec,nosuid,size=64m,mode=1777",
+               "--user", "0:0", "--cap-drop", "ALL", "--cap-add", "SETUID", "--cap-add", "SETGID",
+               "--cap-add", "KILL", "--security-opt", "no-new-privileges",
+               "--tmpfs", "/work:rw,exec,nosuid,size=64m,mode=755",
                "--tmpfs", "/tmp:rw,exec,nosuid,size=64m,mode=1777",
-               "--user", "1000:1000", "--cap-drop", "ALL", "--security-opt", "no-new-privileges",
+               "--tmpfs", "/hs:rw,noexec,nosuid,size=1m,mode=700",
                "--pids-limit", "256", "--memory", "1024m", "--memory-swap", "1024m", "--cpus", "4",
                "--ulimit", "nofile=256:256", "-e", "HOME=/tmp",
                IMAGE, "sleep", "infinity"]
@@ -165,14 +168,16 @@ class Sandbox:
         return CompileResult(ok=bool(r["ok"]), error=r.get("error", ""))
 
     def run_many(self, inputs: list[str], time_limit_ms: int, memory_limit_mb: int,
-                 parallel: int = 1, output_limit: int = OUTPUT_LIMIT) -> list[RunResult]:
+                 parallel: int = 1, output_limit: int = OUTPUT_LIMIT,
+                 stop_on=()) -> list[RunResult]:
         if not inputs:
             return []
         parallel = max(1, parallel)
-        timeout = math.ceil(len(inputs) / parallel) * (time_limit_ms / 1000 + 1.5) + 20
+        timeout = math.ceil(len(inputs) / parallel) * (time_limit_ms / 1000 * WALL_FACTOR + 2.0) + 20
         res = self._exec("run", {"inputs": inputs, "timeLimitMs": time_limit_ms,
                                  "memoryLimitMb": memory_limit_mb, "parallel": parallel,
-                                 "outputLimitBytes": output_limit}, timeout)
+                                 "outputLimitBytes": output_limit,
+                                 "stopOn": list(stop_on)}, timeout)
         return [RunResult(status=r["status"], stdout=r["stdout"], stderr=r["stderr"], time_ms=r["timeMs"])
                 for r in res]
 

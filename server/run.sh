@@ -9,4 +9,4 @@ if [ ! -f .venv/.installed ] || [ requirements.txt -nt .venv/.installed ]; then
   else .venv/bin/python -m pip install -r requirements.txt; fi
   touch .venv/.installed
 fi
-exec .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8787
+exec .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port "${PORT:-8787}" --no-proxy-headers

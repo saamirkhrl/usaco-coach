@@ -39,7 +39,7 @@ def ask(c, u):
 def test_per_user_limit_and_cached_hint(client, monkeypatch):
     monkeypatch.setattr(g, "PER_USER_LIMIT", 100)
     sid = sub(client, "gu1")
-    monkeypatch.setattr(g, "PER_USER_LIMIT", 2)
+    monkeypatch.setattr(g, "PER_USER_LIMIT", 3)  # submit spends 1 habit call
     h = lambda lvl: client.post("/api/coach/hint", headers=H("gu1"), json={"submissionId": sid, "level": lvl})
     assert h(1).status_code == 200
     assert h(2).status_code == 200

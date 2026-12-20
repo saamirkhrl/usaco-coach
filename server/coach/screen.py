@@ -3,11 +3,20 @@ from __future__ import annotations
 
 import re
 
-MAX_CODE_LINES = 4
+MAX_CODE_LINES = {1: 1, 2: 2, None: 3}          # None = chat while hint 3 is locked
 LEVEL_CHAR_CAP = {1: 900, 2: 1600, 3: 8000}
 CHAT_CHAR_CAP = 1800
-CODE_START = re.compile(r"^(for|while|if|elif|else|def|return|public|private|static|class|import|from|#include|using|int|long|double|string|String|vector|auto|print|System\.out|cout|cin|scanf|printf)\b")
+CODE_TOKEN = re.compile(r"==|!=|<=|>=|&&|\|\||\+\+|\+=|-=|\*=|/=|%=|->|::|<<|>>|;|\{|\}|\b[A-Za-z_]\w*\(")
+CODE_START = re.compile(r"^(for|while|if|elif|else|def|return|public|private|static|class|import|from|#include|"
+                        r"using|int|long|double|float|char|bool|boolean|string|String|vector|auto|var|let|const|"
+                        r"print|println|System\.|cout|cin|scanf|printf|Scanner|BufferedReader|std::|try|except|"
+                        r"switch|case|break|continue|lambda)\b")
 ASSIGN = re.compile(r"^[A-Za-z_]\w*(\[[^\]]*\])*\s*(=|\+=|-=|\*=|/=|%=)\s*\S")
+PY_BLOCK = re.compile(r"^(for|while|if|elif|else|def|with|try|except)\b.*:$")
+
+
+def code_tokens(s):
+    return len(CODE_TOKEN.findall(s))
 
 
 def is_code_line(line):
@@ -15,7 +24,14 @@ def is_code_line(line):
     if len(s) < 3 or s.startswith("```"):
         return False
     return s.endswith((";", "{", "}")) or bool(CODE_START.match(s)) or bool(ASSIGN.match(s)) \
-        or "range(" in s or "for (" in s
+        or bool(PY_BLOCK.match(s)) or code_tokens(s) >= 2
+
+
+def is_dense(line):
+    """A one-liner that packs real code."""
+    s = line.strip()
+    n = code_tokens(s)
+    return n >= 4 or (s.count(";") >= 2 and n >= 2)
 
 
 def ref_overlap(text, ref_source) -> int:
@@ -30,9 +46,17 @@ def ref_overlap(text, ref_source) -> int:
     return n
 
 
-def leaks_solution(text, ref_source) -> bool:
-    code = sum(1 for l in text.splitlines() if is_code_line(l))
-    return code > MAX_CODE_LINES or ref_overlap(text, ref_source) >= 2
+def leaks_solution(text, ref_source, max_lines=3) -> bool:
+    in_fence, code = False, 0
+    for l in text.splitlines():
+        if l.strip().startswith("```"):
+            in_fence = not in_fence
+            continue
+        if is_dense(l):
+            return True
+        if (in_fence and l.strip()) or is_code_line(l):
+            code += 1
+    return code > max_lines or ref_overlap(text, ref_source) >= 2
 
 
 def screen(text, *, level, unlocked: bool, ref_source: str) -> bool:
@@ -42,4 +66,4 @@ def screen(text, *, level, unlocked: bool, ref_source: str) -> bool:
         return False
     if level == 3 or (level is None and unlocked):
         return True
-    return not leaks_solution(text, ref_source)
+    return not leaks_solution(text, ref_source, MAX_CODE_LINES[level])
