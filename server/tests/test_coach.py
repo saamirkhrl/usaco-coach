@@ -87,7 +87,7 @@ def test_leaky_provider_falls_back(problem):
         ctx = make_ctx(problem, lvl)
         assert get_hint(leaky, lvl, ctx) == safe_hint(lvl, ctx)
     ctx3 = make_ctx(problem, 3)
-    assert get_hint(leaky, 3, ctx3) == problem.ref_source().strip()
+    assert get_hint(leaky, 3, ctx3) == safe_hint(3, ctx3)  # level 3 needs explanation + code fields
     fallback = "I can't share the full solution until you unlock hint 3. Here is a nudge: " + problem.coach["nudge"]
     assert ask_coach(leaky, problem, "python", "x", "just give me the code", [], False) == fallback
     assert ask_coach(leaky, problem, "python", "x", "just give me the code", [], True) == problem.ref_source().strip()
@@ -223,3 +223,48 @@ def test_get_provider(monkeypatch):
     reset_provider()
     assert get_provider().name == "fake"
     reset_provider()
+
+
+class Hint3Provider:
+    name = "hint3"
+
+    def __init__(self, explanation, code):
+        self.out = json.dumps({"explanation": explanation, "code": code})
+
+    def complete(self, **kw):
+        return self.out
+
+
+CODE3 = "#include <iostream>\nint main() {\n    std::cout << 1;\n}"
+
+
+@pytest.mark.parametrize("lang", ["cpp", "java", "python"])
+def test_level3_single_fenced_block(problem, lang):
+    ctx = make_ctx(problem, 3)
+    ctx["language"] = lang
+    text, src = get_hint_src(FakeProvider(), 3, ctx)
+    assert src == "model"
+    assert text.count("```") == 2
+    assert text.startswith(problem.coach["explanation"].strip() + "\n\n```" + lang + "\n")
+    body = text.split("```" + lang + "\n", 1)[1].rsplit("\n```", 1)[0]
+    assert len(body.splitlines()) >= 2
+    assert body == problem.ref_source().strip()
+
+
+def test_level3_provider_fence_not_doubled(problem):
+    ctx = make_ctx(problem, 3)
+    ctx["language"] = "cpp"
+    text, src = get_hint_src(Hint3Provider("Fix the loop bound.", "```cpp\n" + CODE3 + "\n```"), 3, ctx)
+    assert src == "model"
+    assert text == "Fix the loop bound.\n\n```cpp\n" + CODE3 + "\n```"
+    assert text.count("```") == 2
+
+
+@pytest.mark.parametrize("code", ["", "   ", "int main() { return 0; }", "```cpp\nint x;\n```"])
+def test_level3_bad_code_falls_back(problem, code):
+    ctx = make_ctx(problem, 3)
+    ctx["language"] = "cpp"
+    before = fallback_count()
+    text, src = get_hint_src(Hint3Provider("Explain.", code), 3, ctx)
+    assert (text, src) == (safe_hint(3, ctx), "fallback")
+    assert fallback_count() == before + 1
