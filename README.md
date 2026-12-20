@@ -1,7 +1,7 @@
 # USACO Coach
 
 Demo video: https://youtu.be/yMTWfgG86tE
-Live demo: TODO
+Live demo: not hosted yet. It runs locally with Docker, see below.
 
 USACO Coach is a practice site for USACO Bronze. When your code gets "wrong answer", it runs your code for real and finds the smallest input that breaks it, then walks you through a three-step hint ladder. The judge decides what is wrong, and an AI model only writes the hint text.
 
