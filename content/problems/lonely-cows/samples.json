@@ -1,0 +1,12 @@
+[
+  {
+    "input": "3 4\nC..C\n....\n.CC.\n",
+    "output": "2\n",
+    "explanation": "The cows at the top left and top right have no cow beside them, so they are lonely. The two cows in the bottom row are next to each other, so neither is lonely."
+  },
+  {
+    "input": "2 3\nC.C\n.C.\n",
+    "output": "3\n",
+    "explanation": "All three cows only touch each other at corners, never at a side, so all three are lonely."
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "nudge": "For every cow, you need to peek at the four cells around it. What happens when one of those cells would be outside the grid?",
+  "steps": [
+    "Read the grid into a 2D structure so you can look at any cell by its row and column.",
+    "For each cell that holds a cow, list the four side neighbors (up, down, left, right).",
+    "Before you read a neighbor, check that it is inside the grid. Then count the cow as lonely only if none of the neighbors is a cow."
+  ],
+  "explanation": "Go through every cell of the grid. When the cell has a cow, look at its four side neighbors: up, down, left and right. A neighbor that falls outside the grid counts as empty, so check the row and column bounds before you read it, otherwise the program crashes on the borders. If none of the existing neighbors holds a cow, add one to the answer. With at most 100 by 100 cells, this is only about 40000 small checks. Diagonal cells never matter, so do not check them."
+}

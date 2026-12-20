@@ -1,0 +1,12 @@
+{
+  "id": "race-podium",
+  "title": "Race Podium",
+  "topic": "sorting",
+  "difficulty": 2,
+  "lessonId": "sorting",
+  "order": 4,
+  "timeLimitMs": 2000,
+  "memoryLimitMb": 256,
+  "inputFormat": "Line 1: one integer `N` (3 <= N <= 1000).\nNext N lines: `name t` where name is 1 to 10 lowercase letters (all names are different) and t is the finish time (1 <= t <= 1000000).",
+  "outputFormat": "Three lines: the names of the 3 fastest runners, fastest first. If two runners have the same time, the one whose name comes first alphabetically is ranked higher."
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "input": "abcd\n",
+    "output": "2\n",
+    "explanation": "The first and last letters (a and d) differ, and the two middle letters (b and c) differ. Fixing each mismatching pair takes one change, so 2."
+  },
+  {
+    "input": "level\n",
+    "output": "0\n",
+    "explanation": "The word already reads the same backwards, so nothing needs to change."
+  }
+]

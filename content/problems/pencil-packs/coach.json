@@ -1,0 +1,9 @@
+{
+  "nudge": "First work out how many pencils are needed in total. Then think about what to do when that number does not divide evenly into packs.",
+  "steps": [
+    "Compute the total number of pencils needed with one multiplication. Check how big that number can get and choose a type that can hold it.",
+    "Divide the total by the pack size, and look at what happens to the remainder.",
+    "Decide what to do with the leftover so the answer is rounded up instead of down, and handle every question in the input."
+  ],
+  "explanation": "The total number of pencils is N times K, and the answer is that total divided by P, rounded up. Rounding up can be done with a trick: take (total + P - 1) divided by P using integer division, or divide normally and add one when there is a remainder. The multiplication N*K can reach 10^18, which does not fit in a 32-bit int, so you must use 64-bit integers (long in Java, long long in C++). Python numbers never overflow. Forgetting 64-bit, or rounding down instead of up, are the two classic mistakes here."
+}

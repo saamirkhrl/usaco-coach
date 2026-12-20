@@ -1,0 +1,12 @@
+{
+  "id": "lamp-switches",
+  "title": "Lamp Switches",
+  "topic": "simulation",
+  "difficulty": 1,
+  "lessonId": "simulation",
+  "order": 1,
+  "timeLimitMs": 2000,
+  "memoryLimitMb": 256,
+  "inputFormat": "Line 1: two integers `N M` (1 <= N <= 1000, 1 <= M <= 1000).\nNext M lines: two integers `l r` (1 <= l <= r <= N), one operation per line.",
+  "outputFormat": "One integer: how many lamps are on at the end."
+}

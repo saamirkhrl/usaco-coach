@@ -1,0 +1,12 @@
+{
+  "id": "pencil-packs",
+  "title": "Pencil Packs",
+  "topic": "math",
+  "difficulty": 2,
+  "lessonId": "edge-cases",
+  "order": 6,
+  "timeLimitMs": 2000,
+  "memoryLimitMb": 256,
+  "inputFormat": "Line 1: one integer `T` (1 <= T <= 1000), the number of questions.\nNext T lines: three integers `N K P` (1 <= N, K, P <= 1000000000).",
+  "outputFormat": "T lines: for each question, the minimum number of packs. N*K can be as large as 10^18, so use 64-bit integers."
+}

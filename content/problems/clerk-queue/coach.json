@@ -1,0 +1,9 @@
+{
+  "nudge": "The input is not in the order the clerk works. What should you do to the customers before you start the clock?",
+  "steps": [
+    "Store each customer as a pair (arrival, duration) and put the customers in the order of arrival.",
+    "Keep one variable for the time at which the clerk becomes free, starting at 0.",
+    "For each customer in order, work out when their service starts, using both the arrival time and the time the clerk is free."
+  ],
+  "explanation": "First sort the customers by arrival time, because the clerk serves them in that order. Keep a variable t for the minute at which the clerk becomes free, starting at 0. For each customer, the service starts at the later of t and the arrival time (the clerk may have to wait for them), and ends d minutes later, so set t to max(t, a) + d. After the last customer, t is the answer. The total can reach about 10^9 + 10^10, so t must be a 64-bit integer (long in Java, long long in C++). Sorting 100000 customers is fast."
+}

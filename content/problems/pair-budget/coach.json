@@ -1,0 +1,9 @@
+{
+  "nudge": "You need to look at pairs of items, so first decide how you can be sure to check each pair exactly once. Also look at the size of the numbers.",
+  "steps": [
+    "Decide how to list every pair of different items exactly once, for example item i together with every item after it.",
+    "For each pair, add the two prices and compare the sum with B. Think about which number type can hold 3000000000.",
+    "Keep a counter of the affordable pairs and print it at the end."
+  ],
+  "explanation": "With N at most 2000 there are fewer than two million pairs, so you can simply check every pair i < j and count those with p_i + p_j <= B. A faster idea is to sort the prices and use two pointers: for each cheap item, all items up to a certain position still fit, and that position only moves one way. Either way, the sums reach 3000000000 and the number of pairs can reach about two million, so use 64-bit integers (long in Java, long long in C++) for the sums. Python handles big numbers on its own. Make sure you count each pair once, not twice."
+}

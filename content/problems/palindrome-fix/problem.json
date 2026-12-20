@@ -1,0 +1,12 @@
+{
+  "id": "palindrome-fix",
+  "title": "Palindrome Fix",
+  "topic": "strings",
+  "difficulty": 1,
+  "lessonId": "edge-cases",
+  "order": 5,
+  "timeLimitMs": 2000,
+  "memoryLimitMb": 256,
+  "inputFormat": "One line: a string `s` of lowercase letters, 1 <= |s| <= 100000.",
+  "outputFormat": "One integer: the minimum number of single-letter changes needed to turn s into a palindrome."
+}
