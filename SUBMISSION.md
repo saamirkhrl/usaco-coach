@@ -23,3 +23,13 @@ Deadline shown: Dec 27, 2026 11:00 AM CST (= 12:00 PM ET).
 - Checkbox: every team member is a current student aged 13+, under-18s have parent/guardian permission. (Samir ticks this himself.)
 
 ## Step 4 Submit (finalization) - only Samir, or with his explicit go-ahead.
+
+## Writing rules for everything judges read (README, Devpost story, tagline, video script) - from Samir
+Must not sound AI-written. Write like a high-school student who built this in a week and is explaining it to a friend who codes.
+- First person ("I"), casual, specific. Real details: the actual problem names, the actual numbers, what actually broke while building.
+- Short sentences. Plain words. No hype ("revolutionary", "seamless", "empower", "leverage", "cutting-edge", "game-changer").
+- No stock AI shapes: no "It's not X, it's Y", no rule-of-three lists, no em dashes, no "In today's world", no summary line at the end
+  of each section, no emoji headers, no bolded phrase at the start of every bullet.
+- Say what it does not do and what was not tested. Honest weak spots, like October's winner did.
+- Nothing about Samir that is not true: he is a USACO Bronze student; do not invent a backstory, users, quotes or results.
+- Plain ASCII punctuation.
