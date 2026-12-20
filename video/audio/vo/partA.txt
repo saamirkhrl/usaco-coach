@@ -1,0 +1,6 @@
+Wrong answer. That's usually all you get.
+I'm a USACO Bronze student, and I kept getting wrong answer on hidden tests, without ever seeing the input that broke my code.
+So I built USACO Coach.
+It has eight original Bronze problems and four short lessons, and you can code in Java, C plus plus, or Python. This one's called Pencil Packs. Here's a first try, with a classic mistake in it.
+And submit.
+Wrong answer again. But this time it shows me the smallest input that breaks my code. Three students, almost a billion pencils each. That's about three billion pencils. My code says negative one point three billion. So something overflowed.

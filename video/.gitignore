@@ -1,0 +1,6 @@
+node_modules
+out/
+film/out/
+audio/*.wav
+audio/vo/*.wav
+audio/vo/old/

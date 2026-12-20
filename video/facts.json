@@ -1,0 +1,46 @@
+{
+  "_note": "Single source of truth for every number or claim shown or spoken in the demo video. Edit here, re-render. 'demo' is filled by video/capture from real API responses.",
+  "product": "USACO Coach",
+  "problems": 8,
+  "lessons": 4,
+  "languages": [
+    "Java",
+    "C++",
+    "Python"
+  ],
+  "eval": {
+    "plantedBugsCaught": 16,
+    "plantedBugsTotal": 16,
+    "correctWronglyFailed": 0,
+    "correctTotal": 8,
+    "medianShrunkTokens": 4,
+    "habitLabelCorrect": 13,
+    "habitLabelTotal": 16
+  },
+  "hintModel": "Claude Haiku",
+  "demo": {
+    "problemId": "pencil-packs",
+    "problemTitle": "Pencil Packs",
+    "language": "C++",
+    "verdictWA": "Wrong answer",
+    "failedTest": 2,
+    "testsTotal": 11,
+    "testsPassedWA": 6,
+    "counterexample": {
+      "input": "1\n3 999999955 1\n",
+      "expected": "2999999865",
+      "actual": "-1294967431",
+      "originalSize": 7,
+      "shrunkSize": 4
+    },
+    "bugHabit": "Integer overflow",
+    "hints": [
+      "Look closely at the line where you compute n * k. Both n and k are ordinary int values, so the multiplication happens in 32-bit arithmetic before it is ever stored in your long long. Think about what type the product itself needs to be, and at which point the value gets too big.",
+      "Your rounding-up formula is already right, so look closer at the multiplication. In the failing run, N and K are both about 3 and 10^9, so the product n * k is computed before it is ever stored in the long long. Think about what type n and k are, and what range an int can hold. Next steps: 1) Check the type of n and k as they are read. 2) Make sure the multiplication happens in a type big enough for the product, such as converting one operand to long long before you multiply. 3) Keep the (need + p - 1) / p rounding-up step as it is.",
+      "The bug is that n and k are both plain int, so n * k overflows 32 bits before it is ever stored in the long long. The product is computed as int first, and only then widened. Make the operands 64-bit before multiplying, for example declare n and k as long long and read them that way. Here is the full corrected solution in C++:\n#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    // Number of test cases\n    int t;\n    cin >> t;\n    while (t--) {\n        // Use 64-bit types so the multiplication cannot overflow\n        long long n, k, p;\n        cin >> n >> k >> p;\n        // Total pencils needed, which can reach about 10^18\n        long long need = n * k;\n        // Round up the division: packs needed = ceil(need / p)\n        long long packs = (need + p - 1) / p;\n        cout << packs << \"\\n\";\n    }\n    return 0;\n}"
+    ],
+    "acTestsTotal": 11,
+    "capturedAt": "2026-12-20T22:36:36.392Z"
+  },
+  "automatedTestsPassing": 111
+}
