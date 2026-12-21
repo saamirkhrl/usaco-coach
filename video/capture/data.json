@@ -80,33 +80,6 @@
       }
     },
     {
-      "url": "/api/coach/hint",
-      "status": 200,
-      "at": "2026-12-20T22:36:19.221Z",
-      "json": {
-        "level": 1,
-        "text": "Look closely at the line where you compute n * k. Both n and k are ordinary int values, so the multiplication happens in 32-bit arithmetic before it is ever stored in your long long. Think about what type the product itself needs to be, and at which point the value gets too big."
-      }
-    },
-    {
-      "url": "/api/coach/hint",
-      "status": 200,
-      "at": "2026-12-20T22:36:23.187Z",
-      "json": {
-        "level": 2,
-        "text": "Your rounding-up formula is already right, so look closer at the multiplication. In the failing run, N and K are both about 3 and 10^9, so the product n * k is computed before it is ever stored in the long long. Think about what type n and k are, and what range an int can hold. Next steps: 1) Check the type of n and k as they are read. 2) Make sure the multiplication happens in a type big enough for the product, such as converting one operand to long long before you multiply. 3) Keep the (need + p - 1) / p rounding-up step as it is."
-      }
-    },
-    {
-      "url": "/api/coach/hint",
-      "status": 200,
-      "at": "2026-12-20T22:36:27.489Z",
-      "json": {
-        "level": 3,
-        "text": "The bug is that n and k are both plain int, so n * k overflows 32 bits before it is ever stored in the long long. The product is computed as int first, and only then widened. Make the operands 64-bit before multiplying, for example declare n and k as long long and read them that way. Here is the full corrected solution in C++:\n#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    // Number of test cases\n    int t;\n    cin >> t;\n    while (t--) {\n        // Use 64-bit types so the multiplication cannot overflow\n        long long n, k, p;\n        cin >> n >> k >> p;\n        // Total pencils needed, which can reach about 10^18\n        long long need = n * k;\n        // Round up the division: packs needed = ceil(need / p)\n        long long packs = (need + p - 1) / p;\n        cout << packs << \"\\n\";\n    }\n    return 0;\n}"
-      }
-    },
-    {
       "url": "/api/submit",
       "status": 200,
       "at": "2026-12-20T22:36:33.026Z",
@@ -174,6 +147,33 @@
         "counterexample": null,
         "bugHabit": null
       }
+    },
+    {
+      "url": "/api/coach/hint",
+      "status": 200,
+      "at": "2026-12-21T00:37:10.446Z",
+      "json": {
+        "level": 1,
+        "text": "Look closely at the line where you compute need = n * k. Both n and k are plain int values, so the multiplication happens in 32-bit arithmetic before the result is stored in the long long. In your failing run, 3 times 999999955 is far too big for an int, so it overflows into a negative number. Think about which variables need to be a 64-bit type before the multiplication happens."
+      }
+    },
+    {
+      "url": "/api/coach/hint",
+      "status": 200,
+      "at": "2026-12-21T00:37:14.046Z",
+      "json": {
+        "level": 2,
+        "text": "Look closely at the line where you compute need. The numbers n and k are both int, so n * k is multiplied as a 32-bit int before it is ever stored in the long long. In your failing run, 3 times 999999955 is far too big for a 32-bit int, so it overflows and gives a wrong value. Try these steps: 1) Make sure the multiplication happens in 64-bit, for example by converting one of the operands to long long before you multiply. 2) Keep your rounding-up formula (need + p - 1) / p, since that part is already correct for the answer."
+      }
+    },
+    {
+      "url": "/api/coach/hint",
+      "status": 200,
+      "at": "2026-12-21T00:37:17.718Z",
+      "json": {
+        "level": 3,
+        "text": "The bug is that n and k are both read as int, so the product n * k is computed in 32-bit arithmetic and overflows before being stored in the long long. The fix is to make the multiplication happen in 64-bit by casting one operand to long long. Everything else, including the round-up trick (need + p - 1) / p, is already correct.\n\n```cpp\n#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int t;\n    cin >> t;\n    while (t--) {\n        long long n, k, p;\n        cin >> n >> k >> p;\n        long long need = n * k;\n        cout << (need + p - 1) / p << \"\\n\";\n    }\n    return 0;\n}\n```"
+      }
     }
   ],
   "submitRuns": [
@@ -183,5 +183,6 @@
       "verdict": "WA"
     }
   ],
-  "capturedAt": "2026-12-20T22:36:36.392Z"
+  "capturedAt": "2026-12-20T22:36:36.392Z",
+  "hintsRecapturedAt": "2026-12-21T00:37:27.224Z"
 }

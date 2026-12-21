@@ -29,7 +29,7 @@ I'm a USACO Bronze student, and the worst part of practice is "wrong answer" on 
 
 You pick one of 8 problems (Lamp Switches, Pair Budget, Clerk Queue and so on), write Java, C++ or Python in the browser, and press Submit. If it fails, the site shows the smallest input it could find where your code is wrong, what the right answer is, and what yours printed. Then there is a hint ladder. Hint 1 is a nudge. Hint 2 is the first couple of steps. Hint 3 is the full answer, and you have to ask for them in order. There is also a coach chat that won't give the solution away before hint 3. It also keeps a list of your "bug habits" so you can see what you keep getting wrong.
 
-There are 4 lessons, one per topic, each with a text version and a short video of about 2 minutes. There are no accounts, so judges can open it and start.
+There are 4 lessons, one per topic, each with a text version and a short video of about 2 minutes. There are no accounts, so you can open it and start solving.
 
 ## How I built it
 

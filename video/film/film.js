@@ -448,12 +448,12 @@ async function main() {
   const tZ0 = tNudge - 1.3;
   camTo(tZ0, NODE6.x, NODE6.y, 2.0, { w: 6, z: 1 });
   camTo(tFSteps - 0.15, HX + 480, HY + 720, 2.0);
-  camTo(tFull - 0.15, HX + 480, HY + 940, 1.7);
+  camTo(tFull - 0.15, HX + 460, HY + 808, 2.1);   // hint 3: text + code block (layout hint3 codeBlocks y 677-1050)
   camTo(tNever - 0.15, HX + 960, HY + 540, 1.0);
   // S9
   camTo(T.b3 - 0.45, HX + 1330, HY + 275, 2.0);
   camTo(Math.max(tIntEnd + 0.15, tPress9 - 1.1), HX + 1450, HY + 385, 1.55);
-  camTo(tAcc - 0.05, HX + 350, HY + 200, 2.8);
+  camTo(tAcc, HX + 300, HY + 150, 3.2, SP_SNAP);   // cut on the Accepted swap, tight on heading + squares
   // S10
   const tProg = T.b4 - 0.05;
   camTo(tProg - 0.05, 960, PY + 540, 1.0, SP_SNAP);
