@@ -1,0 +1,1452 @@
+[
+ {
+  "word": "A",
+  "start": 0.084,
+  "end": 0.164
+ },
+ {
+  "word": "lot",
+  "start": 0.244,
+  "end": 0.404
+ },
+ {
+  "word": "of",
+  "start": 0.484,
+  "end": 0.564
+ },
+ {
+  "word": "problems",
+  "start": 0.644,
+  "end": 1.044
+ },
+ {
+  "word": "get",
+  "start": 1.204,
+  "end": 1.364
+ },
+ {
+  "word": "way",
+  "start": 1.444,
+  "end": 1.684
+ },
+ {
+  "word": "easier",
+  "start": 1.764,
+  "end": 2.084
+ },
+ {
+  "word": "once",
+  "start": 2.164,
+  "end": 2.324
+ },
+ {
+  "word": "the",
+  "start": 2.404,
+  "end": 2.484
+ },
+ {
+  "word": "data",
+  "start": 2.604,
+  "end": 2.724
+ },
+ {
+  "word": "is",
+  "start": 2.804,
+  "end": 2.884
+ },
+ {
+  "word": "in",
+  "start": 2.924,
+  "end": 2.964
+ },
+ {
+  "word": "the",
+  "start": 3.044,
+  "end": 3.124
+ },
+ {
+  "word": "right",
+  "start": 3.244,
+  "end": 3.364
+ },
+ {
+  "word": "order.",
+  "start": 3.444,
+  "end": 4.084
+ },
+ {
+  "word": "You",
+  "start": 4.164,
+  "end": 4.244
+ },
+ {
+  "word": "sort",
+  "start": 4.324,
+  "end": 4.404
+ },
+ {
+  "word": "it",
+  "start": 4.484,
+  "end": 4.564
+ },
+ {
+  "word": "once,",
+  "start": 4.644,
+  "end": 5.204
+ },
+ {
+  "word": "and",
+  "start": 5.284,
+  "end": 5.364
+ },
+ {
+  "word": "the",
+  "start": 5.444,
+  "end": 5.524
+ },
+ {
+  "word": "thing",
+  "start": 5.604,
+  "end": 5.684
+ },
+ {
+  "word": "you're",
+  "start": 5.737,
+  "end": 5.844
+ },
+ {
+  "word": "looking",
+  "start": 6.004,
+  "end": 6.164
+ },
+ {
+  "word": "for",
+  "start": 6.284,
+  "end": 6.404
+ },
+ {
+  "word": "ends",
+  "start": 6.484,
+  "end": 6.564
+ },
+ {
+  "word": "up",
+  "start": 6.644,
+  "end": 6.724
+ },
+ {
+  "word": "at",
+  "start": 6.764,
+  "end": 6.804
+ },
+ {
+  "word": "the",
+  "start": 6.884,
+  "end": 6.964
+ },
+ {
+  "word": "front,",
+  "start": 7.044,
+  "end": 7.577
+ },
+ {
+  "word": "at",
+  "start": 7.631,
+  "end": 7.684
+ },
+ {
+  "word": "the",
+  "start": 7.764,
+  "end": 7.844
+ },
+ {
+  "word": "back,",
+  "start": 8.044,
+  "end": 8.284
+ },
+ {
+  "word": "or",
+  "start": 8.324,
+  "end": 8.644
+ },
+ {
+  "word": "right",
+  "start": 8.724,
+  "end": 8.804
+ },
+ {
+  "word": "next",
+  "start": 8.884,
+  "end": 8.964
+ },
+ {
+  "word": "to",
+  "start": 9.044,
+  "end": 9.084
+ },
+ {
+  "word": "its",
+  "start": 9.124,
+  "end": 9.284
+ },
+ {
+  "word": "neighbors.",
+  "start": 9.484,
+  "end": 10.084
+ },
+ {
+  "word": "Here's",
+  "start": 10.164,
+  "end": 10.324
+ },
+ {
+  "word": "an",
+  "start": 10.364,
+  "end": 10.404
+ },
+ {
+  "word": "example.",
+  "start": 10.844,
+  "end": 11.324
+ },
+ {
+  "word": "Four",
+  "start": 11.364,
+  "end": 11.524
+ },
+ {
+  "word": "cows,",
+  "start": 11.604,
+  "end": 12.124
+ },
+ {
+  "word": "and",
+  "start": 12.164,
+  "end": 12.324
+ },
+ {
+  "word": "how",
+  "start": 12.404,
+  "end": 12.484
+ },
+ {
+  "word": "much",
+  "start": 12.604,
+  "end": 12.724
+ },
+ {
+  "word": "milk",
+  "start": 12.764,
+  "end": 12.964
+ },
+ {
+  "word": "each",
+  "start": 13.044,
+  "end": 13.204
+ },
+ {
+  "word": "one",
+  "start": 13.284,
+  "end": 13.444
+ },
+ {
+  "word": "gave.",
+  "start": 13.484,
+  "end": 14.164
+ },
+ {
+  "word": "Daisy,",
+  "start": 14.204,
+  "end": 14.804
+ },
+ {
+  "word": "eight.",
+  "start": 14.964,
+  "end": 15.444
+ },
+ {
+  "word": "Abby,",
+  "start": 15.524,
+  "end": 16.084
+ },
+ {
+  "word": "eight.",
+  "start": 16.164,
+  "end": 16.884
+ },
+ {
+  "word": "Moo,",
+  "start": 16.964,
+  "end": 17.524
+ },
+ {
+  "word": "five.",
+  "start": 17.724,
+  "end": 18.324
+ },
+ {
+  "word": "Zip,",
+  "start": 18.444,
+  "end": 18.884
+ },
+ {
+  "word": "nine.",
+  "start": 19.044,
+  "end": 19.684
+ },
+ {
+  "word": "We",
+  "start": 19.764,
+  "end": 19.844
+ },
+ {
+  "word": "want",
+  "start": 19.924,
+  "end": 20.004
+ },
+ {
+  "word": "the",
+  "start": 20.084,
+  "end": 20.164
+ },
+ {
+  "word": "two",
+  "start": 20.244,
+  "end": 20.324
+ },
+ {
+  "word": "cows",
+  "start": 20.484,
+  "end": 20.724
+ },
+ {
+  "word": "who",
+  "start": 20.804,
+  "end": 20.884
+ },
+ {
+  "word": "gave",
+  "start": 20.937,
+  "end": 21.044
+ },
+ {
+  "word": "the",
+  "start": 21.124,
+  "end": 21.204
+ },
+ {
+  "word": "most",
+  "start": 21.284,
+  "end": 21.524
+ },
+ {
+  "word": "milk.",
+  "start": 21.604,
+  "end": 22.164
+ },
+ {
+  "word": "And",
+  "start": 22.284,
+  "end": 22.404
+ },
+ {
+  "word": "if",
+  "start": 22.484,
+  "end": 22.564
+ },
+ {
+  "word": "two",
+  "start": 22.644,
+  "end": 22.724
+ },
+ {
+  "word": "cows",
+  "start": 22.764,
+  "end": 23.044
+ },
+ {
+  "word": "tie,",
+  "start": 23.244,
+  "end": 23.604
+ },
+ {
+  "word": "the",
+  "start": 23.684,
+  "end": 23.764
+ },
+ {
+  "word": "one",
+  "start": 23.844,
+  "end": 23.924
+ },
+ {
+  "word": "whose",
+  "start": 24.004,
+  "end": 24.164
+ },
+ {
+  "word": "name",
+  "start": 24.244,
+  "end": 24.404
+ },
+ {
+  "word": "comes",
+  "start": 24.484,
+  "end": 24.724
+ },
+ {
+  "word": "first",
+  "start": 24.804,
+  "end": 25.044
+ },
+ {
+  "word": "in",
+  "start": 25.084,
+  "end": 25.124
+ },
+ {
+  "word": "the",
+  "start": 25.204,
+  "end": 25.284
+ },
+ {
+  "word": "alphabet",
+  "start": 25.524,
+  "end": 25.764
+ },
+ {
+  "word": "wins.",
+  "start": 25.844,
+  "end": 26.724
+ },
+ {
+  "word": "Each",
+  "start": 26.804,
+  "end": 26.964
+ },
+ {
+  "word": "cow",
+  "start": 27.044,
+  "end": 27.284
+ },
+ {
+  "word": "is",
+  "start": 27.364,
+  "end": 27.444
+ },
+ {
+  "word": "a",
+  "start": 27.484,
+  "end": 27.524
+ },
+ {
+  "word": "pair,",
+  "start": 27.604,
+  "end": 28.084
+ },
+ {
+  "word": "a",
+  "start": 28.164,
+  "end": 28.244
+ },
+ {
+  "word": "name",
+  "start": 28.404,
+  "end": 28.564
+ },
+ {
+  "word": "and",
+  "start": 28.604,
+  "end": 28.644
+ },
+ {
+  "word": "a",
+  "start": 28.724,
+  "end": 28.804
+ },
+ {
+  "word": "number,",
+  "start": 28.964,
+  "end": 29.204
+ },
+ {
+  "word": "and",
+  "start": 29.324,
+  "end": 29.444
+ },
+ {
+  "word": "I",
+  "start": 29.604,
+  "end": 29.657
+ },
+ {
+  "word": "keep",
+  "start": 29.711,
+  "end": 29.764
+ },
+ {
+  "word": "them",
+  "start": 29.844,
+  "end": 29.924
+ },
+ {
+  "word": "together.",
+  "start": 29.964,
+  "end": 30.831
+ },
+ {
+  "word": "Then",
+  "start": 30.937,
+  "end": 31.044
+ },
+ {
+  "word": "I",
+  "start": 31.204,
+  "end": 31.284
+ },
+ {
+  "word": "sort",
+  "start": 31.364,
+  "end": 31.444
+ },
+ {
+  "word": "by",
+  "start": 31.524,
+  "end": 31.604
+ },
+ {
+  "word": "two",
+  "start": 31.684,
+  "end": 31.844
+ },
+ {
+  "word": "things.",
+  "start": 31.924,
+  "end": 32.644
+ },
+ {
+  "word": "First,",
+  "start": 32.844,
+  "end": 33.284
+ },
+ {
+  "word": "most",
+  "start": 33.404,
+  "end": 33.524
+ },
+ {
+  "word": "milk.",
+  "start": 33.604,
+  "end": 34.244
+ },
+ {
+  "word": "Then,",
+  "start": 34.364,
+  "end": 34.644
+ },
+ {
+  "word": "for",
+  "start": 34.724,
+  "end": 34.804
+ },
+ {
+  "word": "ties,",
+  "start": 35.044,
+  "end": 35.444
+ },
+ {
+  "word": "the",
+  "start": 35.524,
+  "end": 35.604
+ },
+ {
+  "word": "name.",
+  "start": 35.724,
+  "end": 36.324
+ },
+ {
+  "word": "Zip",
+  "start": 36.404,
+  "end": 36.644
+ },
+ {
+  "word": "has",
+  "start": 36.724,
+  "end": 36.804
+ },
+ {
+  "word": "the",
+  "start": 36.884,
+  "end": 36.964
+ },
+ {
+  "word": "most,",
+  "start": 37.124,
+  "end": 37.444
+ },
+ {
+  "word": "so",
+  "start": 37.564,
+  "end": 37.684
+ },
+ {
+  "word": "Zip",
+  "start": 37.844,
+  "end": 38.004
+ },
+ {
+  "word": "goes",
+  "start": 38.044,
+  "end": 38.244
+ },
+ {
+  "word": "first.",
+  "start": 38.404,
+  "end": 38.964
+ },
+ {
+  "word": "Abby",
+  "start": 39.044,
+  "end": 39.364
+ },
+ {
+  "word": "and",
+  "start": 39.444,
+  "end": 39.524
+ },
+ {
+  "word": "Daisy",
+  "start": 39.564,
+  "end": 39.924
+ },
+ {
+  "word": "tie",
+  "start": 40.044,
+  "end": 40.164
+ },
+ {
+  "word": "at",
+  "start": 40.244,
+  "end": 40.324
+ },
+ {
+  "word": "eight,",
+  "start": 40.404,
+  "end": 40.804
+ },
+ {
+  "word": "and",
+  "start": 40.924,
+  "end": 41.044
+ },
+ {
+  "word": "Abby",
+  "start": 41.124,
+  "end": 41.364
+ },
+ {
+  "word": "comes",
+  "start": 41.444,
+  "end": 41.604
+ },
+ {
+  "word": "first",
+  "start": 41.684,
+  "end": 41.844
+ },
+ {
+  "word": "in",
+  "start": 41.924,
+  "end": 41.964
+ },
+ {
+  "word": "the",
+  "start": 42.004,
+  "end": 42.084
+ },
+ {
+  "word": "alphabet.",
+  "start": 42.284,
+  "end": 42.884
+ },
+ {
+  "word": "Moo",
+  "start": 42.964,
+  "end": 43.124
+ },
+ {
+  "word": "goes",
+  "start": 43.204,
+  "end": 43.444
+ },
+ {
+  "word": "last.",
+  "start": 43.644,
+  "end": 44.164
+ },
+ {
+  "word": "So",
+  "start": 44.244,
+  "end": 44.324
+ },
+ {
+  "word": "the",
+  "start": 44.404,
+  "end": 44.484
+ },
+ {
+  "word": "top",
+  "start": 44.604,
+  "end": 44.724
+ },
+ {
+  "word": "two",
+  "start": 44.804,
+  "end": 45.044
+ },
+ {
+  "word": "are",
+  "start": 45.164,
+  "end": 45.284
+ },
+ {
+  "word": "Zip",
+  "start": 45.404,
+  "end": 45.524
+ },
+ {
+  "word": "and",
+  "start": 45.604,
+  "end": 45.764
+ },
+ {
+  "word": "Abby.",
+  "start": 45.844,
+  "end": 46.564
+ },
+ {
+  "word": "In",
+  "start": 46.644,
+  "end": 46.724
+ },
+ {
+  "word": "Python,",
+  "start": 47.004,
+  "end": 47.324
+ },
+ {
+  "word": "the",
+  "start": 47.364,
+  "end": 47.524
+ },
+ {
+  "word": "key",
+  "start": 47.604,
+  "end": 47.844
+ },
+ {
+  "word": "says",
+  "start": 47.924,
+  "end": 48.164
+ },
+ {
+  "word": "what",
+  "start": 48.244,
+  "end": 48.324
+ },
+ {
+  "word": "to",
+  "start": 48.404,
+  "end": 48.484
+ },
+ {
+  "word": "sort",
+  "start": 48.604,
+  "end": 48.724
+ },
+ {
+  "word": "by.",
+  "start": 48.844,
+  "end": 49.364
+ },
+ {
+  "word": "Minus",
+  "start": 49.444,
+  "end": 49.684
+ },
+ {
+  "word": "the",
+  "start": 49.764,
+  "end": 49.844
+ },
+ {
+  "word": "milk,",
+  "start": 49.884,
+  "end": 50.284
+ },
+ {
+  "word": "so",
+  "start": 50.324,
+  "end": 50.484
+ },
+ {
+  "word": "the",
+  "start": 50.564,
+  "end": 50.644
+ },
+ {
+  "word": "biggest",
+  "start": 50.684,
+  "end": 50.884
+ },
+ {
+  "word": "amount",
+  "start": 50.964,
+  "end": 51.204
+ },
+ {
+  "word": "comes",
+  "start": 51.324,
+  "end": 51.444
+ },
+ {
+  "word": "first,",
+  "start": 51.524,
+  "end": 52.084
+ },
+ {
+  "word": "and",
+  "start": 52.164,
+  "end": 52.244
+ },
+ {
+  "word": "then",
+  "start": 52.324,
+  "end": 52.564
+ },
+ {
+  "word": "the",
+  "start": 52.604,
+  "end": 52.644
+ },
+ {
+  "word": "name.",
+  "start": 52.724,
+  "end": 53.404
+ },
+ {
+  "word": "Print",
+  "start": 53.444,
+  "end": 53.604
+ },
+ {
+  "word": "the",
+  "start": 53.684,
+  "end": 53.764
+ },
+ {
+  "word": "first",
+  "start": 53.844,
+  "end": 54.084
+ },
+ {
+  "word": "two",
+  "start": 54.164,
+  "end": 54.244
+ },
+ {
+  "word": "names.",
+  "start": 54.604,
+  "end": 55.004
+ },
+ {
+  "word": "It",
+  "start": 55.044,
+  "end": 55.124
+ },
+ {
+  "word": "prints",
+  "start": 55.204,
+  "end": 55.444
+ },
+ {
+  "word": "Zip,",
+  "start": 55.524,
+  "end": 55.964
+ },
+ {
+  "word": "then",
+  "start": 56.004,
+  "end": 56.244
+ },
+ {
+  "word": "Abby.",
+  "start": 56.324,
+  "end": 57.084
+ },
+ {
+  "word": "So,",
+  "start": 57.124,
+  "end": 57.684
+ },
+ {
+  "word": "sort",
+  "start": 57.764,
+  "end": 57.844
+ },
+ {
+  "word": "first,",
+  "start": 57.924,
+  "end": 58.484
+ },
+ {
+  "word": "then",
+  "start": 58.564,
+  "end": 58.804
+ },
+ {
+  "word": "walk",
+  "start": 58.924,
+  "end": 59.044
+ },
+ {
+  "word": "through",
+  "start": 59.124,
+  "end": 59.204
+ },
+ {
+  "word": "the",
+  "start": 59.244,
+  "end": 59.284
+ },
+ {
+  "word": "list",
+  "start": 59.364,
+  "end": 59.524
+ },
+ {
+  "word": "from",
+  "start": 59.604,
+  "end": 59.764
+ },
+ {
+  "word": "left",
+  "start": 59.844,
+  "end": 60.004
+ },
+ {
+  "word": "to",
+  "start": 60.084,
+  "end": 60.164
+ },
+ {
+  "word": "right.",
+  "start": 60.244,
+  "end": 60.844
+ },
+ {
+  "word": "Equal",
+  "start": 60.884,
+  "end": 61.124
+ },
+ {
+  "word": "items",
+  "start": 61.204,
+  "end": 61.524
+ },
+ {
+  "word": "end",
+  "start": 61.604,
+  "end": 61.684
+ },
+ {
+  "word": "up",
+  "start": 61.764,
+  "end": 61.844
+ },
+ {
+  "word": "next",
+  "start": 61.924,
+  "end": 62.084
+ },
+ {
+  "word": "to",
+  "start": 62.124,
+  "end": 62.164
+ },
+ {
+  "word": "each",
+  "start": 62.244,
+  "end": 62.324
+ },
+ {
+  "word": "other,",
+  "start": 62.484,
+  "end": 62.684
+ },
+ {
+  "word": "and",
+  "start": 62.724,
+  "end": 62.804
+ },
+ {
+  "word": "the",
+  "start": 62.884,
+  "end": 62.964
+ },
+ {
+  "word": "biggest",
+  "start": 63.044,
+  "end": 63.284
+ },
+ {
+  "word": "and",
+  "start": 63.364,
+  "end": 63.444
+ },
+ {
+  "word": "smallest",
+  "start": 63.524,
+  "end": 64.004
+ },
+ {
+  "word": "sit",
+  "start": 64.084,
+  "end": 64.164
+ },
+ {
+  "word": "at",
+  "start": 64.204,
+  "end": 64.244
+ },
+ {
+  "word": "the",
+  "start": 64.324,
+  "end": 64.404
+ },
+ {
+  "word": "ends.",
+  "start": 64.484,
+  "end": 65.164
+ },
+ {
+  "word": "Just",
+  "start": 65.204,
+  "end": 65.364
+ },
+ {
+  "word": "keep",
+  "start": 65.484,
+  "end": 65.604
+ },
+ {
+  "word": "things",
+  "start": 65.724,
+  "end": 65.844
+ },
+ {
+  "word": "that",
+  "start": 65.884,
+  "end": 65.924
+ },
+ {
+  "word": "belong",
+  "start": 66.004,
+  "end": 66.324
+ },
+ {
+  "word": "together",
+  "start": 66.404,
+  "end": 66.724
+ },
+ {
+  "word": "in",
+  "start": 66.804,
+  "end": 66.884
+ },
+ {
+  "word": "one",
+  "start": 66.964,
+  "end": 67.204
+ },
+ {
+  "word": "pair.",
+  "start": 67.604,
+  "end": 68.044
+ },
+ {
+  "word": "The",
+  "start": 68.084,
+  "end": 68.164
+ },
+ {
+  "word": "classic",
+  "start": 68.244,
+  "end": 68.644
+ },
+ {
+  "word": "mistake",
+  "start": 68.764,
+  "end": 69.044
+ },
+ {
+  "word": "is",
+  "start": 69.124,
+  "end": 69.204
+ },
+ {
+  "word": "sorting",
+  "start": 69.284,
+  "end": 69.524
+ },
+ {
+  "word": "by",
+  "start": 69.644,
+  "end": 69.764
+ },
+ {
+  "word": "milk",
+  "start": 69.804,
+  "end": 70.084
+ },
+ {
+  "word": "only,",
+  "start": 70.164,
+  "end": 70.617
+ },
+ {
+  "word": "and",
+  "start": 70.671,
+  "end": 70.724
+ },
+ {
+  "word": "forgetting",
+  "start": 70.844,
+  "end": 71.044
+ },
+ {
+  "word": "the",
+  "start": 71.124,
+  "end": 71.204
+ },
+ {
+  "word": "tie",
+  "start": 71.284,
+  "end": 71.524
+ },
+ {
+  "word": "rule.",
+  "start": 71.604,
+  "end": 72.204
+ },
+ {
+  "word": "Python",
+  "start": 72.244,
+  "end": 72.644
+ },
+ {
+  "word": "keeps",
+  "start": 72.684,
+  "end": 72.964
+ },
+ {
+  "word": "tied",
+  "start": 73.004,
+  "end": 73.204
+ },
+ {
+  "word": "cows",
+  "start": 73.284,
+  "end": 73.524
+ },
+ {
+  "word": "in",
+  "start": 73.604,
+  "end": 73.684
+ },
+ {
+  "word": "the",
+  "start": 73.764,
+  "end": 73.844
+ },
+ {
+  "word": "order",
+  "start": 73.964,
+  "end": 74.084
+ },
+ {
+  "word": "they",
+  "start": 74.164,
+  "end": 74.324
+ },
+ {
+  "word": "came",
+  "start": 74.444,
+  "end": 74.564
+ },
+ {
+  "word": "in,",
+  "start": 74.644,
+  "end": 74.924
+ },
+ {
+  "word": "so",
+  "start": 74.964,
+  "end": 75.204
+ },
+ {
+  "word": "Daisy",
+  "start": 75.244,
+  "end": 75.604
+ },
+ {
+  "word": "stays",
+  "start": 75.684,
+  "end": 75.844
+ },
+ {
+  "word": "in",
+  "start": 75.924,
+  "end": 76.004
+ },
+ {
+  "word": "front",
+  "start": 76.084,
+  "end": 76.164
+ },
+ {
+  "word": "of",
+  "start": 76.244,
+  "end": 76.324
+ },
+ {
+  "word": "Abby,",
+  "start": 76.404,
+  "end": 76.857
+ },
+ {
+  "word": "and",
+  "start": 76.911,
+  "end": 76.964
+ },
+ {
+  "word": "you",
+  "start": 77.044,
+  "end": 77.124
+ },
+ {
+  "word": "print",
+  "start": 77.324,
+  "end": 77.524
+ },
+ {
+  "word": "Zip",
+  "start": 77.604,
+  "end": 77.844
+ },
+ {
+  "word": "and",
+  "start": 77.924,
+  "end": 78.004
+ },
+ {
+  "word": "Daisy.",
+  "start": 78.044,
+  "end": 78.884
+ },
+ {
+  "word": "Wrong.",
+  "start": 78.964,
+  "end": 79.724
+ },
+ {
+  "word": "Read",
+  "start": 79.764,
+  "end": 79.924
+ },
+ {
+  "word": "the",
+  "start": 80.004,
+  "end": 80.084
+ },
+ {
+  "word": "tie",
+  "start": 80.164,
+  "end": 80.404
+ },
+ {
+  "word": "rule",
+  "start": 80.524,
+  "end": 80.644
+ },
+ {
+  "word": "twice.",
+  "start": 80.724,
+  "end": 81.644
+ },
+ {
+  "word": "The",
+  "start": 81.684,
+  "end": 81.764
+ },
+ {
+  "word": "other",
+  "start": 81.844,
+  "end": 82.004
+ },
+ {
+  "word": "one",
+  "start": 82.084,
+  "end": 82.244
+ },
+ {
+  "word": "is",
+  "start": 82.324,
+  "end": 82.404
+ },
+ {
+  "word": "sorting",
+  "start": 82.604,
+  "end": 82.804
+ },
+ {
+  "word": "just",
+  "start": 82.884,
+  "end": 83.044
+ },
+ {
+  "word": "the",
+  "start": 83.124,
+  "end": 83.204
+ },
+ {
+  "word": "milk",
+  "start": 83.244,
+  "end": 83.444
+ },
+ {
+  "word": "numbers",
+  "start": 83.524,
+  "end": 83.764
+ },
+ {
+  "word": "by",
+  "start": 83.844,
+  "end": 83.924
+ },
+ {
+  "word": "themselves.",
+  "start": 84.004,
+  "end": 84.924
+ },
+ {
+  "word": "You'd",
+  "start": 84.964,
+  "end": 85.124
+ },
+ {
+  "word": "know",
+  "start": 85.204,
+  "end": 85.284
+ },
+ {
+  "word": "the",
+  "start": 85.364,
+  "end": 85.444
+ },
+ {
+  "word": "top",
+  "start": 85.564,
+  "end": 85.684
+ },
+ {
+  "word": "amount",
+  "start": 85.804,
+  "end": 85.924
+ },
+ {
+  "word": "is",
+  "start": 86.004,
+  "end": 86.164
+ },
+ {
+  "word": "nine,",
+  "start": 86.244,
+  "end": 86.684
+ },
+ {
+  "word": "but",
+  "start": 86.724,
+  "end": 86.884
+ },
+ {
+  "word": "you'd",
+  "start": 86.964,
+  "end": 87.044
+ },
+ {
+  "word": "have",
+  "start": 87.124,
+  "end": 87.364
+ },
+ {
+  "word": "no",
+  "start": 87.444,
+  "end": 87.524
+ },
+ {
+  "word": "idea",
+  "start": 87.604,
+  "end": 87.924
+ },
+ {
+  "word": "which",
+  "start": 88.004,
+  "end": 88.084
+ },
+ {
+  "word": "cow",
+  "start": 88.164,
+  "end": 88.404
+ },
+ {
+  "word": "gave",
+  "start": 88.444,
+  "end": 88.564
+ },
+ {
+  "word": "it.",
+  "start": 88.644,
+  "end": 89.164
+ },
+ {
+  "word": "Now",
+  "start": 89.204,
+  "end": 89.364
+ },
+ {
+  "word": "try",
+  "start": 89.444,
+  "end": 89.524
+ },
+ {
+  "word": "it",
+  "start": 89.604,
+  "end": 89.684
+ },
+ {
+  "word": "on",
+  "start": 89.764,
+  "end": 89.844
+ },
+ {
+  "word": "Race",
+  "start": 89.964,
+  "end": 90.084
+ },
+ {
+  "word": "Podium.",
+  "start": 90.164,
+  "end": 90.724
+ }
+]

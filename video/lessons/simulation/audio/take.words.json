@@ -1,0 +1,1407 @@
+[
+ {
+  "word": "Some",
+  "start": 0.16,
+  "end": 0.32
+ },
+ {
+  "word": "problems",
+  "start": 0.4,
+  "end": 0.88
+ },
+ {
+  "word": "don't",
+  "start": 0.96,
+  "end": 1.2
+ },
+ {
+  "word": "need",
+  "start": 1.28,
+  "end": 1.36
+ },
+ {
+  "word": "a",
+  "start": 1.44,
+  "end": 1.48
+ },
+ {
+  "word": "clever",
+  "start": 1.52,
+  "end": 1.84
+ },
+ {
+  "word": "trick.",
+  "start": 1.88,
+  "end": 2.56
+ },
+ {
+  "word": "You",
+  "start": 2.6,
+  "end": 2.64
+ },
+ {
+  "word": "just",
+  "start": 2.72,
+  "end": 2.88
+ },
+ {
+  "word": "do",
+  "start": 2.96,
+  "end": 3.04
+ },
+ {
+  "word": "exactly",
+  "start": 3.28,
+  "end": 3.68
+ },
+ {
+  "word": "what",
+  "start": 3.72,
+  "end": 3.76
+ },
+ {
+  "word": "the",
+  "start": 3.84,
+  "end": 3.92
+ },
+ {
+  "word": "story",
+  "start": 4.0,
+  "end": 4.24
+ },
+ {
+  "word": "says,",
+  "start": 4.32,
+  "end": 4.96
+ },
+ {
+  "word": "one",
+  "start": 5.04,
+  "end": 5.12
+ },
+ {
+  "word": "step",
+  "start": 5.28,
+  "end": 5.44
+ },
+ {
+  "word": "at",
+  "start": 5.48,
+  "end": 5.52
+ },
+ {
+  "word": "a",
+  "start": 5.6,
+  "end": 5.64
+ },
+ {
+  "word": "time.",
+  "start": 5.68,
+  "end": 6.48
+ },
+ {
+  "word": "That's",
+  "start": 6.56,
+  "end": 6.72
+ },
+ {
+  "word": "called",
+  "start": 6.84,
+  "end": 6.96
+ },
+ {
+  "word": "simulation.",
+  "start": 7.04,
+  "end": 8.16
+ },
+ {
+  "word": "Here's",
+  "start": 8.24,
+  "end": 8.36
+ },
+ {
+  "word": "a",
+  "start": 8.4,
+  "end": 8.48
+ },
+ {
+  "word": "tiny",
+  "start": 8.64,
+  "end": 8.8
+ },
+ {
+  "word": "one.",
+  "start": 8.88,
+  "end": 9.36
+ },
+ {
+  "word": "A",
+  "start": 9.44,
+  "end": 9.52
+ },
+ {
+  "word": "cow",
+  "start": 9.6,
+  "end": 9.84
+ },
+ {
+  "word": "stands",
+  "start": 9.92,
+  "end": 10.16
+ },
+ {
+  "word": "on",
+  "start": 10.24,
+  "end": 10.32
+ },
+ {
+  "word": "step",
+  "start": 10.4,
+  "end": 10.64
+ },
+ {
+  "word": "zero",
+  "start": 10.72,
+  "end": 11.04
+ },
+ {
+  "word": "of",
+  "start": 11.12,
+  "end": 11.2
+ },
+ {
+  "word": "a",
+  "start": 11.24,
+  "end": 11.28
+ },
+ {
+  "word": "staircase",
+  "start": 11.36,
+  "end": 11.84
+ },
+ {
+  "word": "with",
+  "start": 11.96,
+  "end": 12.08
+ },
+ {
+  "word": "ten",
+  "start": 12.2,
+  "end": 12.32
+ },
+ {
+  "word": "steps.",
+  "start": 12.4,
+  "end": 13.2
+ },
+ {
+  "word": "She",
+  "start": 13.28,
+  "end": 13.36
+ },
+ {
+  "word": "gets",
+  "start": 13.48,
+  "end": 13.6
+ },
+ {
+  "word": "moves",
+  "start": 13.68,
+  "end": 13.92
+ },
+ {
+  "word": "like",
+  "start": 14.0,
+  "end": 14.24
+ },
+ {
+  "word": "plus",
+  "start": 14.4,
+  "end": 14.56
+ },
+ {
+  "word": "three,",
+  "start": 14.8,
+  "end": 15.08
+ },
+ {
+  "word": "minus",
+  "start": 15.12,
+  "end": 15.36
+ },
+ {
+  "word": "five,",
+  "start": 15.44,
+  "end": 15.92
+ },
+ {
+  "word": "plus",
+  "start": 16.04,
+  "end": 16.16
+ },
+ {
+  "word": "four.",
+  "start": 16.24,
+  "end": 16.96
+ },
+ {
+  "word": "She",
+  "start": 17.04,
+  "end": 17.12
+ },
+ {
+  "word": "can",
+  "start": 17.24,
+  "end": 17.36
+ },
+ {
+  "word": "never",
+  "start": 17.44,
+  "end": 17.68
+ },
+ {
+  "word": "go",
+  "start": 17.76,
+  "end": 17.84
+ },
+ {
+  "word": "below",
+  "start": 17.96,
+  "end": 18.08
+ },
+ {
+  "word": "step",
+  "start": 18.16,
+  "end": 18.4
+ },
+ {
+  "word": "zero,",
+  "start": 18.48,
+  "end": 18.92
+ },
+ {
+  "word": "and",
+  "start": 18.96,
+  "end": 19.2
+ },
+ {
+  "word": "if",
+  "start": 19.24,
+  "end": 19.28
+ },
+ {
+  "word": "she",
+  "start": 19.36,
+  "end": 19.52
+ },
+ {
+  "word": "reaches",
+  "start": 19.6,
+  "end": 19.76
+ },
+ {
+  "word": "step",
+  "start": 19.84,
+  "end": 20.08
+ },
+ {
+  "word": "ten,",
+  "start": 20.2,
+  "end": 20.56
+ },
+ {
+  "word": "she",
+  "start": 20.64,
+  "end": 20.72
+ },
+ {
+  "word": "stops",
+  "start": 20.88,
+  "end": 21.04
+ },
+ {
+  "word": "there.",
+  "start": 21.4,
+  "end": 21.8
+ },
+ {
+  "word": "First,",
+  "start": 21.84,
+  "end": 22.28
+ },
+ {
+  "word": "I",
+  "start": 22.32,
+  "end": 22.36
+ },
+ {
+  "word": "decide",
+  "start": 22.4,
+  "end": 22.72
+ },
+ {
+  "word": "what",
+  "start": 22.76,
+  "end": 22.8
+ },
+ {
+  "word": "the",
+  "start": 22.88,
+  "end": 22.96
+ },
+ {
+  "word": "state",
+  "start": 23.12,
+  "end": 23.28
+ },
+ {
+  "word": "is.",
+  "start": 23.4,
+  "end": 23.92
+ },
+ {
+  "word": "Here",
+  "start": 24.08,
+  "end": 24.24
+ },
+ {
+  "word": "it's",
+  "start": 24.32,
+  "end": 24.48
+ },
+ {
+  "word": "just",
+  "start": 24.6,
+  "end": 24.72
+ },
+ {
+  "word": "one",
+  "start": 24.8,
+  "end": 24.96
+ },
+ {
+  "word": "number,",
+  "start": 25.12,
+  "end": 25.44
+ },
+ {
+  "word": "her",
+  "start": 25.52,
+  "end": 25.6
+ },
+ {
+  "word": "step.",
+  "start": 25.68,
+  "end": 26.24
+ },
+ {
+  "word": "It",
+  "start": 26.32,
+  "end": 26.4
+ },
+ {
+  "word": "starts",
+  "start": 26.48,
+  "end": 26.64
+ },
+ {
+  "word": "at",
+  "start": 26.72,
+  "end": 26.8
+ },
+ {
+  "word": "zero.",
+  "start": 26.88,
+  "end": 27.68
+ },
+ {
+  "word": "Now",
+  "start": 27.76,
+  "end": 27.92
+ },
+ {
+  "word": "I",
+  "start": 28.08,
+  "end": 28.107
+ },
+ {
+  "word": "go",
+  "start": 28.133,
+  "end": 28.16
+ },
+ {
+  "word": "through",
+  "start": 28.24,
+  "end": 28.4
+ },
+ {
+  "word": "the",
+  "start": 28.44,
+  "end": 28.48
+ },
+ {
+  "word": "moves",
+  "start": 28.56,
+  "end": 28.72
+ },
+ {
+  "word": "in",
+  "start": 28.8,
+  "end": 28.88
+ },
+ {
+  "word": "order.",
+  "start": 28.96,
+  "end": 29.6
+ },
+ {
+  "word": "Plus",
+  "start": 29.72,
+  "end": 29.84
+ },
+ {
+  "word": "three,",
+  "start": 29.92,
+  "end": 30.4
+ },
+ {
+  "word": "the",
+  "start": 30.48,
+  "end": 30.56
+ },
+ {
+  "word": "step",
+  "start": 30.68,
+  "end": 30.8
+ },
+ {
+  "word": "becomes",
+  "start": 30.88,
+  "end": 31.2
+ },
+ {
+  "word": "three.",
+  "start": 31.28,
+  "end": 31.92
+ },
+ {
+  "word": "Minus",
+  "start": 32.04,
+  "end": 32.16
+ },
+ {
+  "word": "five.",
+  "start": 32.32,
+  "end": 32.96
+ },
+ {
+  "word": "That's",
+  "start": 33.04,
+  "end": 33.28
+ },
+ {
+  "word": "minus",
+  "start": 33.48,
+  "end": 33.68
+ },
+ {
+  "word": "two,",
+  "start": 33.76,
+  "end": 34.16
+ },
+ {
+  "word": "but",
+  "start": 34.28,
+  "end": 34.4
+ },
+ {
+  "word": "she",
+  "start": 34.48,
+  "end": 34.56
+ },
+ {
+  "word": "can't",
+  "start": 34.64,
+  "end": 34.8
+ },
+ {
+  "word": "go",
+  "start": 34.88,
+  "end": 34.96
+ },
+ {
+  "word": "below",
+  "start": 35.04,
+  "end": 35.28
+ },
+ {
+  "word": "zero,",
+  "start": 35.36,
+  "end": 35.84
+ },
+ {
+  "word": "so",
+  "start": 35.96,
+  "end": 36.08
+ },
+ {
+  "word": "the",
+  "start": 36.12,
+  "end": 36.16
+ },
+ {
+  "word": "step",
+  "start": 36.28,
+  "end": 36.4
+ },
+ {
+  "word": "becomes",
+  "start": 36.48,
+  "end": 36.72
+ },
+ {
+  "word": "zero.",
+  "start": 36.8,
+  "end": 37.56
+ },
+ {
+  "word": "Plus",
+  "start": 37.6,
+  "end": 37.84
+ },
+ {
+  "word": "four,",
+  "start": 38.12,
+  "end": 38.44
+ },
+ {
+  "word": "the",
+  "start": 38.48,
+  "end": 38.56
+ },
+ {
+  "word": "step",
+  "start": 38.64,
+  "end": 38.8
+ },
+ {
+  "word": "becomes",
+  "start": 38.88,
+  "end": 39.28
+ },
+ {
+  "word": "four.",
+  "start": 39.36,
+  "end": 40.027
+ },
+ {
+  "word": "The",
+  "start": 40.053,
+  "end": 40.08
+ },
+ {
+  "word": "answer",
+  "start": 40.16,
+  "end": 40.56
+ },
+ {
+  "word": "is",
+  "start": 40.64,
+  "end": 40.72
+ },
+ {
+  "word": "four.",
+  "start": 40.8,
+  "end": 41.6
+ },
+ {
+  "word": "In",
+  "start": 41.68,
+  "end": 41.76
+ },
+ {
+  "word": "code,",
+  "start": 41.96,
+  "end": 42.2
+ },
+ {
+  "word": "that's",
+  "start": 42.24,
+  "end": 42.56
+ },
+ {
+  "word": "one",
+  "start": 42.64,
+  "end": 42.8
+ },
+ {
+  "word": "loop.",
+  "start": 43.12,
+  "end": 43.48
+ },
+ {
+  "word": "Add",
+  "start": 43.52,
+  "end": 43.68
+ },
+ {
+  "word": "the",
+  "start": 43.72,
+  "end": 43.76
+ },
+ {
+  "word": "move.",
+  "start": 43.84,
+  "end": 44.56
+ },
+ {
+  "word": "Then,",
+  "start": 44.76,
+  "end": 45.0
+ },
+ {
+  "word": "right",
+  "start": 45.04,
+  "end": 45.12
+ },
+ {
+  "word": "away,",
+  "start": 45.28,
+  "end": 45.733
+ },
+ {
+  "word": "check",
+  "start": 45.787,
+  "end": 45.84
+ },
+ {
+  "word": "the",
+  "start": 45.92,
+  "end": 46.0
+ },
+ {
+  "word": "special",
+  "start": 46.16,
+  "end": 46.32
+ },
+ {
+  "word": "rules.",
+  "start": 46.4,
+  "end": 47.08
+ },
+ {
+  "word": "Below",
+  "start": 47.12,
+  "end": 47.36
+ },
+ {
+  "word": "zero?",
+  "start": 47.68,
+  "end": 48.04
+ },
+ {
+  "word": "Set",
+  "start": 48.08,
+  "end": 48.16
+ },
+ {
+  "word": "it",
+  "start": 48.24,
+  "end": 48.32
+ },
+ {
+  "word": "to",
+  "start": 48.36,
+  "end": 48.4
+ },
+ {
+  "word": "zero.",
+  "start": 48.48,
+  "end": 49.16
+ },
+ {
+  "word": "Ten",
+  "start": 49.2,
+  "end": 49.28
+ },
+ {
+  "word": "or",
+  "start": 49.36,
+  "end": 49.44
+ },
+ {
+  "word": "more?",
+  "start": 49.72,
+  "end": 50.04
+ },
+ {
+  "word": "Set",
+  "start": 50.08,
+  "end": 50.16
+ },
+ {
+  "word": "it",
+  "start": 50.2,
+  "end": 50.24
+ },
+ {
+  "word": "to",
+  "start": 50.32,
+  "end": 50.4
+ },
+ {
+  "word": "ten,",
+  "start": 50.48,
+  "end": 50.92
+ },
+ {
+  "word": "and",
+  "start": 50.96,
+  "end": 51.12
+ },
+ {
+  "word": "stop.",
+  "start": 51.2,
+  "end": 51.947
+ },
+ {
+  "word": "When",
+  "start": 51.973,
+  "end": 52.0
+ },
+ {
+  "word": "the",
+  "start": 52.08,
+  "end": 52.16
+ },
+ {
+  "word": "loop",
+  "start": 52.28,
+  "end": 52.4
+ },
+ {
+  "word": "ends,",
+  "start": 52.48,
+  "end": 52.92
+ },
+ {
+  "word": "print",
+  "start": 52.96,
+  "end": 53.12
+ },
+ {
+  "word": "the",
+  "start": 53.2,
+  "end": 53.28
+ },
+ {
+  "word": "step.",
+  "start": 53.64,
+  "end": 54.04
+ },
+ {
+  "word": "Run",
+  "start": 54.08,
+  "end": 54.24
+ },
+ {
+  "word": "it,",
+  "start": 54.32,
+  "end": 54.64
+ },
+ {
+  "word": "and",
+  "start": 54.72,
+  "end": 54.8
+ },
+ {
+  "word": "it",
+  "start": 54.88,
+  "end": 54.96
+ },
+ {
+  "word": "prints",
+  "start": 55.08,
+  "end": 55.2
+ },
+ {
+  "word": "four.",
+  "start": 55.28,
+  "end": 55.96
+ },
+ {
+  "word": "That's",
+  "start": 56.0,
+  "end": 56.16
+ },
+ {
+  "word": "the",
+  "start": 56.24,
+  "end": 56.4
+ },
+ {
+  "word": "whole",
+  "start": 56.52,
+  "end": 56.64
+ },
+ {
+  "word": "recipe.",
+  "start": 57.08,
+  "end": 57.573
+ },
+ {
+  "word": "Pick",
+  "start": 57.627,
+  "end": 57.68
+ },
+ {
+  "word": "your",
+  "start": 57.76,
+  "end": 57.84
+ },
+ {
+  "word": "state.",
+  "start": 57.92,
+  "end": 58.52
+ },
+ {
+  "word": "Go",
+  "start": 58.56,
+  "end": 58.72
+ },
+ {
+  "word": "through",
+  "start": 58.8,
+  "end": 58.88
+ },
+ {
+  "word": "the",
+  "start": 58.96,
+  "end": 59.0
+ },
+ {
+  "word": "events",
+  "start": 59.04,
+  "end": 59.28
+ },
+ {
+  "word": "in",
+  "start": 59.36,
+  "end": 59.44
+ },
+ {
+  "word": "order.",
+  "start": 59.52,
+  "end": 60.12
+ },
+ {
+  "word": "Change",
+  "start": 60.16,
+  "end": 60.4
+ },
+ {
+  "word": "the",
+  "start": 60.48,
+  "end": 60.56
+ },
+ {
+  "word": "state",
+  "start": 60.64,
+  "end": 60.88
+ },
+ {
+  "word": "exactly",
+  "start": 61.04,
+  "end": 61.44
+ },
+ {
+  "word": "the",
+  "start": 61.52,
+  "end": 61.6
+ },
+ {
+  "word": "way",
+  "start": 61.68,
+  "end": 61.76
+ },
+ {
+  "word": "the",
+  "start": 61.8,
+  "end": 61.84
+ },
+ {
+  "word": "story",
+  "start": 61.92,
+  "end": 62.16
+ },
+ {
+  "word": "says.",
+  "start": 62.24,
+  "end": 62.92
+ },
+ {
+  "word": "Then",
+  "start": 62.96,
+  "end": 63.28
+ },
+ {
+  "word": "read",
+  "start": 63.36,
+  "end": 63.52
+ },
+ {
+  "word": "the",
+  "start": 63.6,
+  "end": 63.68
+ },
+ {
+  "word": "answer",
+  "start": 63.76,
+  "end": 64.0
+ },
+ {
+  "word": "off",
+  "start": 64.08,
+  "end": 64.16
+ },
+ {
+  "word": "the",
+  "start": 64.24,
+  "end": 64.32
+ },
+ {
+  "word": "state.",
+  "start": 64.4,
+  "end": 65.08
+ },
+ {
+  "word": "The",
+  "start": 65.12,
+  "end": 65.2
+ },
+ {
+  "word": "classic",
+  "start": 65.28,
+  "end": 65.68
+ },
+ {
+  "word": "mistake",
+  "start": 65.8,
+  "end": 66.08
+ },
+ {
+  "word": "is",
+  "start": 66.16,
+  "end": 66.24
+ },
+ {
+  "word": "checking",
+  "start": 66.32,
+  "end": 66.56
+ },
+ {
+  "word": "the",
+  "start": 66.6,
+  "end": 66.64
+ },
+ {
+  "word": "rules",
+  "start": 66.72,
+  "end": 66.96
+ },
+ {
+  "word": "at",
+  "start": 67.0,
+  "end": 67.04
+ },
+ {
+  "word": "the",
+  "start": 67.12,
+  "end": 67.28
+ },
+ {
+  "word": "end,",
+  "start": 67.36,
+  "end": 67.787
+ },
+ {
+  "word": "instead",
+  "start": 67.893,
+  "end": 68.0
+ },
+ {
+  "word": "of",
+  "start": 68.04,
+  "end": 68.08
+ },
+ {
+  "word": "after",
+  "start": 68.16,
+  "end": 68.48
+ },
+ {
+  "word": "every",
+  "start": 68.56,
+  "end": 68.8
+ },
+ {
+  "word": "move.",
+  "start": 68.88,
+  "end": 69.6
+ },
+ {
+  "word": "Add",
+  "start": 69.68,
+  "end": 69.84
+ },
+ {
+  "word": "everything",
+  "start": 70.0,
+  "end": 70.16
+ },
+ {
+  "word": "up",
+  "start": 70.24,
+  "end": 70.4
+ },
+ {
+  "word": "first,",
+  "start": 70.6,
+  "end": 70.88
+ },
+ {
+  "word": "and",
+  "start": 70.96,
+  "end": 71.04
+ },
+ {
+  "word": "you",
+  "start": 71.08,
+  "end": 71.12
+ },
+ {
+  "word": "get",
+  "start": 71.24,
+  "end": 71.36
+ },
+ {
+  "word": "two.",
+  "start": 71.68,
+  "end": 72.04
+ },
+ {
+  "word": "Two",
+  "start": 72.08,
+  "end": 72.24
+ },
+ {
+  "word": "is",
+  "start": 72.32,
+  "end": 72.48
+ },
+ {
+  "word": "inside",
+  "start": 72.56,
+  "end": 72.96
+ },
+ {
+  "word": "the",
+  "start": 73.0,
+  "end": 73.04
+ },
+ {
+  "word": "staircase,",
+  "start": 73.12,
+  "end": 73.72
+ },
+ {
+  "word": "so",
+  "start": 73.76,
+  "end": 74.0
+ },
+ {
+  "word": "nothing",
+  "start": 74.12,
+  "end": 74.24
+ },
+ {
+  "word": "gets",
+  "start": 74.32,
+  "end": 74.56
+ },
+ {
+  "word": "fixed,",
+  "start": 74.76,
+  "end": 75.0
+ },
+ {
+  "word": "and",
+  "start": 75.04,
+  "end": 75.2
+ },
+ {
+  "word": "you",
+  "start": 75.28,
+  "end": 75.36
+ },
+ {
+  "word": "print",
+  "start": 75.48,
+  "end": 75.6
+ },
+ {
+  "word": "two",
+  "start": 75.68,
+  "end": 76.0
+ },
+ {
+  "word": "instead",
+  "start": 76.16,
+  "end": 76.32
+ },
+ {
+  "word": "of",
+  "start": 76.4,
+  "end": 76.48
+ },
+ {
+  "word": "four.",
+  "start": 76.84,
+  "end": 77.28
+ },
+ {
+  "word": "Also,",
+  "start": 77.36,
+  "end": 77.893
+ },
+ {
+  "word": "check",
+  "start": 77.947,
+  "end": 78.0
+ },
+ {
+  "word": "the",
+  "start": 78.08,
+  "end": 78.24
+ },
+ {
+  "word": "speed",
+  "start": 78.32,
+  "end": 78.64
+ },
+ {
+  "word": "before",
+  "start": 78.8,
+  "end": 78.96
+ },
+ {
+  "word": "you",
+  "start": 79.0,
+  "end": 79.04
+ },
+ {
+  "word": "code.",
+  "start": 79.12,
+  "end": 79.8
+ },
+ {
+  "word": "A",
+  "start": 79.92,
+  "end": 79.947
+ },
+ {
+  "word": "thousand",
+  "start": 79.973,
+  "end": 80.24
+ },
+ {
+  "word": "events",
+  "start": 80.32,
+  "end": 80.64
+ },
+ {
+  "word": "that",
+  "start": 80.72,
+  "end": 80.88
+ },
+ {
+  "word": "each",
+  "start": 80.96,
+  "end": 81.12
+ },
+ {
+  "word": "touch",
+  "start": 81.2,
+  "end": 81.36
+ },
+ {
+  "word": "a",
+  "start": 81.52,
+  "end": 81.573
+ },
+ {
+  "word": "thousand",
+  "start": 81.627,
+  "end": 82.0
+ },
+ {
+  "word": "things",
+  "start": 82.16,
+  "end": 82.32
+ },
+ {
+  "word": "is",
+  "start": 82.4,
+  "end": 82.48
+ },
+ {
+  "word": "about",
+  "start": 82.56,
+  "end": 82.72
+ },
+ {
+  "word": "a",
+  "start": 82.8,
+  "end": 82.88
+ },
+ {
+  "word": "million",
+  "start": 83.08,
+  "end": 83.28
+ },
+ {
+  "word": "steps.",
+  "start": 83.36,
+  "end": 84.053
+ },
+ {
+  "word": "That's",
+  "start": 84.107,
+  "end": 84.2
+ },
+ {
+  "word": "fine.",
+  "start": 84.24,
+  "end": 84.96
+ },
+ {
+  "word": "A",
+  "start": 85.04,
+  "end": 85.08
+ },
+ {
+  "word": "hundred",
+  "start": 85.12,
+  "end": 85.36
+ },
+ {
+  "word": "thousand",
+  "start": 85.44,
+  "end": 85.84
+ },
+ {
+  "word": "times",
+  "start": 85.96,
+  "end": 86.08
+ },
+ {
+  "word": "a",
+  "start": 86.16,
+  "end": 86.24
+ },
+ {
+  "word": "hundred",
+  "start": 86.28,
+  "end": 86.56
+ },
+ {
+  "word": "thousand",
+  "start": 86.64,
+  "end": 87.04
+ },
+ {
+  "word": "is",
+  "start": 87.16,
+  "end": 87.28
+ },
+ {
+  "word": "ten",
+  "start": 87.36,
+  "end": 87.68
+ },
+ {
+  "word": "billion.",
+  "start": 87.76,
+  "end": 88.533
+ },
+ {
+  "word": "That's",
+  "start": 88.587,
+  "end": 88.88
+ },
+ {
+  "word": "way",
+  "start": 89.0,
+  "end": 89.12
+ },
+ {
+  "word": "too",
+  "start": 89.24,
+  "end": 89.36
+ },
+ {
+  "word": "slow.",
+  "start": 89.44,
+  "end": 90.16
+ },
+ {
+  "word": "Now",
+  "start": 90.24,
+  "end": 90.4
+ },
+ {
+  "word": "try",
+  "start": 90.48,
+  "end": 90.56
+ },
+ {
+  "word": "it",
+  "start": 90.6,
+  "end": 90.64
+ },
+ {
+  "word": "yourself",
+  "start": 90.72,
+  "end": 91.12
+ },
+ {
+  "word": "on",
+  "start": 91.2,
+  "end": 91.36
+ },
+ {
+  "word": "Lamp",
+  "start": 91.4,
+  "end": 91.52
+ },
+ {
+  "word": "Switches",
+  "start": 91.6,
+  "end": 92.0
+ },
+ {
+  "word": "and",
+  "start": 92.08,
+  "end": 92.16
+ },
+ {
+  "word": "Clerk",
+  "start": 92.2,
+  "end": 92.44
+ },
+ {
+  "word": "Queue.",
+  "start": 92.48,
+  "end": 93.04
+ }
+]

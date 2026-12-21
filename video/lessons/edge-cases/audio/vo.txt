@@ -1,0 +1,7 @@
+You can understand a problem perfectly and still get it wrong. Usually it's a small slip that only shows up on certain inputs. Here are the common ones.
+Start with a tiny example. You have seven eggs, and each box holds three. How many boxes do you need? One box holds three eggs. Two boxes hold six. There's still one egg left, so you need a third box. The answer is three.
+But in C plus plus, seven divided by three is two. Integer division throws away the remainder, so that last egg never gets a box. The fix is to add three minus one before you divide. Seven plus two is nine, and nine divided by three is three.
+So before you submit, test the edges. What if there's only one item? What if all the items are equal? What if the answer is zero? And what if the input is as big as the limits allow?
+That last one is where overflow shows up. A normal int only holds up to about two point one billion. Three numbers of a billion each add up to three billion, so the program prints a wrong number, about negative one point three billion. It doesn't even crash. The fix is long long, which holds much bigger numbers. Now it prints three billion. Python handles this for you.
+The other classic is off by one. This loop runs while i is less than or equal to n, but the array only goes up to n minus one. So the last pass reads past the end. With less than n, it adds up to thirteen. When you're not sure, try n equal to one, two and three by hand.
+Now go hunt for these slips in Longest Climb, Palindrome Fix and Pencil Packs.

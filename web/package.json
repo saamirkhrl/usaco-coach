@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "dev:mock": "VITE_MOCK=1 vite",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test tests/youtube.test.mjs && node tests/lesson-embed.test.mjs"
   },
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^5.3.1",

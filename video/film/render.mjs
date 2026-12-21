@@ -1,4 +1,4 @@
-// node render.mjs --from <frame> --to <frame> --out <chunk.mp4> [--port N]
+// node render.mjs [--film DIR] --from <frame> --to <frame> --out <chunk.mp4> [--port N]
 // Renders frames [from, to) at timeline fps by seek(frame/fps) + screenshot, piped into ffmpeg. No audio.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -11,13 +11,15 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const argv = process.argv.slice(2);
 const opt = (k, d) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : d; };
 const from = parseInt(opt('--from', '0'), 10), to = parseInt(opt('--to', '0'), 10);
-const out = opt('--out', path.join(HERE, 'out', 'chunk.mp4'));
+const FILM = opt('--film', 'film');
+const FILM_DIR = path.resolve(HERE, '..', FILM);
+const out = opt('--out', path.join(FILM_DIR, 'out', 'chunk.mp4'));
 let port = opt('--port', null);
 if (!(to > from)) { console.error('need --from F --to T (T > F)'); process.exit(1); }
 fs.mkdirSync(path.dirname(path.resolve(out)), { recursive: true });
 let server = null;
 if (!port) { server = await startServer(0); port = server.address().port; }
-const url = 'http://127.0.0.1:' + port + '/film/index.html';
+const url = 'http://127.0.0.1:' + port + '/' + FILM.replace(/\\/g, '/') + '/index.html';
 
 let fps = 60;
 let browser, page;
@@ -32,7 +34,7 @@ async function launch() {
   fps = await page.evaluate('window.__fps || 60').catch(() => 60);
 }
 await launch();
-const timeline = JSON.parse(fs.readFileSync(path.join(HERE, 'timeline.json'), 'utf8'));
+const timeline = JSON.parse(fs.readFileSync(path.join(FILM_DIR, 'timeline.json'), 'utf8'));
 fps = timeline.fps || 60;
 
 const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-', '-vf', 'scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-r', String(fps), path.resolve(out)], { stdio: ['pipe', 'inherit', 'inherit'] });

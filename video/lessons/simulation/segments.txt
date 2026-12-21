@@ -1,0 +1,10 @@
+s1|Some problems don't need a clever trick. You just do exactly what the story says, one step at a time. That's called simulation.
+s2|Here's a tiny one. A cow stands on step zero of a staircase with ten steps. She gets moves like plus three, minus five, plus four. She can never go below step zero, and if she reaches step ten, she stops there.
+s3|First, I decide what the state is. Here it's just one number, her step. It starts at zero.
+s4|Now I go through the moves in order. Plus three, the step becomes three. Minus five. That's minus two, but she can't go below zero, so the step becomes zero. Plus four, the step becomes four. The answer is four.
+s5|In code, that's one loop. Add the move. Then, right away, check the special rules. Below zero? Set it to zero. Ten or more? Set it to ten, and stop. When the loop ends, print the step.
+s6|Run it, and it prints four.
+s7|That's the whole recipe. Pick your state. Go through the events in order. Change the state exactly the way the story says. Then read the answer off the state.
+s8|The classic mistake is checking the rules at the end, instead of after every move. Add everything up first, and you get two. Two is inside the staircase, so nothing gets fixed, and you print two instead of four.
+s9|Also, check the speed before you code. A thousand events that each touch a thousand things is about a million steps. That's fine. A hundred thousand times a hundred thousand is ten billion. That's way too slow.
+s10|Now try it yourself on Lamp Switches and Clerk Queue.
