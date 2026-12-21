@@ -1,0 +1,9 @@
+o1|A lot of problems get way easier once the data is in the right order. You sort it once, and the thing you're looking for ends up at the front, at the back, or right next to its neighbors.
+o2|Here's an example. Four cows, and how much milk each one gave. Daisy, eight. Abby, eight. Moo, five. Zip, nine. We want the two cows who gave the most milk. And if two cows tie, the one whose name comes first in the alphabet wins.
+o3|Each cow is a pair, a name and a number, and I keep them together. Then I sort by two things. First, most milk. Then, for ties, the name.
+o4|Zip has the most, so Zip goes first. Abby and Daisy tie at eight, and Abby comes first in the alphabet. Moo goes last. So the top two are Zip and Abby.
+o5|In Python, the key says what to sort by. Minus the milk, so the biggest amount comes first, and then the name. Print the first two names. It prints Zip, then Abby.
+o6|So, sort first, then walk through the list from left to right. Equal items end up next to each other, and the biggest and smallest sit at the ends. Just keep things that belong together in one pair.
+o7|The classic mistake is sorting by milk only, and forgetting the tie rule. Python keeps tied cows in the order they came in, so Daisy stays in front of Abby, and you print Zip and Daisy. Wrong. Read the tie rule twice.
+o8|The other one is sorting just the milk numbers by themselves. You'd know the top amount is nine, but you'd have no idea which cow gave it.
+o9|Now try it on Race Podium.

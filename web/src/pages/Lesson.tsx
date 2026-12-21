@@ -4,6 +4,7 @@ import { useApi } from '../lib/useApi'
 import Difficulty from '../components/Difficulty'
 import ErrorState from '../components/ErrorState'
 import { SkeletonText } from '../components/Loading'
+import LessonVideo from '../components/LessonVideo'
 import Markdown from '../components/Markdown'
 import NotFound from '../components/NotFound'
 import SolvedTick from '../components/SolvedTick'
@@ -40,14 +41,7 @@ export default function Lesson() {
     body = (
       <>
         <h1>{l.title}</h1>
-        {l.videoUrl && (
-          <video
-            controls
-            preload="metadata"
-            src={l.videoUrl}
-            className="mt-6 aspect-video w-full rounded-[10px] bg-black"
-          />
-        )}
+        <LessonVideo url={l.videoUrl} title={l.title} />
         <Markdown className="mt-6">{l.bodyMd}</Markdown>
         {l.problemIds.length > 0 && (
           <section className="mt-10">

@@ -48,6 +48,11 @@ class TextOut(BaseModel):
     text: str = Field(min_length=1, max_length=8000)
 
 
+class Hint3Out(BaseModel):
+    explanation: str = Field(min_length=1, max_length=4000)
+    code: str = Field(max_length=6000)
+
+
 HABIT_MODEL_LABELS = ["off_by_one", "ties", "edge_case", "wrong_init", "misread", "output_format",
                       "overflow", "unclear"]
 
@@ -99,6 +104,9 @@ class FakeProvider:
     name = "fake"
 
     def complete(self, *, task, system, prompt, context, history=None, max_tokens=1500) -> str:
+        if task == "hint" and context["level"] == 3:
+            return json.dumps({"explanation": context["pack"]["explanation"],
+                               "code": context["refSource"].strip()})
         if task == "hint":
             return json.dumps({"text": _fake_hint(context["level"], context)})
         if task == "ask":
@@ -111,6 +119,9 @@ class FakeProvider:
 
 _TEXT_SCHEMA = {"type": "object", "properties": {"text": {"type": "string"}},
                 "required": ["text"], "additionalProperties": False}
+_HINT3_SCHEMA = {"type": "object",
+                 "properties": {"explanation": {"type": "string"}, "code": {"type": "string"}},
+                 "required": ["explanation", "code"], "additionalProperties": False}
 _HABIT_SCHEMA = {"type": "object",
                  "properties": {"label": {"type": "string", "enum": HABIT_MODEL_LABELS},
                                 "confidence": {"type": "string", "enum": ["high", "medium", "low"]},
@@ -142,11 +153,12 @@ class AnthropicProvider:
                 continue  # the API wants the first message from the user
             msgs.append({"role": role, "content": str(turn.get("text", ""))})
         msgs.append({"role": "user", "content": prompt})
+        schema = _HINT3_SCHEMA if task == "hint" and context.get("level") == 3 else SCHEMA[task]
         try:
             resp = self.client.messages.create(
                 model=self.model, max_tokens=max_tokens, system=system, messages=msgs,
                 thinking={"type": "disabled"},
-                output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA[task]}},
+                output_config={"effort": "low", "format": {"type": "json_schema", "schema": schema}},
             )
         except Exception as e:
             # Never include str(e): it could echo request details.

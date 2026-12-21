@@ -1,4 +1,4 @@
-// node snap.mjs <outdir> t1 t2 ... | --every N | --cues
+// node snap.mjs <outdir> [--film DIR] t1 t2 ... | --every N | --cues
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -7,8 +7,11 @@ import { startServer } from './serve.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
+let FILM = 'film';
+{ const i = args.indexOf('--film'); if (i >= 0) { FILM = args[i + 1]; args.splice(i, 2); } }
+const FILM_DIR = path.resolve(HERE, '..', FILM);
 const outdir = args[0];
-if (!outdir) { console.error('usage: node snap.mjs <outdir> t1 t2 ... | --every N | --cues'); process.exit(1); }
+if (!outdir) { console.error('usage: node snap.mjs <outdir> [--film DIR] t1 t2 ... | --every N | --cues'); process.exit(1); }
 fs.mkdirSync(outdir, { recursive: true });
 const server = await startServer(0);
 const port = server.address().port;
@@ -16,7 +19,7 @@ const browser = await chromium.launch({ headless: true, args: ['--disable-gpu', 
 const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
 page.on('pageerror', (e) => console.error('pageerror', e.message));
 page.on('console', (m) => { if (m.type() === 'error') console.error('console', m.text()); });
-await page.goto('http://127.0.0.1:' + port + '/film/index.html');
+await page.goto('http://127.0.0.1:' + port + '/' + FILM.replace(/\\/g, '/') + '/index.html');
 await page.waitForFunction('window.READY === true || window.READY_ERROR', null, { timeout: 120000 });
 const err = await page.evaluate('window.READY_ERROR || null');
 if (err) { console.error(err); process.exit(2); }
@@ -25,7 +28,7 @@ let times = [];
 const rest = args.slice(1);
 if (rest[0] === '--cues') {
   const cues = await page.evaluate('window.CUES');
-  fs.writeFileSync(path.join(HERE, 'cues.json'), JSON.stringify(cues, null, 1));
+  fs.writeFileSync(path.join(FILM_DIR, 'cues.json'), JSON.stringify(cues, null, 1));
   const by = {}; cues.forEach((c) => { by[c.kind] = (by[c.kind] || 0) + 1; });
   console.log('cues', cues.length, JSON.stringify(by));
 } else {

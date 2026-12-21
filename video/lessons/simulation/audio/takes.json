@@ -1,0 +1,13 @@
+[
+ {
+  "time": "2026-12-20T17:57:29",
+  "chars": 1527,
+  "model": "eleven_v4",
+  "voice_id": "O9u2Yn6mFLOjMWgCFNnn",
+  "voice_settings": {
+   "stability": 0.4,
+   "similarity": 0.7
+  },
+  "out": "/Users/samir/Documents/usaco-coach/video/lessons/simulation/audio/take"
+ }
+]

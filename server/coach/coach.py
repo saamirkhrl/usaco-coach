@@ -1,7 +1,7 @@
 """Hints and chat with the coach (SPEC 4.4). Model output is screened; safe texts are author-written."""
 from __future__ import annotations
 
-from coach.providers import LLMError, TextOut, note_fallback, parse_json
+from coach.providers import Hint3Out, LLMError, TextOut, note_fallback, parse_json
 from coach.screen import screen
 
 HINT_SYSTEM = """You are a warm, patient coach for a beginner who is practicing USACO Bronze problems.
@@ -23,7 +23,12 @@ The three hint levels (the level is given to you):
 - Level 3: a full explanation of the idea plus a complete, correct solution in the student's
   language, with a few plain comments.
 
-Reply only as JSON in exactly this shape: {"text": "..."}"""
+For levels 1 and 2, reply only as JSON in exactly this shape: {"text": "..."}
+For level 3, reply only as JSON in exactly this shape: {"explanation": "...", "code": "..."}
+- "explanation": plain prose only (what was wrong and the idea of the fix). No code and no backticks in it.
+- "code": the complete corrected program only, in the student's language, with real newlines and
+  indentation (one statement per line, never the whole program on one line), no backticks and no
+  markdown fence, no prose outside code comments."""
 
 ASK_SYSTEM = """You are a warm, patient coach for a beginner who is practicing USACO Bronze problems.
 The student is asking you a question about the problem they are working on and the code they have
@@ -98,12 +103,40 @@ def render_ask_prompt(problem, language, code, question, history, unlocked) -> s
     )
 
 
+FENCE_TAGS = {"cpp": "cpp", "java": "java", "python": "python"}
+
+
+def _strip_fence(code: str) -> str:
+    lines = code.strip().splitlines()
+    if lines and lines[0].strip().startswith("```"):
+        lines = lines[1:]
+    if lines and lines[-1].strip().startswith("```"):
+        lines = lines[:-1]
+    return "\n".join(lines).strip("\n")
+
+
+def compose_level3(explanation: str, code: str, language: str):
+    """Explanation, blank line, one fenced block. None if the code is empty or under 2 lines."""
+    code = _strip_fence(code)
+    if len([l for l in code.splitlines() if l.strip()]) < 2:
+        return None
+    tag = FENCE_TAGS.get(language, "")
+    return f"{explanation.strip()}\n\n```{tag}\n{code}\n```"
+
+
 def get_hint_src(provider, level, ctx):
     """Returns (text, source); source is "model" or "fallback"."""
     try:
         raw = provider.complete(task="hint", system=HINT_SYSTEM, prompt=render_hint_prompt(ctx),
                                 context=ctx, max_tokens=2500 if level == 3 else 700)
-        text = TextOut(**parse_json(raw)).text.strip()
+        if level == 3:
+            out = Hint3Out(**parse_json(raw))
+            text = compose_level3(out.explanation, out.code, ctx["language"])
+            if text is None:
+                note_fallback("hint", "code")
+                return safe_hint(level, ctx), "fallback"
+        else:
+            text = TextOut(**parse_json(raw)).text.strip()
     except LLMError as e:
         note_fallback("hint", str(e))
         return safe_hint(level, ctx), "fallback"

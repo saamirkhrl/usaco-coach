@@ -4,3 +4,5 @@ film/out/
 audio/*.wav
 audio/vo/*.wav
 audio/vo/old/
+lessons/*/audio/*.wav
+lessons/*/out/

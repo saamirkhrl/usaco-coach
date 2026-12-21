@@ -1,0 +1,8 @@
+When the input is small, the simplest solution is often to try every possibility, and count the ones that work. That's called complete search, or brute force.
+Say we have the numbers two, five, six and nine, and we want to know how many pairs add up to eleven.
+Take the first number, and pair it with every number after it. Two plus five is seven. Two plus six is eight. Two plus nine is eleven. That's one. Now five. Five plus six is eleven. That's two. Five plus nine is fourteen. Last, six plus nine is fifteen. So the answer is two.
+In code, that's two loops. The outer loop picks the first number. The inner loop starts right after it, at i plus one. If the pair adds up to eleven, count it. Run it, and it prints two.
+Before you write one, count the options. A computer does about a hundred million simple steps a second. Every pair out of two thousand numbers is about two million checks. Easy. Every group of three is over a billion. Too slow. But with only a hundred numbers, groups of three are fine.
+Now the classic slip. If the inner loop starts at zero instead of i plus one, every pair gets looked at twice. Five plus six, and later, six plus five. The same code now prints four, which is double the real answer.
+Grids work the same way, with two loops over the rows and columns. For each cell you look at its neighbors, and the thing to watch is the border. In the corner, the cell above you doesn't exist. So check that a neighbor's row and column are inside the grid before you read it.
+Now try it on Pair Budget and Lonely Cows.

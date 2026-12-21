@@ -1512,3 +1512,18 @@ only non-null habits.
   correct/labeled (None if 0), `abstain_rate` = 1 - labeled/caught, and keeps `habit_accuracy` = correct/caught.
   Print `[split] labels: shown X/Y (abstain Z%), precision C/X`.
 - footer: `LLM calls: <STATS.calls> input tokens: <n> output tokens: <n> fallbacks: <fallback_count()>`; same in JSON.
+
+## 9. Addendum (round 4): hint 3 code block (FIX-H3)
+
+Bug: with Haiku, level 3 came back with the whole program inline in the prose, so the page showed one
+wrapped paragraph instead of a code block.
+- Level 3 structured output is `{"explanation": str, "code": str}` (schema `_HINT3_SCHEMA`, model
+  `Hint3Out`). `explanation` is prose with no code; `code` is the complete program with real newlines,
+  no backticks. Levels 1, 2 and chat still use `{"text": str}`.
+- `coach.compose_level3` builds the stored text: explanation, blank line, then one fenced block
+  (```` ```cpp|java|python ````, from the submission's language). A leading/trailing fence inside `code`
+  is stripped first, so it is never double-fenced. If `code` has fewer than 2 non-blank lines the safe
+  fallback full answer is used and `note_fallback("hint", "code")` is counted.
+- API response is still `{level, text}`. Hints cached before this change are left as they are.
+- Web needs no change: `Markdown` renders fenced code as a monospace block with `overflow-x: auto`.
+- FakeProvider level 3 returns the pack explanation and the reference solution as `code`.

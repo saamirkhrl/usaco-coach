@@ -1,6 +1,30 @@
 [
-  {"id": "simulation", "title": "Simulate it step by step", "order": 1, "summary": "Do exactly what the story says, one step at a time, and keep track of the state as you go.", "videoUrl": null},
-  {"id": "complete-search", "title": "Try every possibility", "order": 2, "summary": "When the input is small, just check every option and count the ones that work.", "videoUrl": null},
-  {"id": "sorting", "title": "Sort first, think second", "order": 3, "summary": "Put the data in the right order and the answer is often sitting at the front.", "videoUrl": null},
-  {"id": "edge-cases", "title": "Edge cases, overflow and off-by-one", "order": 4, "summary": "Why correct-looking code fails: tiny inputs, huge numbers and counting mistakes.", "videoUrl": null}
+  {
+    "id": "simulation",
+    "title": "Simulate it step by step",
+    "order": 1,
+    "summary": "Do exactly what the story says, one step at a time, and keep track of the state as you go.",
+    "videoUrl": "https://youtu.be/LXheqKuPA5s"
+  },
+  {
+    "id": "complete-search",
+    "title": "Try every possibility",
+    "order": 2,
+    "summary": "When the input is small, just check every option and count the ones that work.",
+    "videoUrl": "https://youtu.be/dxzuG22Y1lg"
+  },
+  {
+    "id": "sorting",
+    "title": "Sort first, think second",
+    "order": 3,
+    "summary": "Put the data in the right order and the answer is often sitting at the front.",
+    "videoUrl": "https://youtu.be/9N37E1i-Qqs"
+  },
+  {
+    "id": "edge-cases",
+    "title": "Edge cases, overflow and off-by-one",
+    "order": 4,
+    "summary": "Why correct-looking code fails: tiny inputs, huge numbers and counting mistakes.",
+    "videoUrl": "https://youtu.be/9bVZXPykdKA"
+  }
 ]

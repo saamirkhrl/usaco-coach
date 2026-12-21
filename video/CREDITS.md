@@ -7,3 +7,10 @@
   click-soft.mp3, pop.mp3, error.mp3, key-press.mp3.
 - Fonts: Instrument Sans and JetBrains Mono, SIL Open Font License, via @fontsource-variable.
 - Screen captures: the USACO Coach app itself.
+
+## Lesson videos (video/out/lessons/)
+- Voice: my own voice, cloned with ElevenLabs (model eleven_v4), one take per lesson.
+- Music: a quiet pad, synthesized by video/lessons/mix_lesson.py the same way as the demo score (numpy, no samples).
+- Sound effects: the same Pixabay files listed above, from video/audio/sfx/ (no new files).
+- Fonts: Instrument Sans and JetBrains Mono, SIL Open Font License, via @fontsource-variable.
+- Code on screen: written for these videos and run before recording (video/lessons/<id>/snippets/).

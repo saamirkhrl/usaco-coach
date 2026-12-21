@@ -1,0 +1,2047 @@
+{
+ "lesson": "simulation",
+ "duration": 126.24,
+ "fps": 60,
+ "tempo": 0.925,
+ "segments": [
+  {
+   "id": "s1.1",
+   "group": "s1",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 0.0,
+   "srcEnd": 2.765,
+   "at": 0.9,
+   "text": "Some problems don't need a clever trick."
+  },
+  {
+   "id": "s1.2",
+   "group": "s1",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 2.765,
+   "srcEnd": 6.975,
+   "at": 3.915,
+   "text": "You just do exactly what the story says, one step at a time."
+  },
+  {
+   "id": "s1.3",
+   "group": "s1",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 6.975,
+   "srcEnd": 8.75,
+   "at": 8.375,
+   "text": "That's called simulation."
+  },
+  {
+   "id": "s2.1",
+   "group": "s2",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 8.75,
+   "srcEnd": 10.095,
+   "at": 11.55,
+   "text": "Here's a tiny one."
+  },
+  {
+   "id": "s2.2",
+   "group": "s2",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 10.095,
+   "srcEnd": 14.2,
+   "at": 13.145,
+   "text": "A cow stands on step zero of a staircase with ten steps."
+  },
+  {
+   "id": "s2.3",
+   "group": "s2",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 14.2,
+   "srcEnd": 18.315,
+   "at": 17.5,
+   "text": "She gets moves like plus three, minus five, plus four."
+  },
+  {
+   "id": "s2.4",
+   "group": "s2",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 18.315,
+   "srcEnd": 23.41,
+   "at": 21.865,
+   "text": "She can never go below step zero, and if she reaches step ten, she stops there."
+  },
+  {
+   "id": "s3.1",
+   "group": "s3",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 23.41,
+   "srcEnd": 25.78,
+   "at": 27.76,
+   "text": "First, I decide what the state is."
+  },
+  {
+   "id": "s3.2",
+   "group": "s3",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 25.78,
+   "srcEnd": 28.345,
+   "at": 30.38,
+   "text": "Here it's just one number, her step."
+  },
+  {
+   "id": "s3.3",
+   "group": "s3",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 28.345,
+   "srcEnd": 29.86,
+   "at": 33.195,
+   "text": "It starts at zero."
+  },
+  {
+   "id": "s4.1",
+   "group": "s4",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 29.86,
+   "srcEnd": 31.94,
+   "at": 35.51,
+   "text": "Now I go through the moves in order."
+  },
+  {
+   "id": "s4.2",
+   "group": "s4",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 31.94,
+   "srcEnd": 34.43,
+   "at": 38.14,
+   "text": "Plus three, the step becomes three."
+  },
+  {
+   "id": "s4.3",
+   "group": "s4",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 34.43,
+   "srcEnd": 35.595,
+   "at": 41.18,
+   "text": "Minus five."
+  },
+  {
+   "id": "s4.4",
+   "group": "s4",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 35.595,
+   "srcEnd": 40.49,
+   "at": 42.895,
+   "text": "That's minus two, but she can't go below zero, so the step becomes zero."
+  },
+  {
+   "id": "s4.5",
+   "group": "s4",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 40.49,
+   "srcEnd": 43.175,
+   "at": 48.34,
+   "text": "Plus four, the step becomes four."
+  },
+  {
+   "id": "s4.6",
+   "group": "s4",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 43.175,
+   "srcEnd": 44.865,
+   "at": 51.575,
+   "text": "The answer is four."
+  },
+  {
+   "id": "s5.1",
+   "group": "s5",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 44.865,
+   "srcEnd": 46.89,
+   "at": 54.765,
+   "text": "In code, that's one loop."
+  },
+  {
+   "id": "s5.2",
+   "group": "s5",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 46.89,
+   "srcEnd": 48.025,
+   "at": 57.24,
+   "text": "Add the move."
+  },
+  {
+   "id": "s5.3",
+   "group": "s5",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 48.025,
+   "srcEnd": 50.83,
+   "at": 58.825,
+   "text": "Then, right away, check the special rules."
+  },
+  {
+   "id": "s5.4",
+   "group": "s5",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 50.83,
+   "srcEnd": 51.81,
+   "at": 62.08,
+   "text": "Below zero?"
+  },
+  {
+   "id": "s5.5",
+   "group": "s5",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 51.81,
+   "srcEnd": 53.03,
+   "at": 63.51,
+   "text": "Set it to zero."
+  },
+  {
+   "id": "s5.6",
+   "group": "s5",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 53.03,
+   "srcEnd": 53.93,
+   "at": 65.18,
+   "text": "Ten or more?"
+  },
+  {
+   "id": "s5.7",
+   "group": "s5",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 53.93,
+   "srcEnd": 56.055,
+   "at": 66.53,
+   "text": "Set it to ten, and stop."
+  },
+  {
+   "id": "s5.8",
+   "group": "s5",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 56.055,
+   "srcEnd": 58.35,
+   "at": 69.105,
+   "text": "When the loop ends, print the step."
+  },
+  {
+   "id": "s6.1",
+   "group": "s6",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 58.35,
+   "srcEnd": 60.435,
+   "at": 72.1,
+   "text": "Run it, and it prints four."
+  },
+  {
+   "id": "s7.1",
+   "group": "s7",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 60.435,
+   "srcEnd": 62.115,
+   "at": 75.685,
+   "text": "That's the whole recipe."
+  },
+  {
+   "id": "s7.2",
+   "group": "s7",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 62.115,
+   "srcEnd": 63.24,
+   "at": 77.615,
+   "text": "Pick your state."
+  },
+  {
+   "id": "s7.3",
+   "group": "s7",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 63.24,
+   "srcEnd": 64.88,
+   "at": 78.99,
+   "text": "Go through the events in order."
+  },
+  {
+   "id": "s7.4",
+   "group": "s7",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 64.88,
+   "srcEnd": 67.875,
+   "at": 80.88,
+   "text": "Change the state exactly the way the story says."
+  },
+  {
+   "id": "s7.5",
+   "group": "s7",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 67.875,
+   "srcEnd": 70.295,
+   "at": 84.125,
+   "text": "Then read the answer off the state."
+  },
+  {
+   "id": "s8.1",
+   "group": "s8",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 70.295,
+   "srcEnd": 75.13,
+   "at": 88.045,
+   "text": "The classic mistake is checking the rules at the end, instead of after every move."
+  },
+  {
+   "id": "s8.2",
+   "group": "s8",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 75.13,
+   "srcEnd": 77.72,
+   "at": 93.13,
+   "text": "Add everything up first, and you get two."
+  },
+  {
+   "id": "s8.3",
+   "group": "s8",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 77.72,
+   "srcEnd": 83.435,
+   "at": 95.97,
+   "text": "Two is inside the staircase, so nothing gets fixed, and you print two instead of four."
+  },
+  {
+   "id": "s9.1",
+   "group": "s9",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 83.435,
+   "srcEnd": 86.115,
+   "at": 102.685,
+   "text": "Also, check the speed before you code."
+  },
+  {
+   "id": "s9.2",
+   "group": "s9",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 86.115,
+   "srcEnd": 90.75,
+   "at": 105.615,
+   "text": "A thousand events that each touch a thousand things is about a million steps."
+  },
+  {
+   "id": "s9.3",
+   "group": "s9",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 90.75,
+   "srcEnd": 91.65,
+   "at": 110.5,
+   "text": "That's fine."
+  },
+  {
+   "id": "s9.4",
+   "group": "s9",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 91.65,
+   "srcEnd": 95.55,
+   "at": 111.65,
+   "text": "A hundred thousand times a hundred thousand is ten billion."
+  },
+  {
+   "id": "s9.5",
+   "group": "s9",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 95.55,
+   "srcEnd": 97.36,
+   "at": 115.8,
+   "text": "That's way too slow."
+  },
+  {
+   "id": "s10.1",
+   "group": "s10",
+   "file": "lessons/simulation/audio/take_s.wav",
+   "srcStart": 97.36,
+   "srcEnd": 100.493,
+   "at": 119.11,
+   "text": "Now try it yourself on Lamp Switches and Clerk Queue."
+  }
+ ],
+ "words": [
+  {
+   "w": "Some",
+   "t0": 1.073,
+   "t1": 1.246,
+   "seg": "s1.1"
+  },
+  {
+   "w": "problems",
+   "t0": 1.332,
+   "t1": 1.851,
+   "seg": "s1.1"
+  },
+  {
+   "w": "don't",
+   "t0": 1.938,
+   "t1": 2.197,
+   "seg": "s1.1"
+  },
+  {
+   "w": "need",
+   "t0": 2.284,
+   "t1": 2.37,
+   "seg": "s1.1"
+  },
+  {
+   "w": "a",
+   "t0": 2.457,
+   "t1": 2.5,
+   "seg": "s1.1"
+  },
+  {
+   "w": "clever",
+   "t0": 2.543,
+   "t1": 2.889,
+   "seg": "s1.1"
+  },
+  {
+   "w": "trick.",
+   "t0": 2.932,
+   "t1": 3.668,
+   "seg": "s1.1"
+  },
+  {
+   "w": "You",
+   "t0": 3.961,
+   "t1": 4.004,
+   "seg": "s1.2"
+  },
+  {
+   "w": "just",
+   "t0": 4.091,
+   "t1": 4.264,
+   "seg": "s1.2"
+  },
+  {
+   "w": "do",
+   "t0": 4.35,
+   "t1": 4.436,
+   "seg": "s1.2"
+  },
+  {
+   "w": "exactly",
+   "t0": 4.696,
+   "t1": 5.128,
+   "seg": "s1.2"
+  },
+  {
+   "w": "what",
+   "t0": 5.172,
+   "t1": 5.215,
+   "seg": "s1.2"
+  },
+  {
+   "w": "the",
+   "t0": 5.301,
+   "t1": 5.388,
+   "seg": "s1.2"
+  },
+  {
+   "w": "story",
+   "t0": 5.474,
+   "t1": 5.734,
+   "seg": "s1.2"
+  },
+  {
+   "w": "says,",
+   "t0": 5.82,
+   "t1": 6.512,
+   "seg": "s1.2"
+  },
+  {
+   "w": "one",
+   "t0": 6.599,
+   "t1": 6.685,
+   "seg": "s1.2"
+  },
+  {
+   "w": "step",
+   "t0": 6.858,
+   "t1": 7.031,
+   "seg": "s1.2"
+  },
+  {
+   "w": "at",
+   "t0": 7.074,
+   "t1": 7.118,
+   "seg": "s1.2"
+  },
+  {
+   "w": "a",
+   "t0": 7.204,
+   "t1": 7.247,
+   "seg": "s1.2"
+  },
+  {
+   "w": "time.",
+   "t0": 7.291,
+   "t1": 8.155,
+   "seg": "s1.2"
+  },
+  {
+   "w": "That's",
+   "t0": 8.492,
+   "t1": 8.665,
+   "seg": "s1.3"
+  },
+  {
+   "w": "called",
+   "t0": 8.795,
+   "t1": 8.924,
+   "seg": "s1.3"
+  },
+  {
+   "w": "simulation.",
+   "t0": 9.011,
+   "t1": 10.222,
+   "seg": "s1.3"
+  },
+  {
+   "w": "Here's",
+   "t0": 11.708,
+   "t1": 11.838,
+   "seg": "s2.1"
+  },
+  {
+   "w": "a",
+   "t0": 11.881,
+   "t1": 11.968,
+   "seg": "s2.1"
+  },
+  {
+   "w": "tiny",
+   "t0": 12.141,
+   "t1": 12.314,
+   "seg": "s2.1"
+  },
+  {
+   "w": "one.",
+   "t0": 12.4,
+   "t1": 12.919,
+   "seg": "s2.1"
+  },
+  {
+   "w": "A",
+   "t0": 13.255,
+   "t1": 13.342,
+   "seg": "s2.2"
+  },
+  {
+   "w": "cow",
+   "t0": 13.428,
+   "t1": 13.688,
+   "seg": "s2.2"
+  },
+  {
+   "w": "stands",
+   "t0": 13.774,
+   "t1": 14.034,
+   "seg": "s2.2"
+  },
+  {
+   "w": "on",
+   "t0": 14.12,
+   "t1": 14.207,
+   "seg": "s2.2"
+  },
+  {
+   "w": "step",
+   "t0": 14.293,
+   "t1": 14.553,
+   "seg": "s2.2"
+  },
+  {
+   "w": "zero",
+   "t0": 14.639,
+   "t1": 14.985,
+   "seg": "s2.2"
+  },
+  {
+   "w": "of",
+   "t0": 15.072,
+   "t1": 15.158,
+   "seg": "s2.2"
+  },
+  {
+   "w": "a",
+   "t0": 15.201,
+   "t1": 15.245,
+   "seg": "s2.2"
+  },
+  {
+   "w": "staircase",
+   "t0": 15.331,
+   "t1": 15.85,
+   "seg": "s2.2"
+  },
+  {
+   "w": "with",
+   "t0": 15.98,
+   "t1": 16.109,
+   "seg": "s2.2"
+  },
+  {
+   "w": "ten",
+   "t0": 16.239,
+   "t1": 16.369,
+   "seg": "s2.2"
+  },
+  {
+   "w": "steps.",
+   "t0": 16.455,
+   "t1": 17.32,
+   "seg": "s2.2"
+  },
+  {
+   "w": "She",
+   "t0": 17.657,
+   "t1": 17.743,
+   "seg": "s2.3"
+  },
+  {
+   "w": "gets",
+   "t0": 17.873,
+   "t1": 18.003,
+   "seg": "s2.3"
+  },
+  {
+   "w": "moves",
+   "t0": 18.089,
+   "t1": 18.349,
+   "seg": "s2.3"
+  },
+  {
+   "w": "like",
+   "t0": 18.435,
+   "t1": 18.695,
+   "seg": "s2.3"
+  },
+  {
+   "w": "plus",
+   "t0": 18.868,
+   "t1": 19.041,
+   "seg": "s2.3"
+  },
+  {
+   "w": "three,",
+   "t0": 19.3,
+   "t1": 19.603,
+   "seg": "s2.3"
+  },
+  {
+   "w": "minus",
+   "t0": 19.646,
+   "t1": 19.905,
+   "seg": "s2.3"
+  },
+  {
+   "w": "five,",
+   "t0": 19.992,
+   "t1": 20.511,
+   "seg": "s2.3"
+  },
+  {
+   "w": "plus",
+   "t0": 20.641,
+   "t1": 20.77,
+   "seg": "s2.3"
+  },
+  {
+   "w": "four.",
+   "t0": 20.857,
+   "t1": 21.635,
+   "seg": "s2.3"
+  },
+  {
+   "w": "She",
+   "t0": 21.972,
+   "t1": 22.058,
+   "seg": "s2.4"
+  },
+  {
+   "w": "can",
+   "t0": 22.188,
+   "t1": 22.318,
+   "seg": "s2.4"
+  },
+  {
+   "w": "never",
+   "t0": 22.404,
+   "t1": 22.664,
+   "seg": "s2.4"
+  },
+  {
+   "w": "go",
+   "t0": 22.75,
+   "t1": 22.836,
+   "seg": "s2.4"
+  },
+  {
+   "w": "below",
+   "t0": 22.966,
+   "t1": 23.096,
+   "seg": "s2.4"
+  },
+  {
+   "w": "step",
+   "t0": 23.182,
+   "t1": 23.442,
+   "seg": "s2.4"
+  },
+  {
+   "w": "zero,",
+   "t0": 23.528,
+   "t1": 24.004,
+   "seg": "s2.4"
+  },
+  {
+   "w": "and",
+   "t0": 24.047,
+   "t1": 24.307,
+   "seg": "s2.4"
+  },
+  {
+   "w": "if",
+   "t0": 24.35,
+   "t1": 24.393,
+   "seg": "s2.4"
+  },
+  {
+   "w": "she",
+   "t0": 24.48,
+   "t1": 24.653,
+   "seg": "s2.4"
+  },
+  {
+   "w": "reaches",
+   "t0": 24.739,
+   "t1": 24.912,
+   "seg": "s2.4"
+  },
+  {
+   "w": "step",
+   "t0": 24.999,
+   "t1": 25.258,
+   "seg": "s2.4"
+  },
+  {
+   "w": "ten,",
+   "t0": 25.388,
+   "t1": 25.777,
+   "seg": "s2.4"
+  },
+  {
+   "w": "she",
+   "t0": 25.864,
+   "t1": 25.95,
+   "seg": "s2.4"
+  },
+  {
+   "w": "stops",
+   "t0": 26.123,
+   "t1": 26.296,
+   "seg": "s2.4"
+  },
+  {
+   "w": "there.",
+   "t0": 26.685,
+   "t1": 27.118,
+   "seg": "s2.4"
+  },
+  {
+   "w": "First,",
+   "t0": 27.961,
+   "t1": 28.436,
+   "seg": "s3.1"
+  },
+  {
+   "w": "I",
+   "t0": 28.48,
+   "t1": 28.523,
+   "seg": "s3.1"
+  },
+  {
+   "w": "decide",
+   "t0": 28.566,
+   "t1": 28.912,
+   "seg": "s3.1"
+  },
+  {
+   "w": "what",
+   "t0": 28.955,
+   "t1": 28.999,
+   "seg": "s3.1"
+  },
+  {
+   "w": "the",
+   "t0": 29.085,
+   "t1": 29.172,
+   "seg": "s3.1"
+  },
+  {
+   "w": "state",
+   "t0": 29.345,
+   "t1": 29.518,
+   "seg": "s3.1"
+  },
+  {
+   "w": "is.",
+   "t0": 29.647,
+   "t1": 30.209,
+   "seg": "s3.1"
+  },
+  {
+   "w": "Here",
+   "t0": 30.632,
+   "t1": 30.805,
+   "seg": "s3.2"
+  },
+  {
+   "w": "it's",
+   "t0": 30.892,
+   "t1": 31.065,
+   "seg": "s3.2"
+  },
+  {
+   "w": "just",
+   "t0": 31.195,
+   "t1": 31.324,
+   "seg": "s3.2"
+  },
+  {
+   "w": "one",
+   "t0": 31.411,
+   "t1": 31.584,
+   "seg": "s3.2"
+  },
+  {
+   "w": "number,",
+   "t0": 31.757,
+   "t1": 32.103,
+   "seg": "s3.2"
+  },
+  {
+   "w": "her",
+   "t0": 32.189,
+   "t1": 32.276,
+   "seg": "s3.2"
+  },
+  {
+   "w": "step.",
+   "t0": 32.362,
+   "t1": 32.968,
+   "seg": "s3.2"
+  },
+  {
+   "w": "It",
+   "t0": 33.304,
+   "t1": 33.391,
+   "seg": "s3.3"
+  },
+  {
+   "w": "starts",
+   "t0": 33.477,
+   "t1": 33.65,
+   "seg": "s3.3"
+  },
+  {
+   "w": "at",
+   "t0": 33.736,
+   "t1": 33.823,
+   "seg": "s3.3"
+  },
+  {
+   "w": "zero.",
+   "t0": 33.909,
+   "t1": 34.774,
+   "seg": "s3.3"
+  },
+  {
+   "w": "Now",
+   "t0": 35.661,
+   "t1": 35.834,
+   "seg": "s4.1"
+  },
+  {
+   "w": "I",
+   "t0": 36.007,
+   "t1": 36.036,
+   "seg": "s4.1"
+  },
+  {
+   "w": "go",
+   "t0": 36.064,
+   "t1": 36.093,
+   "seg": "s4.1"
+  },
+  {
+   "w": "through",
+   "t0": 36.18,
+   "t1": 36.353,
+   "seg": "s4.1"
+  },
+  {
+   "w": "the",
+   "t0": 36.396,
+   "t1": 36.439,
+   "seg": "s4.1"
+  },
+  {
+   "w": "moves",
+   "t0": 36.526,
+   "t1": 36.699,
+   "seg": "s4.1"
+  },
+  {
+   "w": "in",
+   "t0": 36.785,
+   "t1": 36.872,
+   "seg": "s4.1"
+  },
+  {
+   "w": "order.",
+   "t0": 36.958,
+   "t1": 37.65,
+   "seg": "s4.1"
+  },
+  {
+   "w": "Plus",
+   "t0": 38.33,
+   "t1": 38.459,
+   "seg": "s4.2"
+  },
+  {
+   "w": "three,",
+   "t0": 38.546,
+   "t1": 39.065,
+   "seg": "s4.2"
+  },
+  {
+   "w": "the",
+   "t0": 39.151,
+   "t1": 39.238,
+   "seg": "s4.2"
+  },
+  {
+   "w": "step",
+   "t0": 39.368,
+   "t1": 39.497,
+   "seg": "s4.2"
+  },
+  {
+   "w": "becomes",
+   "t0": 39.584,
+   "t1": 39.93,
+   "seg": "s4.2"
+  },
+  {
+   "w": "three.",
+   "t0": 40.016,
+   "t1": 40.708,
+   "seg": "s4.2"
+  },
+  {
+   "w": "Minus",
+   "t0": 41.388,
+   "t1": 41.518,
+   "seg": "s4.3"
+  },
+  {
+   "w": "five.",
+   "t0": 41.691,
+   "t1": 42.382,
+   "seg": "s4.3"
+  },
+  {
+   "w": "That's",
+   "t0": 43.019,
+   "t1": 43.278,
+   "seg": "s4.4"
+  },
+  {
+   "w": "minus",
+   "t0": 43.495,
+   "t1": 43.711,
+   "seg": "s4.4"
+  },
+  {
+   "w": "two,",
+   "t0": 43.797,
+   "t1": 44.23,
+   "seg": "s4.4"
+  },
+  {
+   "w": "but",
+   "t0": 44.359,
+   "t1": 44.489,
+   "seg": "s4.4"
+  },
+  {
+   "w": "she",
+   "t0": 44.576,
+   "t1": 44.662,
+   "seg": "s4.4"
+  },
+  {
+   "w": "can't",
+   "t0": 44.749,
+   "t1": 44.922,
+   "seg": "s4.4"
+  },
+  {
+   "w": "go",
+   "t0": 45.008,
+   "t1": 45.095,
+   "seg": "s4.4"
+  },
+  {
+   "w": "below",
+   "t0": 45.181,
+   "t1": 45.441,
+   "seg": "s4.4"
+  },
+  {
+   "w": "zero,",
+   "t0": 45.527,
+   "t1": 46.046,
+   "seg": "s4.4"
+  },
+  {
+   "w": "so",
+   "t0": 46.176,
+   "t1": 46.305,
+   "seg": "s4.4"
+  },
+  {
+   "w": "the",
+   "t0": 46.349,
+   "t1": 46.392,
+   "seg": "s4.4"
+  },
+  {
+   "w": "step",
+   "t0": 46.522,
+   "t1": 46.651,
+   "seg": "s4.4"
+  },
+  {
+   "w": "becomes",
+   "t0": 46.738,
+   "t1": 46.997,
+   "seg": "s4.4"
+  },
+  {
+   "w": "zero.",
+   "t0": 47.084,
+   "t1": 47.905,
+   "seg": "s4.4"
+  },
+  {
+   "w": "Plus",
+   "t0": 48.499,
+   "t1": 48.758,
+   "seg": "s4.5"
+  },
+  {
+   "w": "four,",
+   "t0": 49.061,
+   "t1": 49.407,
+   "seg": "s4.5"
+  },
+  {
+   "w": "the",
+   "t0": 49.45,
+   "t1": 49.536,
+   "seg": "s4.5"
+  },
+  {
+   "w": "step",
+   "t0": 49.623,
+   "t1": 49.796,
+   "seg": "s4.5"
+  },
+  {
+   "w": "becomes",
+   "t0": 49.882,
+   "t1": 50.315,
+   "seg": "s4.5"
+  },
+  {
+   "w": "four.",
+   "t0": 50.401,
+   "t1": 51.122,
+   "seg": "s4.5"
+  },
+  {
+   "w": "The",
+   "t0": 51.701,
+   "t1": 51.73,
+   "seg": "s4.6"
+  },
+  {
+   "w": "answer",
+   "t0": 51.816,
+   "t1": 52.249,
+   "seg": "s4.6"
+  },
+  {
+   "w": "is",
+   "t0": 52.335,
+   "t1": 52.422,
+   "seg": "s4.6"
+  },
+  {
+   "w": "four.",
+   "t0": 52.508,
+   "t1": 53.373,
+   "seg": "s4.6"
+  },
+  {
+   "w": "In",
+   "t0": 54.959,
+   "t1": 55.046,
+   "seg": "s5.1"
+  },
+  {
+   "w": "code,",
+   "t0": 55.262,
+   "t1": 55.522,
+   "seg": "s5.1"
+  },
+  {
+   "w": "that's",
+   "t0": 55.565,
+   "t1": 55.911,
+   "seg": "s5.1"
+  },
+  {
+   "w": "one",
+   "t0": 55.997,
+   "t1": 56.17,
+   "seg": "s5.1"
+  },
+  {
+   "w": "loop.",
+   "t0": 56.516,
+   "t1": 56.905,
+   "seg": "s5.1"
+  },
+  {
+   "w": "Add",
+   "t0": 57.399,
+   "t1": 57.572,
+   "seg": "s5.2"
+  },
+  {
+   "w": "the",
+   "t0": 57.615,
+   "t1": 57.658,
+   "seg": "s5.2"
+  },
+  {
+   "w": "move.",
+   "t0": 57.745,
+   "t1": 58.523,
+   "seg": "s5.2"
+  },
+  {
+   "w": "Then,",
+   "t0": 59.189,
+   "t1": 59.449,
+   "seg": "s5.3"
+  },
+  {
+   "w": "right",
+   "t0": 59.492,
+   "t1": 59.578,
+   "seg": "s5.3"
+  },
+  {
+   "w": "away,",
+   "t0": 59.751,
+   "t1": 60.241,
+   "seg": "s5.3"
+  },
+  {
+   "w": "check",
+   "t0": 60.299,
+   "t1": 60.357,
+   "seg": "s5.3"
+  },
+  {
+   "w": "the",
+   "t0": 60.443,
+   "t1": 60.53,
+   "seg": "s5.3"
+  },
+  {
+   "w": "special",
+   "t0": 60.703,
+   "t1": 60.876,
+   "seg": "s5.3"
+  },
+  {
+   "w": "rules.",
+   "t0": 60.962,
+   "t1": 61.697,
+   "seg": "s5.3"
+  },
+  {
+   "w": "Below",
+   "t0": 62.191,
+   "t1": 62.45,
+   "seg": "s5.4"
+  },
+  {
+   "w": "zero?",
+   "t0": 62.796,
+   "t1": 63.185,
+   "seg": "s5.4"
+  },
+  {
+   "w": "Set",
+   "t0": 63.678,
+   "t1": 63.765,
+   "seg": "s5.5"
+  },
+  {
+   "w": "it",
+   "t0": 63.851,
+   "t1": 63.938,
+   "seg": "s5.5"
+  },
+  {
+   "w": "to",
+   "t0": 63.981,
+   "t1": 64.024,
+   "seg": "s5.5"
+  },
+  {
+   "w": "zero.",
+   "t0": 64.111,
+   "t1": 64.846,
+   "seg": "s5.5"
+  },
+  {
+   "w": "Ten",
+   "t0": 65.339,
+   "t1": 65.426,
+   "seg": "s5.6"
+  },
+  {
+   "w": "or",
+   "t0": 65.512,
+   "t1": 65.599,
+   "seg": "s5.6"
+  },
+  {
+   "w": "more?",
+   "t0": 65.901,
+   "t1": 66.247,
+   "seg": "s5.6"
+  },
+  {
+   "w": "Set",
+   "t0": 66.741,
+   "t1": 66.827,
+   "seg": "s5.7"
+  },
+  {
+   "w": "it",
+   "t0": 66.87,
+   "t1": 66.914,
+   "seg": "s5.7"
+  },
+  {
+   "w": "to",
+   "t0": 67.0,
+   "t1": 67.086,
+   "seg": "s5.7"
+  },
+  {
+   "w": "ten,",
+   "t0": 67.173,
+   "t1": 67.649,
+   "seg": "s5.7"
+  },
+  {
+   "w": "and",
+   "t0": 67.692,
+   "t1": 67.865,
+   "seg": "s5.7"
+  },
+  {
+   "w": "stop.",
+   "t0": 67.951,
+   "t1": 68.759,
+   "seg": "s5.7"
+  },
+  {
+   "w": "When",
+   "t0": 69.237,
+   "t1": 69.266,
+   "seg": "s5.8"
+  },
+  {
+   "w": "the",
+   "t0": 69.353,
+   "t1": 69.439,
+   "seg": "s5.8"
+  },
+  {
+   "w": "loop",
+   "t0": 69.569,
+   "t1": 69.699,
+   "seg": "s5.8"
+  },
+  {
+   "w": "ends,",
+   "t0": 69.785,
+   "t1": 70.261,
+   "seg": "s5.8"
+  },
+  {
+   "w": "print",
+   "t0": 70.304,
+   "t1": 70.477,
+   "seg": "s5.8"
+  },
+  {
+   "w": "the",
+   "t0": 70.564,
+   "t1": 70.65,
+   "seg": "s5.8"
+  },
+  {
+   "w": "step.",
+   "t0": 71.039,
+   "t1": 71.472,
+   "seg": "s5.8"
+  },
+  {
+   "w": "Run",
+   "t0": 72.215,
+   "t1": 72.388,
+   "seg": "s6.1"
+  },
+  {
+   "w": "it,",
+   "t0": 72.474,
+   "t1": 72.82,
+   "seg": "s6.1"
+  },
+  {
+   "w": "and",
+   "t0": 72.907,
+   "t1": 72.993,
+   "seg": "s6.1"
+  },
+  {
+   "w": "it",
+   "t0": 73.08,
+   "t1": 73.166,
+   "seg": "s6.1"
+  },
+  {
+   "w": "prints",
+   "t0": 73.296,
+   "t1": 73.426,
+   "seg": "s6.1"
+  },
+  {
+   "w": "four.",
+   "t0": 73.512,
+   "t1": 74.247,
+   "seg": "s6.1"
+  },
+  {
+   "w": "That's",
+   "t0": 75.791,
+   "t1": 75.964,
+   "seg": "s7.1"
+  },
+  {
+   "w": "the",
+   "t0": 76.05,
+   "t1": 76.223,
+   "seg": "s7.1"
+  },
+  {
+   "w": "whole",
+   "t0": 76.353,
+   "t1": 76.482,
+   "seg": "s7.1"
+  },
+  {
+   "w": "recipe.",
+   "t0": 76.958,
+   "t1": 77.491,
+   "seg": "s7.1"
+  },
+  {
+   "w": "Pick",
+   "t0": 77.799,
+   "t1": 77.857,
+   "seg": "s7.2"
+  },
+  {
+   "w": "your",
+   "t0": 77.943,
+   "t1": 78.03,
+   "seg": "s7.2"
+  },
+  {
+   "w": "state.",
+   "t0": 78.116,
+   "t1": 78.765,
+   "seg": "s7.2"
+  },
+  {
+   "w": "Go",
+   "t0": 79.058,
+   "t1": 79.231,
+   "seg": "s7.3"
+  },
+  {
+   "w": "through",
+   "t0": 79.318,
+   "t1": 79.404,
+   "seg": "s7.3"
+  },
+  {
+   "w": "the",
+   "t0": 79.491,
+   "t1": 79.534,
+   "seg": "s7.3"
+  },
+  {
+   "w": "events",
+   "t0": 79.577,
+   "t1": 79.836,
+   "seg": "s7.3"
+  },
+  {
+   "w": "in",
+   "t0": 79.923,
+   "t1": 80.009,
+   "seg": "s7.3"
+  },
+  {
+   "w": "order.",
+   "t0": 80.096,
+   "t1": 80.745,
+   "seg": "s7.3"
+  },
+  {
+   "w": "Change",
+   "t0": 81.038,
+   "t1": 81.297,
+   "seg": "s7.4"
+  },
+  {
+   "w": "the",
+   "t0": 81.384,
+   "t1": 81.47,
+   "seg": "s7.4"
+  },
+  {
+   "w": "state",
+   "t0": 81.557,
+   "t1": 81.816,
+   "seg": "s7.4"
+  },
+  {
+   "w": "exactly",
+   "t0": 81.989,
+   "t1": 82.422,
+   "seg": "s7.4"
+  },
+  {
+   "w": "the",
+   "t0": 82.508,
+   "t1": 82.595,
+   "seg": "s7.4"
+  },
+  {
+   "w": "way",
+   "t0": 82.681,
+   "t1": 82.768,
+   "seg": "s7.4"
+  },
+  {
+   "w": "the",
+   "t0": 82.811,
+   "t1": 82.854,
+   "seg": "s7.4"
+  },
+  {
+   "w": "story",
+   "t0": 82.941,
+   "t1": 83.2,
+   "seg": "s7.4"
+  },
+  {
+   "w": "says.",
+   "t0": 83.286,
+   "t1": 84.022,
+   "seg": "s7.4"
+  },
+  {
+   "w": "Then",
+   "t0": 84.315,
+   "t1": 84.661,
+   "seg": "s7.5"
+  },
+  {
+   "w": "read",
+   "t0": 84.747,
+   "t1": 84.92,
+   "seg": "s7.5"
+  },
+  {
+   "w": "the",
+   "t0": 85.007,
+   "t1": 85.093,
+   "seg": "s7.5"
+  },
+  {
+   "w": "answer",
+   "t0": 85.18,
+   "t1": 85.439,
+   "seg": "s7.5"
+  },
+  {
+   "w": "off",
+   "t0": 85.526,
+   "t1": 85.612,
+   "seg": "s7.5"
+  },
+  {
+   "w": "the",
+   "t0": 85.699,
+   "t1": 85.785,
+   "seg": "s7.5"
+  },
+  {
+   "w": "state.",
+   "t0": 85.872,
+   "t1": 86.607,
+   "seg": "s7.5"
+  },
+  {
+   "w": "The",
+   "t0": 88.15,
+   "t1": 88.236,
+   "seg": "s8.1"
+  },
+  {
+   "w": "classic",
+   "t0": 88.323,
+   "t1": 88.755,
+   "seg": "s8.1"
+  },
+  {
+   "w": "mistake",
+   "t0": 88.885,
+   "t1": 89.188,
+   "seg": "s8.1"
+  },
+  {
+   "w": "is",
+   "t0": 89.274,
+   "t1": 89.361,
+   "seg": "s8.1"
+  },
+  {
+   "w": "checking",
+   "t0": 89.447,
+   "t1": 89.707,
+   "seg": "s8.1"
+  },
+  {
+   "w": "the",
+   "t0": 89.75,
+   "t1": 89.793,
+   "seg": "s8.1"
+  },
+  {
+   "w": "rules",
+   "t0": 89.88,
+   "t1": 90.139,
+   "seg": "s8.1"
+  },
+  {
+   "w": "at",
+   "t0": 90.182,
+   "t1": 90.226,
+   "seg": "s8.1"
+  },
+  {
+   "w": "the",
+   "t0": 90.312,
+   "t1": 90.485,
+   "seg": "s8.1"
+  },
+  {
+   "w": "end,",
+   "t0": 90.572,
+   "t1": 91.033,
+   "seg": "s8.1"
+  },
+  {
+   "w": "instead",
+   "t0": 91.148,
+   "t1": 91.264,
+   "seg": "s8.1"
+  },
+  {
+   "w": "of",
+   "t0": 91.307,
+   "t1": 91.35,
+   "seg": "s8.1"
+  },
+  {
+   "w": "after",
+   "t0": 91.436,
+   "t1": 91.782,
+   "seg": "s8.1"
+  },
+  {
+   "w": "every",
+   "t0": 91.869,
+   "t1": 92.128,
+   "seg": "s8.1"
+  },
+  {
+   "w": "move.",
+   "t0": 92.215,
+   "t1": 92.993,
+   "seg": "s8.1"
+  },
+  {
+   "w": "Add",
+   "t0": 93.33,
+   "t1": 93.503,
+   "seg": "s8.2"
+  },
+  {
+   "w": "everything",
+   "t0": 93.676,
+   "t1": 93.849,
+   "seg": "s8.2"
+  },
+  {
+   "w": "up",
+   "t0": 93.935,
+   "t1": 94.108,
+   "seg": "s8.2"
+  },
+  {
+   "w": "first,",
+   "t0": 94.324,
+   "t1": 94.627,
+   "seg": "s8.2"
+  },
+  {
+   "w": "and",
+   "t0": 94.714,
+   "t1": 94.8,
+   "seg": "s8.2"
+  },
+  {
+   "w": "you",
+   "t0": 94.843,
+   "t1": 94.886,
+   "seg": "s8.2"
+  },
+  {
+   "w": "get",
+   "t0": 95.016,
+   "t1": 95.146,
+   "seg": "s8.2"
+  },
+  {
+   "w": "two.",
+   "t0": 95.492,
+   "t1": 95.881,
+   "seg": "s8.2"
+  },
+  {
+   "w": "Two",
+   "t0": 96.174,
+   "t1": 96.347,
+   "seg": "s8.3"
+  },
+  {
+   "w": "is",
+   "t0": 96.434,
+   "t1": 96.607,
+   "seg": "s8.3"
+  },
+  {
+   "w": "inside",
+   "t0": 96.693,
+   "t1": 97.126,
+   "seg": "s8.3"
+  },
+  {
+   "w": "the",
+   "t0": 97.169,
+   "t1": 97.212,
+   "seg": "s8.3"
+  },
+  {
+   "w": "staircase,",
+   "t0": 97.299,
+   "t1": 97.947,
+   "seg": "s8.3"
+  },
+  {
+   "w": "so",
+   "t0": 97.991,
+   "t1": 98.25,
+   "seg": "s8.3"
+  },
+  {
+   "w": "nothing",
+   "t0": 98.38,
+   "t1": 98.509,
+   "seg": "s8.3"
+  },
+  {
+   "w": "gets",
+   "t0": 98.596,
+   "t1": 98.855,
+   "seg": "s8.3"
+  },
+  {
+   "w": "fixed,",
+   "t0": 99.072,
+   "t1": 99.331,
+   "seg": "s8.3"
+  },
+  {
+   "w": "and",
+   "t0": 99.374,
+   "t1": 99.547,
+   "seg": "s8.3"
+  },
+  {
+   "w": "you",
+   "t0": 99.634,
+   "t1": 99.72,
+   "seg": "s8.3"
+  },
+  {
+   "w": "print",
+   "t0": 99.85,
+   "t1": 99.98,
+   "seg": "s8.3"
+  },
+  {
+   "w": "two",
+   "t0": 100.066,
+   "t1": 100.412,
+   "seg": "s8.3"
+  },
+  {
+   "w": "instead",
+   "t0": 100.585,
+   "t1": 100.758,
+   "seg": "s8.3"
+  },
+  {
+   "w": "of",
+   "t0": 100.845,
+   "t1": 100.931,
+   "seg": "s8.3"
+  },
+  {
+   "w": "four.",
+   "t0": 101.32,
+   "t1": 101.796,
+   "seg": "s8.3"
+  },
+  {
+   "w": "Also,",
+   "t0": 102.882,
+   "t1": 103.459,
+   "seg": "s9.1"
+  },
+  {
+   "w": "check",
+   "t0": 103.517,
+   "t1": 103.574,
+   "seg": "s9.1"
+  },
+  {
+   "w": "the",
+   "t0": 103.661,
+   "t1": 103.834,
+   "seg": "s9.1"
+  },
+  {
+   "w": "speed",
+   "t0": 103.92,
+   "t1": 104.266,
+   "seg": "s9.1"
+  },
+  {
+   "w": "before",
+   "t0": 104.439,
+   "t1": 104.612,
+   "seg": "s9.1"
+  },
+  {
+   "w": "you",
+   "t0": 104.655,
+   "t1": 104.699,
+   "seg": "s9.1"
+  },
+  {
+   "w": "code.",
+   "t0": 104.785,
+   "t1": 105.52,
+   "seg": "s9.1"
+  },
+  {
+   "w": "A",
+   "t0": 105.9,
+   "t1": 105.929,
+   "seg": "s9.2"
+  },
+  {
+   "w": "thousand",
+   "t0": 105.957,
+   "t1": 106.246,
+   "seg": "s9.2"
+  },
+  {
+   "w": "events",
+   "t0": 106.332,
+   "t1": 106.678,
+   "seg": "s9.2"
+  },
+  {
+   "w": "that",
+   "t0": 106.765,
+   "t1": 106.938,
+   "seg": "s9.2"
+  },
+  {
+   "w": "each",
+   "t0": 107.024,
+   "t1": 107.197,
+   "seg": "s9.2"
+  },
+  {
+   "w": "touch",
+   "t0": 107.284,
+   "t1": 107.457,
+   "seg": "s9.2"
+  },
+  {
+   "w": "a",
+   "t0": 107.63,
+   "t1": 107.687,
+   "seg": "s9.2"
+  },
+  {
+   "w": "thousand",
+   "t0": 107.745,
+   "t1": 108.149,
+   "seg": "s9.2"
+  },
+  {
+   "w": "things",
+   "t0": 108.322,
+   "t1": 108.495,
+   "seg": "s9.2"
+  },
+  {
+   "w": "is",
+   "t0": 108.581,
+   "t1": 108.668,
+   "seg": "s9.2"
+  },
+  {
+   "w": "about",
+   "t0": 108.754,
+   "t1": 108.927,
+   "seg": "s9.2"
+  },
+  {
+   "w": "a",
+   "t0": 109.014,
+   "t1": 109.1,
+   "seg": "s9.2"
+  },
+  {
+   "w": "million",
+   "t0": 109.316,
+   "t1": 109.532,
+   "seg": "s9.2"
+  },
+  {
+   "w": "steps.",
+   "t0": 109.619,
+   "t1": 110.368,
+   "seg": "s9.2"
+  },
+  {
+   "w": "That's",
+   "t0": 110.676,
+   "t1": 110.777,
+   "seg": "s9.3"
+  },
+  {
+   "w": "fine.",
+   "t0": 110.82,
+   "t1": 111.599,
+   "seg": "s9.3"
+  },
+  {
+   "w": "A",
+   "t0": 111.935,
+   "t1": 111.978,
+   "seg": "s9.4"
+  },
+  {
+   "w": "hundred",
+   "t0": 112.022,
+   "t1": 112.281,
+   "seg": "s9.4"
+  },
+  {
+   "w": "thousand",
+   "t0": 112.368,
+   "t1": 112.8,
+   "seg": "s9.4"
+  },
+  {
+   "w": "times",
+   "t0": 112.93,
+   "t1": 113.059,
+   "seg": "s9.4"
+  },
+  {
+   "w": "a",
+   "t0": 113.146,
+   "t1": 113.232,
+   "seg": "s9.4"
+  },
+  {
+   "w": "hundred",
+   "t0": 113.276,
+   "t1": 113.578,
+   "seg": "s9.4"
+  },
+  {
+   "w": "thousand",
+   "t0": 113.665,
+   "t1": 114.097,
+   "seg": "s9.4"
+  },
+  {
+   "w": "is",
+   "t0": 114.227,
+   "t1": 114.357,
+   "seg": "s9.4"
+  },
+  {
+   "w": "ten",
+   "t0": 114.443,
+   "t1": 114.789,
+   "seg": "s9.4"
+  },
+  {
+   "w": "billion.",
+   "t0": 114.876,
+   "t1": 115.711,
+   "seg": "s9.4"
+  },
+  {
+   "w": "That's",
+   "t0": 116.02,
+   "t1": 116.336,
+   "seg": "s9.5"
+  },
+  {
+   "w": "way",
+   "t0": 116.466,
+   "t1": 116.596,
+   "seg": "s9.5"
+  },
+  {
+   "w": "too",
+   "t0": 116.726,
+   "t1": 116.855,
+   "seg": "s9.5"
+  },
+  {
+   "w": "slow.",
+   "t0": 116.942,
+   "t1": 117.72,
+   "seg": "s9.5"
+  },
+  {
+   "w": "Now",
+   "t0": 119.307,
+   "t1": 119.48,
+   "seg": "s10.1"
+  },
+  {
+   "w": "try",
+   "t0": 119.566,
+   "t1": 119.653,
+   "seg": "s10.1"
+  },
+  {
+   "w": "it",
+   "t0": 119.696,
+   "t1": 119.739,
+   "seg": "s10.1"
+  },
+  {
+   "w": "yourself",
+   "t0": 119.826,
+   "t1": 120.258,
+   "seg": "s10.1"
+  },
+  {
+   "w": "on",
+   "t0": 120.345,
+   "t1": 120.518,
+   "seg": "s10.1"
+  },
+  {
+   "w": "Lamp",
+   "t0": 120.561,
+   "t1": 120.691,
+   "seg": "s10.1"
+  },
+  {
+   "w": "Switches",
+   "t0": 120.777,
+   "t1": 121.209,
+   "seg": "s10.1"
+  },
+  {
+   "w": "and",
+   "t0": 121.296,
+   "t1": 121.382,
+   "seg": "s10.1"
+  },
+  {
+   "w": "Clerk",
+   "t0": 121.426,
+   "t1": 121.685,
+   "seg": "s10.1"
+  },
+  {
+   "w": "Queue.",
+   "t0": 121.728,
+   "t1": 122.334,
+   "seg": "s10.1"
+  }
+ ]
+}
