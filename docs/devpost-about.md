@@ -8,6 +8,13 @@ You pick one of 8 problems (Lamp Switches, Pair Budget, Clerk Queue and so on), 
 
 There are 4 lessons, one per topic, each with a text version and a short video of about 2 minutes. There are no accounts, so you can open it and start solving.
 
+## Lesson videos
+
+- [Lesson 1: Simulate it step by step](https://youtu.be/LXheqKuPA5s)
+- [Lesson 2: Try every possibility](https://youtu.be/dxzuG22Y1lg)
+- [Lesson 3: Sort first, think second](https://youtu.be/9N37E1i-Qqs)
+- [Lesson 4: Edge cases, overflow and off-by-one](https://youtu.be/9bVZXPykdKA)
+
 ## How I built it
 
 The important rule is that the AI never decides anything factual. Each problem has a reference solution, a separately written brute force, an input generator and a validator. The reference is cross-checked against the brute force on 500 generated inputs, and every generated input passes the validator. When your code fails a hidden test, the server generates lots of small random inputs, runs your code and the reference on all of them in a Docker sandbox, and takes the first input where they disagree. Then a shrinker cuts that input down while your code still fails. The median smallest breaking input in the eval is 4 tokens.
