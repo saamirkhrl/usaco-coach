@@ -100,4 +100,4 @@ Samir ticks this one himself. It is not filled in by this draft.
 
 Repo: https://github.com/saamirkhrl/usaco-coach
 Live site: not hosted yet
-Demo video: https://youtu.be/yMTWfgG86tE
+Demo video: https://youtu.be/u4YZTiBiMc0

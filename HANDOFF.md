@@ -4,7 +4,7 @@
 - ForgeHacks December 2026 entry "USACO Coach": Samir says he SUBMITTED it on Devpost (draft id 1357732). Not verified by Claude.
   Edits are allowed until Sun 2026-12-27 12:00 PM ET. Judging Dec 28 - Jan 2, winners Jan 3.
 - Public repo: https://github.com/saamirkhrl/usaco-coach (main is up to date with this folder).
-- Demo video: https://youtu.be/yMTWfgG86tE (unlisted; a 9 MB re-encode). Full-quality file: ~/Desktop/usaco-coach-demo.mp4 and video/out/.
+- Demo video: https://youtu.be/u4YZTiBiMc0 (unlisted; a 9 MB re-encode). Full-quality file: ~/Desktop/usaco-coach-demo.mp4 and video/out/.
 - No live link, by Samir's choice (needs a Docker host). Judges run it locally: `./dev.sh`, then http://localhost:5173.
 - Everything this session started is stopped: dev servers (8787/5173), keep-awake, sandbox containers, agents. Nothing runs on the box.
 - The Anthropic key is only in the gitignored `.env` (Haiku only). Repo history was scanned for it twice: 0 hits.
