@@ -9,21 +9,26 @@
 - Everything this session started is stopped: dev servers (8787/5173), keep-awake, sandbox containers, agents. Nothing runs on the box.
 - The Anthropic key is only in the gitignored `.env` (Haiku only). Repo history was scanned for it twice: 0 hits.
 
+## Round 2 (2026-12-20 night), done and merged in PR #2
+- Hint 3 fix is in (explanation + fenced code block). 119 tests pass.
+- Four lesson videos made, uploaded unlisted and linked in content/lessons/index.json:
+  L1 https://youtu.be/LXheqKuPA5s  L2 https://youtu.be/dxzuG22Y1lg  L3 https://youtu.be/9N37E1i-Qqs  L4 https://youtu.be/9bVZXPykdKA
+  Full-quality files: ~/Desktop/usaco-lesson-videos/ and video/out/lessons/.
+- Demo re-cut with the fixed hint shot: https://youtu.be/u4YZTiBiMc0 (the old upload yMTWfgG86tE is still on the channel, unlisted, unused).
+- Devpost entry edited by Claude with Samir's OK (story, new demo link, AI answer); it still shows SUBMITTED, 5/5 steps.
+  Public page: https://devpost.com/software/usaco-coach
+
 ## Unfinished
-1. Hint 3 ("Full answer") shows its code as one run-on line with real Haiku. A fix was in progress and was stopped mid-way:
-   `git stash list` -> "WIP hint3 code-format fix". It is UNTESTED and incomplete (SPEC section 9 not written, suite not run).
-   Spec for the fix: level-3 structured output gets separate `explanation` and `code` fields; the server composes
-   explanation + fenced block tagged cpp/java/python; strip model-added fences; empty or 1-line code -> fallback text.
-   To resume: `git switch -c fix/hint3-code-format && git stash pop`, finish, `cd server && .venv/bin/python -m pytest -q`, PR.
-   The uploaded video still shows the old run-on code in the hint 3 shot.
-2. Nobody but Samir has listened to the video's audio (synth score may be plain; voice is brisk).
-3. YouTube "altered or synthetic content" setting was left for Samir (the voice is an AI clone of him).
-4. Lesson videos not made (lessons are text). Bug-habit label is right 13/16 on held-out and never abstains with real Haiku.
-5. The [SAMIR: ...] spots in docs/DEVPOST.md were dropped from the pasted story, not filled in with his own words.
+1. Nobody has listened to any of the videos' audio except possibly Samir (synth score may be plain; voice is brisk).
+2. YouTube "altered or synthetic content" setting left for Samir on all six uploads (the voice is an AI clone of him).
+3. No public hosting (Samir chose to skip the live link).
+4. Bug-habit label is right 13/16 on held-out and never abstains with real Haiku. Small eval, no user study.
+5. Samir's own words were never added to the story (the [SAMIR: ...] spots were dropped).
+6. web/src/lib/fixtures.ts (mock mode only) still has videoUrl: null for lessons.
 
 ## Rules Samir set (also in SUBMISSION.md and DESIGN.md)
 Haiku only. No accounts. No face in the video. Judge-facing text must not sound AI-written and must not claim he did things
 by hand. Never submit for him. Ask before publishing anything new. App runs on the Mac; the box only renders video.
 
 ## Verify quickly
-`cd server && .venv/bin/python -m pytest -q` (111 passed at commit 213ac3d), `python content/check.py`, `python eval/run.py`.
+`cd server && .venv/bin/python -m pytest -q` (119 passed after PR #2), `python content/check.py`, `python eval/run.py`.
