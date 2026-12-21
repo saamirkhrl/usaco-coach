@@ -31,7 +31,7 @@ Good first thing to try: open Lamp Switches, paste in `eval/bugs/tuned/lamp-swit
 3. If a test fails, the judge generates lots of small random inputs with the problem's input generator and runs both your code and the reference on them. The first input where they disagree is the counterexample. The search uses a fixed seed, so the same code gives the same counterexample.
 4. A shrinker then cuts that input down (drop numbers, make numbers smaller) as long as your code still fails and the input stays valid for the problem.
 5. The page shows that input, the expected output and what your code printed.
-6. Hint 1 is a nudge, hint 2 is the first couple of steps, hint 3 is the full answer. You have to ask for them in order. Haiku writes them from the failing run.
+6. Hint 1 is a nudge, hint 2 is the first couple of steps, hint 3 is the full answer, an explanation plus a code block. You have to ask for them in order. Haiku writes them from the failing run.
 
 ```mermaid
 flowchart LR
@@ -85,7 +85,16 @@ server/.venv/bin/python eval/run.py --llm anthropic --split heldout   # needs a 
 
 The `--llm anthropic` run is capped at 40 model calls by default (`--max-calls`). Running `eval/run.py` overwrites those result files. The numbers above are from the two result files that are checked in: `eval/results.json` and `eval/results-llm.json`.
 
-Tests: `cd server && .venv/bin/python -m pytest` (111 tests, many use real Docker). `server/.venv/bin/python content/check.py` checks every problem pack.
+Tests: `cd server && .venv/bin/python -m pytest` (119 tests, many use real Docker). `server/.venv/bin/python content/check.py` checks every problem pack.
+
+## Lesson videos
+
+Each lesson page plays a short video (about 2 minutes, no face, animation built as HTML and rendered to MP4). The voice is an ElevenLabs clone of my own voice, as is the demo video's. Every code snippet shown in them was run and its output checked.
+
+- Lesson 1: https://youtu.be/LXheqKuPA5s
+- Lesson 2: https://youtu.be/dxzuG22Y1lg
+- Lesson 3: https://youtu.be/9N37E1i-Qqs
+- Lesson 4: https://youtu.be/9bVZXPykdKA
 
 ## Safety
 
@@ -102,7 +111,7 @@ Tests: `cd server && .venv/bin/python -m pytest` (111 tests, many use real Docke
 - It only handles Bronze-style problems with one correct answer. No special checkers, no interactive problems, no multiple valid outputs.
 - One overflow bug (`clerk-queue__int-time`) only breaks on big input, and its counterexample stays large (43009 tokens, down from 200001). The shrinker can't make it small without losing the bug.
 - Time-limit failures use the hidden test as is and are not shrunk.
-- The lessons are text only. Video slots exist but are empty.
+- The lesson and demo voiceovers are an AI clone of my own voice (ElevenLabs), not me recording them.
 - It isn't hosted anywhere public yet. Run it locally.
 - The site has 8 problems and 4 lessons, so it is a demo of the idea, not a full course.
 
@@ -110,7 +119,7 @@ Tests: `cd server && .venv/bin/python -m pytest` (111 tests, many use real Docke
 
 ```
 content/problems/<id>/   statement, reference solution, brute force, generator, validator, hidden tests
-content/lessons/         4 lessons (markdown)
+content/lessons/         4 lessons (markdown, each with a video link)
 server/                  FastAPI app, judge, shrinker, Docker runner, coach, tests
 sandbox/                 Dockerfile and the harness that runs inside the container
 web/                     React + TypeScript + Tailwind frontend, Monaco editor

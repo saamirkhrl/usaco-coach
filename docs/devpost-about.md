@@ -6,7 +6,7 @@ I'm a USACO Bronze student, and the worst part of practice is "wrong answer" on 
 
 You pick one of 8 problems (Lamp Switches, Pair Budget, Clerk Queue and so on), write Java, C++ or Python in the browser, and press Submit. If it fails, the site shows the smallest input it could find where your code is wrong, what the right answer is, and what yours printed. Then there is a hint ladder. Hint 1 is a nudge. Hint 2 is the first couple of steps. Hint 3 is the full answer, and you have to ask for them in order. There is also a coach chat that won't give the solution away before hint 3. It also keeps a list of your "bug habits" so you can see what you keep getting wrong.
 
-There are 4 text lessons, one per topic. There are no accounts, so judges can open it and start.
+There are 4 lessons, one per topic, each with a text version and a short video of about 2 minutes. There are no accounts, so judges can open it and start.
 
 ## How I built it
 
@@ -14,7 +14,7 @@ The important rule is that the AI never decides anything factual. Each problem h
 
 Claude Haiku (claude-haiku-5-5) only writes words. It gets the problem, your code and the failing run, and it writes the hint and picks a bug-habit label. Its output is checked before you see it. Hints 1 and 2 are screened so they can't contain the solution, and a label is only shown if Haiku is highly confident and quotes a line that is really in your code. If it isn't sure, the site shows nothing.
 
-The backend is FastAPI and SQLite, the frontend is React with the Monaco editor, and the sandbox is one Docker image with g++, a JDK and Python. The code was written by Claude Code agents that I directed. I reviewed and ran the results, and the project has 111 automated tests.
+The backend is FastAPI and SQLite, the frontend is React with the Monaco editor, and the sandbox is one Docker image with g++, a JDK and Python. The code was written by Claude Code agents that I directed. I reviewed and ran the results, and the project has 119 automated tests. The lesson videos are animations built as HTML and rendered to MP4, with the voiceover made through ElevenLabs from a clone of my own voice. Every code snippet shown in them was run and its output checked.
 
 ## Eval
 
@@ -28,14 +28,16 @@ An independent read-only review pass by a second Claude agent found that one stu
 
 While running the eval, starting the API killed a judge container that belonged to another process. The cleanup step removed every container. It now only removes ones whose owner process is dead.
 
+While the demo was being filmed, hint 3 came out of real Haiku as one run-on paragraph with the code mashed into it. Now it returns an explanation plus a proper code block.
+
 ## What I learned
 
-Real runs are a better source of truth than a model, and the model is more useful when it is given something true to talk about. Overflow bugs are the hardest to shrink, because they only show up on big numbers.
+Real runs are a better source of truth than a model, and the model is more useful when it is given something true to talk about.
 
 ## Limits
 
-The eval is small, and all the bugs were written for this project, not collected from students. The bug-habit label definitions were written after the held-out labels existed, so 13 of 16 may be optimistic. I haven't tested it with other students. It only does Bronze-style problems with one right answer. One overflow bug (clerk-queue int-time) still produces a big counterexample, 43009 tokens, because it only fails on big input. The lessons are text, with video slots still empty. It isn't hosted publicly yet.
+The eval is small, and all the bugs were written for this project, not collected from students. The bug-habit label definitions were written after the held-out labels existed, so 13 of 16 may be optimistic. I haven't tested it with other students. It only does Bronze-style problems with one right answer. One overflow bug (clerk-queue int-time) still produces a big counterexample, 43009 tokens, because it only fails on big input. The narration is an AI clone of my voice. It isn't hosted publicly yet.
 
 ## What's next
 
-Lesson videos, more problems, and putting it online so people can try it without Docker.
+More problems, and putting it online so people can try it without Docker.
