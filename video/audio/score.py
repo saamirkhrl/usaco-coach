@@ -43,11 +43,12 @@ def bar_of(t):
 
 NB = int(np.ceil(DUR / BAR))
 b_a2, b_a3, b_a4, b_a5 = (bar_of(seg_first[k]) for k in ("a2", "a3", "a4", "a5"))
+b_a3b = bar_of(seg_first["a3b"]) if "a3b" in seg_first else b_a4   # round 3: Learn chapter
 b_neg = bar_of(word_t0["negative"])
 b_b1, b_b2 = bar_of(seg_first["b1"]), bar_of(seg_first["b2"])
 b_acc = bar_of(word_t0["accepted"])
 b_b4, b_b6 = bar_of(seg_first["b4"]), bar_of(seg_first["b6"])
-SECTIONS = {"S1": b_a2, "S2": b_a3, "S3": b_a4, "S4": b_a5, "S5": b_neg, "S6": b_b1, "S7": b_b2,
+SECTIONS = {"S1": b_a2, "S2": b_a3, "S3": b_a3b, "S3b": b_a4, "S4": b_a5, "S5": b_neg, "S6": b_b1, "S7": b_b2,
             "S8": b_acc, "S9": b_b4, "S10": b_b6, "S12": NB}
 SEC_ORDER = list(SECTIONS)
 
@@ -66,6 +67,9 @@ for name in SEC_ORDER:
             L["pad"][b] = L["hat"][b] = True
         elif name == "S3":
             L["pad"][b] = L["riser"][b] = L["swell"][b] = True; chord[b] = "C"
+        elif name == "S3b":   # Learn: light groove, no kick, plucks carry it
+            for k in ("hat", "pad", "bass", "pluck"):
+                L[k][b] = True
         elif name == "S4":
             for k in ("kick", "hat", "pad", "bass"):
                 L[k][b] = True

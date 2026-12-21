@@ -6,3 +6,5 @@ audio/vo/*.wav
 audio/vo/old/
 lessons/*/audio/*.wav
 lessons/*/out/
+capture/lessons/*.jpg
+capture/lessons/**/*.jpg

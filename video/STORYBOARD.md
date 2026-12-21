@@ -29,7 +29,7 @@ and the render needs only node + Chromium + ffmpeg, which the Windows box has.
   (latin, wght, normal) into `video/film/fonts/`. Wait for `document.fonts.ready` before READY.
 - Chapter cards: one word + period, Instrument Sans 700, 230px, `#eef1f6`, letter-spacing -0.03em, centered
   on the ink background, in for 0.9-1.1 s: enter blur 14->0 + scale 1.06->1 on a spring (w 18, z 1),
-  exit short and early (0.15 s blur out). Words: "Write." "Break." "How." "Hints." "Tested."
+  exit short and early (0.15 s blur out). Words: "Learn." "Practice." "Break." "How." "Tested."
 - Logo: bronze square (52px, radius 6px) + "USACO Coach" Instrument Sans 700 64px `#eef1f6`, gap 20px.
   Matches the app's top-left mark (small bronze square + bold "USACO Coach").
 - Cursor: macOS-style white arrow with dark outline, 44px tall, only for the 3 clicks marked CLICK.
@@ -71,12 +71,30 @@ S3 Title [13-17] seg a3. NOCAP.
 - Everything blurs out (0.2 s); logo builds: bronze square springs in from scale 0 (w 16, z 0.75), the
   wordmark blur-ins 0.15 s later. Hold with drift. SFX whoosh into it, soft chime on the square.
 
-S4 Write [17-35] seg a4.
-- Chapter card "Write." at a4.at-1.0 (1.0 s). SFX whoosh.
-- learn.png card enters from below with tilt; camera frames the lesson list (fills ~75% width). On "four short
-  lessons": the 4 lesson rows get a bronze left bar (4px) one by one 0.12 s apart (overlay aligned to
-  layout rects). Floating label top-left of the card, Instrument Sans 600 44px: `{facts.lessons} lessons`.
-- On "eight original": camera glides to problems.png (second card placed right of the first, same row);
+S3b Learn [17-38] seg a3b. (round 3: the site teaches before it tests)
+- Chapter card "Learn." at a3b.at-1.0 (same chapter-card style). SFX whoosh.
+- On "It starts with lessons": learn.png card enters (as S4 used to), camera frames the lesson list (~1.55x);
+  the 4 lesson rows get the bronze left bar one by one 0.12 s apart starting on "lessons"; screen-space label
+  top-left `{facts.lessons} lessons` (the label style S4 used).
+- On "Four": zoom-through from lesson row 3 ("Sort first, think second") into capture/lesson_sorting.png
+  (the real lesson page with its embedded video player; layout.json lesson_sorting.video is the player rect),
+  same zoom-through mechanics as the Pencil Packs row. Camera frames the title + player (~1.7x), drifting.
+- On "basics:": the page gives way to a 2x2 grid of the four real lesson clips (capture/lessons/clips.json;
+  each clip 1920x900, shown at 0.5 scale = 960x450 tiles, radius 12px, 1px #2c3a58 border, gap 24px, centered
+  on ink). Under each tile a label `{lesson}  {title}`, Instrument Sans 600 26px #eef1f6, the number in bronze.
+  Blur swap from the page; camera ~0.95x so the grid fills ~90% of the width. Tiles play their frames
+  (frame = floor((t - t_basics) * 30), clamped to the clip; hold the last frame).
+- Name hits: "simulation" -> tile 1 (sim) bronze 2px ring pop; "trying" -> tile 2 (cs); "sorting" -> tile 3
+  (sort); "edge" -> tile 4 (edge). SFX pop each.
+- On "Each": camera pushes into tile 2 (cs) until it fills the frame width (~2.0x on the tile; frames are
+  full-res so it stays sharp). On "walks": camera travels to tile 1 (sim). On "common": camera travels to
+  tile 4 (edge) and drifts there until the Practice card. No cuts; neighbours show at the edges in transit.
+- Captions as usual. Lesson clips are muted; no YouTube embed in the film.
+
+S4 Practice [38-52] seg a4. (round 3: was "Write."; the lessons part moved to S3b)
+- Chapter card "Practice." at a4.at-1.0 (1.0 s). SFX whoosh.
+- problems.png card (no learn.png here any more); camera frames the problem list.
+- On "Eight original": camera frames problems.png;
   label `{facts.problems} original problems`. On "Java": label swaps (blur) to the facts.languages joined
   with "  ·  ".
 - On "Pencil Packs": the Pencil Packs row highlights (bronze 2px outline), camera pushes into it, then the
