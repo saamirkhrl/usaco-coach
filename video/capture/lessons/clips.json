@@ -1,0 +1,12 @@
+{
+  "_note": "Frames cut from the real lesson renders in video/out/lessons/ (30 fps, cropped to 1920x900 to drop the lessons' own burned-in captions). Frame 0 of every clip plays at the film time of the word 'basics:' in segment group a3b; frame i at +i/30 s; hold the last frame after the end.",
+  "fps": 30,
+  "width": 1920,
+  "height": 900,
+  "clips": [
+    {"id": "sim",  "dir": "capture/lessons/sim",  "frames": 348, "lesson": 1, "title": "Simulate it step by step", "source": "out/lessons/simulation.mp4 from 47.8 s"},
+    {"id": "cs",   "dir": "capture/lessons/cs",   "frames": 282, "lesson": 2, "title": "Try every possibility", "source": "out/lessons/complete-search.mp4 from 23.1 s"},
+    {"id": "sort", "dir": "capture/lessons/sort", "frames": 204, "lesson": 3, "title": "Sort first, think second", "source": "out/lessons/sorting.mp4 from 47.0 s"},
+    {"id": "edge", "dir": "capture/lessons/edge", "frames": 456, "lesson": 4, "title": "Edge cases, overflow and off-by-one", "source": "out/lessons/edge-cases.mp4 from 65.5 s"}
+  ]
+}

@@ -54,12 +54,13 @@ function put(el, o, b, tf, disp) {
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 
 async function main() {
-  const [facts, tl, layout, data, typeLines] = await Promise.all([
+  const [facts, tl, layout, data, typeLines, clipsJ] = await Promise.all([
     fetch('../facts.json').then((r) => r.json()),
     fetch('timeline.json').then((r) => r.json()),
     fetch('../capture/layout.json').then((r) => r.json()),
     fetch('../capture/data.json').then((r) => r.json()),
     fetch('typeLines.json').then((r) => r.json()),
+    fetch('../capture/lessons/clips.json').then((r) => r.json()),
   ]);
   const DUR = tl.duration, FPS = tl.fps;
   window.DURATION = DUR;
@@ -80,7 +81,7 @@ async function main() {
     throw new Error('word not found: ' + g + ' ' + seq.join(' '));
   }
   const T = {};
-  ['a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6'].forEach((g) => { T[g] = G(g); T[g + 'e'] = Gend(g); });
+  ['a1', 'a2', 'a3', 'a3b', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6'].forEach((g) => { T[g] = G(g); T[g + 'e'] = Gend(g); });
 
   /* ---------- scene times ---------- */
   const tSlam = 0.20;
@@ -88,14 +89,21 @@ async function main() {
   const tType = WS('a2', ['the', 'input']).t0;
   // chapters
   const CH = [
-    { word: 'Write.', t0: T.a4 - 1.0, t1: T.a4, color: C.txt },
+    { word: 'Learn.', t0: T.a3b - 1.0, t1: T.a3b, color: C.txt },
+    { word: 'Practice.', t0: T.a4 - 1.0, t1: T.a4, color: C.txt },
     { word: 'Break.', t0: T.a6 - 0.9, t1: T.a6 + 0.1, color: C.failD },
     { word: 'How.', t0: T.b1 - 0.9, t1: T.b1 + 0.1, color: C.txt },
     { word: 'Tested.', t0: T.b5 - 0.9, t1: T.b5 + 0.1, color: C.txt },
   ];
+  // S3b Learn
+  const tCardL = T.a3b - 0.1;
+  const tLessons = WS('a3b', ['lessons']).t0;
+  const tFour = WS('a3b', ['four']).t0;
+  const tBasics = WS('a3b', ['basics']).t0;
+  const tRing = [WS('a3b', ['simulation']).t0, WS('a3b', ['trying']).t0, WS('a3b', ['sorting']).t0, WS('a3b', ['edge']).t0];
+  const tEach = WS('a3b', ['each']).t0, tWalks = WS('a3b', ['walks']).t0, tCommon = WS('a3b', ['common']).t0;
   // S4
   const tCard = T.a4 - 0.1;
-  const tFour = WS('a4', ['four', 'short', 'lessons']).t0;
   const tEight = WS('a4', ['eight', 'original']).t0;
   const tJava = WS('a4', ['java']).t0;
   const pencil = WS('a4', ['pencil', 'packs']);
@@ -175,9 +183,30 @@ async function main() {
   }
 
   // region A: learn + problems/workspace
-  const cLearn = Card(0, 0, 3, 5);
+  const cLearn = Card(0, 0, 3, 5, '960px 456px');
   img('../capture/learn.png', cLearn.face, 'shot');
   const lessonBars = L.learn.lessonRows.map((r) => ov(cLearn.face, { x: r.x - 16, y: r.y + 16, w: 4, h: r.h - 32 }, { background: C.bronze, borderRadius: '2px', transformOrigin: '50% 50%' }));
+  const cLPage = Card(0, 0, 3, 5, '960px 456px');
+  img('../capture/lesson_sorting.png', cLPage.face, 'shot');
+  // lesson clip grid (2x2), world space, centered on (960,450) of the learn card area
+  const TW = 960, TH = 450, TGAP = 24, LBLH = 34, ROWP = TH + 10 + LBLH + 28;
+  const GW = 2 * TW + TGAP, GH = ROWP + TH + 10 + LBLH;
+  const GX = 960 - GW / 2, GY = 450 - GH / 2;
+  const gridEl = mk('div', 'abs', world, { left: GX + 'px', top: GY + 'px', width: GW + 'px', height: GH + 'px', display: 'none' });
+  const pending = [];
+  const tiles = clipsJ.clips.map((c, i) => {
+    const tx = (i % 2) * (TW + TGAP), ty = Math.floor(i / 2) * ROWP;
+    const wrap = mk('div', '', gridEl, { position: 'absolute', left: tx + 'px', top: ty + 'px', width: TW + 'px', height: TH + 'px' });
+    const box = mk('div', '', wrap, { position: 'absolute', left: 0, top: 0, width: TW + 'px', height: TH + 'px', borderRadius: '12px', border: '1px solid #2c3a58', overflow: 'hidden', background: '#0b0f1a' });
+    const im = mk('img', '', box, { position: 'absolute', left: 0, top: 0, width: '100%', height: '100%', display: 'block' });
+    im.decoding = 'async';
+    const ring = mk('div', '', wrap, { position: 'absolute', left: '-5px', top: '-5px', width: (TW + 10) + 'px', height: (TH + 10) + 'px', border: '2px solid ' + C.bronzeD, borderRadius: '16px', display: 'none' });
+    const lb = mk('div', '', wrap, { position: 'absolute', left: 0, top: (TH + 10) + 'px', width: TW + 'px', height: LBLH + 'px', fontWeight: 600, fontSize: '26px', lineHeight: LBLH + 'px', color: '#eef1f6', whiteSpace: 'pre' });
+    const num = mk('span', '', lb, { color: C.bronzeD }); num.textContent = String(c.lesson);
+    const ttl = mk('span', '', lb); ttl.textContent = '  ' + c.title;
+    return { c, im, ring, cur: -1, cx: GX + tx + TW / 2, cy: GY + ty + TH / 2 };
+  });
+  window.settle = () => Promise.all(pending).then(() => { pending.length = 0; });
   const cProb = Card(2100, 0, 3, 5, '960px 497px');
   img('../capture/problems.png', cProb.face, 'shot');
   const pencilOutline = ov(cProb.face, L.problems.pencilPacksRow, { border: '2px solid ' + C.bronze, borderRadius: '8px' }, 3);
@@ -362,7 +391,7 @@ async function main() {
   lbl[0].textContent = facts.problems + ' original problems';
   lbl[1].textContent = facts.lessons + ' lessons';
   lbl[2].textContent = facts.languages.join('  \u00b7  ');
-  const tLbl = [tEight, tFour, tJava, pencil.t0];
+  const tLbl = [tEight, tJava, pencil.t0];
   const panel = mk('div', '', hud, { position: 'absolute', left: '0px', top: '0px', width: '1920px', height: '1080px', display: 'none', alignItems: 'center', justifyContent: 'center' });
   const panelIn = mk('div', '', panel, { background: 'rgba(18,26,43,.9)', borderRadius: '16px', padding: '26px 48px', fontWeight: 600, fontSize: '44px', whiteSpace: 'nowrap' });
   panelIn.textContent = 'Haiku writes the words. Code runs decide.';
@@ -418,9 +447,18 @@ async function main() {
   const cx = new Track(960), cy = new Track(340), cz = new Track(Math.log(1.55));
   const CAMEV = [];
   const camTo = (t, x, y, z, sp) => CAMEV.push([t, x, y, z, sp || SP_CAM]);
+  // S3b
+  camTo(tCardL - 0.3, 960, 380, 1.45);
+  camTo(tFour - 0.55, 960, 456, 1.9);
+  camTo(tFour, 960, 450, 1.3, { w: 7, z: 1 });
+  camTo(tFour + 0.7, 960, 410, 1.7);
+  const gcy = GY + GH / 2 + 45;
+  camTo(tBasics - 0.08, 960, gcy, 0.9, SP_SNAP);
+  camTo(tEach - 0.15, tiles[1].cx, tiles[1].cy + 62, 2.0);
+  camTo(tWalks - 0.15, tiles[0].cx, tiles[0].cy + 62, 2.0);
+  camTo(tCommon - 0.15, tiles[3].cx, tiles[3].cy + 62, 2.0);
   // S4
-  camTo(tEight - 0.15, 2100 + 960, 330, 1.55);
-  camTo(tFour - 0.2, 960, 340, 1.55);
+  camTo(CH[1].t0 + 0.05, 2100 + 960, 330, 1.55, SP_SNAP);
   camTo(pencil.t0 - 0.5, 2100 + 960, 497, 1.9);
   camTo(tZT, 2100 + 960, 540, 1.15, { w: 7, z: 1 });
   const LINEC = (n) => 265.5 + 21 * (n - 8) + 30;
@@ -430,14 +468,14 @@ async function main() {
   // S5
   camTo(T.a5 - 0.45, 2100 + 1450, 385, 1.55);
   // S6
-  camTo(CH[1].t0, 430, 1300 + 235, 2.3, SP_SNAP);
+  camTo(CH[2].t0, 430, 1300 + 235, 2.3, SP_SNAP);
   camTo(tSmall - 0.1, 430, 1300 + 231, 2.3);
   camTo(tThree - 0.1, 430, 1300 + 250, 2.3);
   camTo(t3B - 0.1, 430, 1300 + 300, 2.3);
   camTo(tNeg - 0.15, 440, 1300 + 318.7, 2.2);
   camTo(tOver - 0.2, 610, 1300 + 340, 1.6);
   // S7
-  camTo(CH[2].t0, 730, DY + 300, 2.2, SP_SNAP);
+  camTo(CH[3].t0, 730, DY + 300, 2.2, SP_SNAP);
   camTo(tCorr - 0.15, 730, DY + 470, 1.55);
   camTo(tSR - 0.15, 535.5, DY + 425.5, 1.4);
   camTo(tCmp - 0.15, 710, DY + 425.5, 1.3);
@@ -471,6 +509,8 @@ async function main() {
   st.forEach((s, i) => { cue(tSq0 + 0.07 * i, 'tick'); if (s !== 'AC') cue(tSq0 + 0.07 * i, 'error'); });
   cue(T.a3 - 0.3, 'whoosh'); cue(T.a3, 'chime');
   cue(CH[0].t0, 'whoosh');
+  tRing.forEach((t) => cue(t, 'pop'));
+  cue(CH[1].t0, 'whoosh');
   for (let i = 0; i < L.type.frames; i += 2) cue(tFirst + i * dtType, 'key');
   const tClick5 = tPress5; cue(tClick5, 'click');
   cue(tNeg, 'hit');
@@ -633,11 +673,36 @@ async function main() {
     drawStats(t);
 
     /* ----- S4 / S5 : region A ----- */
+    const eCardL = stepR(t - tCardL, { w: 9, z: 1 });
+    const lOn = t >= tCardL && t < CH[1].t0 + 0.02;
+    const ztL = clamp((t - tFour) / 0.6);
+    const lrOn = lOn && t < tFour + 0.7;
+    put(cLearn.el, lrOn ? (1 - ztL) * clamp((t - tCardL) / 0.12) : 0, (1 - eCardL) * 8, cardTF(cLearn, 1 + 0.6 * easeIO(ztL), 0, 420 * (1 - eCardL), 14 * (1 - eCardL)));
+    lessonBars.forEach((b, i) => { const e = stepR(t - (tLessons + 0.12 * i), { w: 22, z: 0.8 }); put(b, clamp((t - (tLessons + 0.12 * i)) / 0.06), 0, 'scaleY(' + Math.max(0.01, e).toFixed(4) + ')'); });
+    // lesson page (zoom-through target), then the clip grid
+    const xP = clamp((t - (tBasics - 0.08)) / 0.14);
+    const lpOn = lOn && t >= tFour && t < tBasics + 0.1;
+    const sPg = Math.exp(lerp(Math.log(0.35), 0, stepR(t - tFour, { w: 8, z: 1 })));
+    put(cLPage.el, lpOn ? clamp((t - tFour) / 0.25) * (1 - xP) : 0, 10 * xP, cardTF(cLPage, sPg));
+    const vg = vis(t, tBasics - 0.04);
+    const gOn = lOn && t >= tBasics - 0.04;
+    put(gridEl, gOn ? vg.o : 0, vg.b, 'translateY(' + vg.dy.toFixed(2) + 'px)');
+    if (t >= tBasics - 0.3 && lOn) {
+      tiles.forEach((tl_, i) => {
+        const fr = clamp(Math.floor((t - tBasics) * clipsJ.fps), 0, tl_.c.frames - 1);
+        if (fr !== tl_.cur) {
+          tl_.cur = fr;
+          tl_.im.src = '../' + tl_.c.dir + '/' + String(fr).padStart(4, '0') + '.jpg';
+          pending.push(tl_.im.decode().catch(() => {}));
+        }
+        const rr = stepR(t - tRing[i], { w: 18, z: 0.8 });
+        const ro = clamp((t - tRing[i]) / 0.05) * (1 - clamp((t - tRing[i] - 1.6) / 0.4));
+        put(tl_.ring, ro, 0, 'scale(' + (1.15 - 0.15 * rr).toFixed(4) + ')');
+      });
+    }
+    // S4 problems card
     const eCard = stepR(t - tCard, { w: 9, z: 1 });
-    const aOn = t >= tCard && t < CH[1].t0 + 0.02;
-    put(cLearn.el, aOn ? clamp((t - tCard) / 0.12) : 0, (1 - eCard) * 8, cardTF(cLearn, 1, 0, 420 * (1 - eCard), 14 * (1 - eCard)));
-    // lesson bars
-    lessonBars.forEach((b, i) => { const e = stepR(t - (tFour + 0.12 * i), { w: 22, z: 0.8 }); put(b, clamp((t - (tFour + 0.12 * i)) / 0.06), 0, 'scaleY(' + Math.max(0.01, e).toFixed(4) + ')'); });
+    const aOn = t >= tCard && t < CH[2].t0 + 0.02;
     // problems card / zoom-through
     const zt = clamp((t - tZT) / 0.6);
     const pOn = aOn && t < tZT + 0.7;
@@ -646,9 +711,12 @@ async function main() {
     const vp = vis(t, pencil.t0);
     put(pencilOutline, vp.o, 0, 'none');
     // labels
-    for (let i = 0; i < 3; i++) {
-      const v = vis(t, tLbl[i], tLbl[i + 1] - 0.04);
-      put(lbl[i], t < pencil.t0 + 0.2 ? v.o : 0, v.b, 'translateY(' + v.dy.toFixed(2) + 'px)');
+    const vL = vis(t, tLessons, tFour + 0.1);
+    put(lbl[1], lOn && t < tFour + 0.3 ? vL.o : 0, vL.b, 'translateY(' + vL.dy.toFixed(2) + 'px)');
+    for (let i = 0; i < 3; i += 2) {
+      const k = i / 2;
+      const v = vis(t, tLbl[k], tLbl[k + 1] - 0.04);
+      put(lbl[i], aOn && t >= tCard && t < pencil.t0 + 0.2 ? v.o : 0, v.b, 'translateY(' + v.dy.toFixed(2) + 'px)');
     }
     // workspace card
     const wsOn = aOn && t >= tZT;
@@ -672,7 +740,7 @@ async function main() {
     cursorDraw(curWS, cWS, t, tPress5, 1.55, { x: 300, y: 240 }, { x: sb.x + sb.w / 2, y: sb.y + sb.h / 2 }, tPress5 + 0.9);
 
     /* ----- S6 : result_wa ----- */
-    const wOn = t >= CH[1].t0 && t < CH[2].t0 + 0.02;
+    const wOn = t >= CH[2].t0 && t < CH[3].t0 + 0.02;
     put(cWA.el, wOn ? 1 : 0, 0, cardTF(cWA));
     const uu = easeOut((t - (tSmall + 0.3)) / 0.35);
     put(ulShrunk, t >= tSmall + 0.3 ? 1 : 0, 0, 'scaleX(' + Math.max(0.001, uu).toFixed(4) + ')');
@@ -683,7 +751,7 @@ async function main() {
 
     /* ----- S7 / S8 diagram ----- */
     const zOut = clamp((t - (tZ0 + 0.15)) / 0.5);
-    const dOn = t >= CH[2].t0 && t < tZ0 + 0.7;
+    const dOn = t >= CH[3].t0 && t < tZ0 + 0.7;
     put(diag, dOn ? 1 - zOut : 0, 0, 'none');
     if (dOn) drawDiagram(t);
 
@@ -692,7 +760,7 @@ async function main() {
 
     /* ----- S10 progress ----- */
     const vprog = vis(t, tProg);
-    put(cProg.el, t >= tProg && t < CH[3].t0 ? vprog.o : 0, vprog.b, cardTF(cProg));
+    put(cProg.el, t >= tProg && t < CH[4].t0 ? vprog.o : 0, vprog.b, cardTF(cProg));
     put(barProg, t >= tMist ? 1 : 0, 0, 'scaleY(' + Math.max(0.01, stepR(t - tMist, { w: 22, z: 0.8 })).toFixed(4) + ')');
 
     /* ----- HUD: panel chip, captions, chapters ----- */

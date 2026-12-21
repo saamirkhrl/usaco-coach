@@ -36,6 +36,7 @@ if (rest[0] === '--cues') {
   else times = rest.map(Number);
   for (const t of times) {
     await page.evaluate((x) => window.seek(x), t);
+    await page.evaluate(() => (window.settle ? window.settle() : null));
     const name = 't' + t.toFixed(2).padStart(7, '0') + '.png';
     await page.screenshot({ path: path.join(outdir, name) });
   }

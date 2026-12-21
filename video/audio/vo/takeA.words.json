@@ -1,562 +1,757 @@
 [
  {
   "word": "Wrong",
-  "start": 0.16,
-  "end": 0.4
+  "start": 0.084,
+  "end": 0.324
  },
  {
   "word": "answer.",
-  "start": 0.48,
-  "end": 1.12
+  "start": 0.404,
+  "end": 1.044
  },
  {
   "word": "That's",
-  "start": 1.36,
-  "end": 1.6
+  "start": 1.284,
+  "end": 1.604
  },
  {
   "word": "usually",
-  "start": 1.68,
-  "end": 2.0
+  "start": 1.764,
+  "end": 2.004
  },
  {
   "word": "all",
-  "start": 2.08,
-  "end": 2.16
+  "start": 2.084,
+  "end": 2.164
  },
  {
   "word": "you",
-  "start": 2.24,
-  "end": 2.32
+  "start": 2.244,
+  "end": 2.324
  },
  {
   "word": "get.",
-  "start": 2.48,
-  "end": 2.88
+  "start": 2.484,
+  "end": 2.924
  },
  {
   "word": "I'm",
-  "start": 3.12,
-  "end": 3.2
+  "start": 3.204,
+  "end": 3.284
  },
  {
   "word": "a",
-  "start": 3.28,
-  "end": 3.36
+  "start": 3.364,
+  "end": 3.444
  },
  {
   "word": "USACO",
-  "start": 3.44,
-  "end": 4.16
+  "start": 3.524,
+  "end": 4.244
  },
  {
   "word": "Bronze",
-  "start": 4.24,
-  "end": 4.48
+  "start": 4.364,
+  "end": 4.564
  },
  {
   "word": "student,",
-  "start": 4.56,
-  "end": 5.04
+  "start": 4.644,
+  "end": 5.084
  },
  {
   "word": "and",
-  "start": 5.12,
-  "end": 5.36
+  "start": 5.204,
+  "end": 5.444
  },
  {
   "word": "I",
-  "start": 5.52,
-  "end": 5.56
+  "start": 5.684,
+  "end": 5.764
  },
  {
   "word": "kept",
-  "start": 5.6,
-  "end": 5.76
+  "start": 5.844,
+  "end": 5.924
  },
  {
   "word": "getting",
-  "start": 5.84,
-  "end": 6.08
+  "start": 6.004,
+  "end": 6.244
  },
  {
   "word": "wrong",
-  "start": 6.2,
-  "end": 6.32
+  "start": 6.364,
+  "end": 6.484
  },
  {
   "word": "answer",
-  "start": 6.48,
-  "end": 6.72
+  "start": 6.564,
+  "end": 6.884
  },
  {
   "word": "on",
-  "start": 6.8,
-  "end": 6.88
+  "start": 6.924,
+  "end": 6.964
  },
  {
   "word": "hidden",
-  "start": 7.0,
-  "end": 7.12
+  "start": 7.044,
+  "end": 7.284
  },
  {
   "word": "tests,",
-  "start": 7.2,
-  "end": 7.72
+  "start": 7.524,
+  "end": 7.844
  },
  {
   "word": "without",
-  "start": 7.76,
-  "end": 8.08
+  "start": 7.924,
+  "end": 8.244
  },
  {
   "word": "ever",
-  "start": 8.16,
-  "end": 8.4
+  "start": 8.324,
+  "end": 8.564
  },
  {
   "word": "seeing",
-  "start": 8.52,
-  "end": 8.64
+  "start": 8.684,
+  "end": 8.804
  },
  {
   "word": "the",
-  "start": 8.68,
-  "end": 8.72
+  "start": 8.844,
+  "end": 8.884
  },
  {
   "word": "input",
-  "start": 8.8,
-  "end": 9.12
+  "start": 8.964,
+  "end": 9.284
  },
  {
   "word": "that",
-  "start": 9.2,
-  "end": 9.28
+  "start": 9.364,
+  "end": 9.444
  },
  {
   "word": "broke",
-  "start": 9.333,
-  "end": 9.44
+  "start": 9.497,
+  "end": 9.604
  },
  {
   "word": "my",
-  "start": 9.52,
-  "end": 9.6
+  "start": 9.684,
+  "end": 9.764
  },
  {
   "word": "code.",
-  "start": 9.68,
-  "end": 10.32
+  "start": 9.844,
+  "end": 10.644
  },
  {
   "word": "So",
-  "start": 10.52,
-  "end": 10.72
+  "start": 10.724,
+  "end": 11.044
  },
  {
   "word": "I",
-  "start": 10.88,
-  "end": 10.96
+  "start": 11.284,
+  "end": 11.364
  },
  {
   "word": "built",
-  "start": 11.04,
-  "end": 11.12
+  "start": 11.444,
+  "end": 11.524
  },
  {
   "word": "USACO",
-  "start": 11.2,
-  "end": 11.84
+  "start": 11.604,
+  "end": 12.164
  },
  {
   "word": "Coach.",
-  "start": 11.92,
-  "end": 12.48
+  "start": 12.244,
+  "end": 12.964
  },
  {
   "word": "It",
-  "start": 12.52,
-  "end": 12.56
+  "start": 13.044,
+  "end": 13.124
  },
  {
-  "word": "has",
-  "start": 12.64,
-  "end": 12.88
- },
- {
-  "word": "eight",
-  "start": 12.96,
-  "end": 13.04
- },
- {
-  "word": "original",
-  "start": 13.12,
-  "end": 13.52
- },
- {
-  "word": "Bronze",
-  "start": 13.6,
-  "end": 13.84
- },
- {
-  "word": "problems",
-  "start": 13.92,
-  "end": 14.4
- },
- {
-  "word": "and",
-  "start": 14.52,
-  "end": 14.64
- },
- {
-  "word": "four",
-  "start": 14.72,
-  "end": 14.8
- },
- {
-  "word": "short",
-  "start": 14.96,
-  "end": 15.12
- },
- {
-  "word": "lessons,",
-  "start": 15.2,
-  "end": 15.76
- },
- {
-  "word": "and",
-  "start": 15.84,
-  "end": 16.0
- },
- {
-  "word": "you",
-  "start": 16.08,
-  "end": 16.16
- },
- {
-  "word": "can",
-  "start": 16.24,
-  "end": 16.32
- },
- {
-  "word": "code",
-  "start": 16.4,
-  "end": 16.48
- },
- {
-  "word": "in",
-  "start": 16.56,
-  "end": 16.64
- },
- {
-  "word": "Java,",
-  "start": 16.72,
-  "end": 17.28
- },
- {
-  "word": "C",
-  "start": 17.36,
-  "end": 17.44
- },
- {
-  "word": "plus",
-  "start": 17.56,
-  "end": 17.68
- },
- {
-  "word": "plus,",
-  "start": 17.84,
-  "end": 18.08
- },
- {
-  "word": "or",
-  "start": 18.12,
-  "end": 18.16
- },
- {
-  "word": "Python.",
-  "start": 18.32,
-  "end": 19.04
- },
- {
-  "word": "This",
-  "start": 19.12,
-  "end": 19.2
- },
- {
-  "word": "one's",
-  "start": 19.28,
-  "end": 19.44
- },
- {
-  "word": "called",
-  "start": 19.56,
-  "end": 19.68
- },
- {
-  "word": "Pencil",
-  "start": 19.76,
-  "end": 20.0
- },
- {
-  "word": "Packs.",
-  "start": 20.08,
-  "end": 20.8
- },
- {
-  "word": "Here's",
-  "start": 20.88,
-  "end": 21.0
- },
- {
-  "word": "a",
-  "start": 21.04,
-  "end": 21.12
- },
- {
-  "word": "first",
-  "start": 21.24,
-  "end": 21.36
- },
- {
-  "word": "try,",
-  "start": 21.52,
-  "end": 21.84
+  "word": "starts",
+  "start": 13.284,
+  "end": 13.444
  },
  {
   "word": "with",
-  "start": 21.96,
-  "end": 22.08
+  "start": 13.524,
+  "end": 13.604
  },
  {
-  "word": "a",
-  "start": 22.16,
-  "end": 22.24
+  "word": "lessons.",
+  "start": 13.684,
+  "end": 14.484
  },
  {
-  "word": "classic",
-  "start": 22.32,
-  "end": 22.72
+  "word": "Four",
+  "start": 14.604,
+  "end": 14.724
  },
  {
-  "word": "mistake",
-  "start": 22.8,
-  "end": 23.12
+  "word": "short",
+  "start": 14.804,
+  "end": 14.964
  },
  {
-  "word": "in",
-  "start": 23.2,
-  "end": 23.28
+  "word": "videos",
+  "start": 15.044,
+  "end": 15.444
  },
  {
-  "word": "it.",
-  "start": 23.36,
-  "end": 23.76
- },
- {
-  "word": "And",
-  "start": 23.96,
-  "end": 24.16
- },
- {
-  "word": "submit.",
-  "start": 24.24,
-  "end": 24.72
- },
- {
-  "word": "Wrong",
-  "start": 25.2,
-  "end": 25.44
- },
- {
-  "word": "answer",
-  "start": 25.52,
-  "end": 25.76
- },
- {
-  "word": "again.",
-  "start": 26.0,
-  "end": 26.56
- },
- {
-  "word": "But",
-  "start": 26.64,
-  "end": 26.72
- },
- {
-  "word": "this",
-  "start": 26.84,
-  "end": 26.96
- },
- {
-  "word": "time",
-  "start": 27.08,
-  "end": 27.2
- },
- {
-  "word": "it",
-  "start": 27.28,
-  "end": 27.44
- },
- {
-  "word": "shows",
-  "start": 27.56,
-  "end": 27.68
- },
- {
-  "word": "me",
-  "start": 27.72,
-  "end": 27.76
+  "word": "cover",
+  "start": 15.524,
+  "end": 15.684
  },
  {
   "word": "the",
-  "start": 27.84,
-  "end": 28.0
+  "start": 15.764,
+  "end": 15.844
  },
  {
-  "word": "smallest",
-  "start": 28.08,
-  "end": 28.48
+  "word": "Bronze",
+  "start": 15.964,
+  "end": 16.164
  },
  {
-  "word": "input",
-  "start": 28.56,
-  "end": 28.88
+  "word": "basics:",
+  "start": 16.244,
+  "end": 16.964
+ },
+ {
+  "word": "simulation,",
+  "start": 17.284,
+  "end": 17.844
+ },
+ {
+  "word": "trying",
+  "start": 18.004,
+  "end": 18.164
+ },
+ {
+  "word": "every",
+  "start": 18.284,
+  "end": 18.404
+ },
+ {
+  "word": "possibility,",
+  "start": 18.524,
+  "end": 19.364
+ },
+ {
+  "word": "sorting,",
+  "start": 19.444,
+  "end": 19.977
+ },
+ {
+  "word": "and",
+  "start": 20.031,
+  "end": 20.084
+ },
+ {
+  "word": "the",
+  "start": 20.164,
+  "end": 20.244
+ },
+ {
+  "word": "edge",
+  "start": 20.324,
+  "end": 20.404
+ },
+ {
+  "word": "cases",
+  "start": 20.484,
+  "end": 20.804
  },
  {
   "word": "that",
-  "start": 28.96,
-  "end": 29.04
+  "start": 20.884,
+  "end": 21.044
  },
  {
-  "word": "breaks",
-  "start": 29.12,
-  "end": 29.28
+  "word": "bite.",
+  "start": 21.204,
+  "end": 21.764
  },
  {
-  "word": "my",
-  "start": 29.36,
-  "end": 29.44
- },
- {
-  "word": "code.",
-  "start": 29.52,
-  "end": 30.16
- },
- {
-  "word": "Three",
-  "start": 30.28,
-  "end": 30.4
- },
- {
-  "word": "students,",
-  "start": 30.48,
-  "end": 31.2
- },
- {
-  "word": "almost",
-  "start": 31.36,
-  "end": 31.52
- },
- {
-  "word": "a",
-  "start": 31.6,
-  "end": 31.72
- },
- {
-  "word": "billion",
-  "start": 31.84,
-  "end": 32.16
- },
- {
-  "word": "pencils",
-  "start": 32.24,
-  "end": 32.64
- },
- {
-  "word": "each.",
-  "start": 32.8,
-  "end": 33.28
- },
- {
-  "word": "That's",
-  "start": 33.36,
-  "end": 33.48
- },
- {
-  "word": "about",
-  "start": 33.52,
-  "end": 33.84
- },
- {
-  "word": "three",
-  "start": 33.92,
-  "end": 34.08
- },
- {
-  "word": "billion",
-  "start": 34.32,
-  "end": 34.72
- },
- {
-  "word": "pencils.",
-  "start": 34.8,
-  "end": 35.6
- },
- {
-  "word": "My",
-  "start": 35.68,
-  "end": 35.76
- },
- {
-  "word": "code",
-  "start": 35.88,
-  "end": 36.0
- },
- {
-  "word": "says",
-  "start": 36.08,
-  "end": 36.32
- },
- {
-  "word": "negative",
-  "start": 36.4,
-  "end": 36.72
+  "word": "Each",
+  "start": 21.844,
+  "end": 22.004
  },
  {
   "word": "one",
-  "start": 36.8,
-  "end": 36.88
+  "start": 22.084,
+  "end": 22.244
  },
  {
-  "word": "point",
-  "start": 37.04,
-  "end": 37.28
+  "word": "works",
+  "start": 22.324,
+  "end": 22.484
+ },
+ {
+  "word": "a",
+  "start": 22.564,
+  "end": 22.644
+ },
+ {
+  "word": "small",
+  "start": 22.764,
+  "end": 22.884
+ },
+ {
+  "word": "example",
+  "start": 23.084,
+  "end": 23.284
+ },
+ {
+  "word": "by",
+  "start": 23.364,
+  "end": 23.524
+ },
+ {
+  "word": "hand,",
+  "start": 23.684,
+  "end": 24.004
+ },
+ {
+  "word": "walks",
+  "start": 24.084,
+  "end": 24.324
+ },
+ {
+  "word": "through",
+  "start": 24.404,
+  "end": 24.484
+ },
+ {
+  "word": "the",
+  "start": 24.524,
+  "end": 24.564
+ },
+ {
+  "word": "code",
+  "start": 24.644,
+  "end": 24.884
+ },
+ {
+  "word": "line",
+  "start": 24.964,
+  "end": 25.204
+ },
+ {
+  "word": "by",
+  "start": 25.284,
+  "end": 25.364
+ },
+ {
+  "word": "line,",
+  "start": 25.444,
+  "end": 25.897
+ },
+ {
+  "word": "and",
+  "start": 25.951,
+  "end": 26.004
+ },
+ {
+  "word": "shows",
+  "start": 26.084,
+  "end": 26.164
+ },
+ {
+  "word": "a",
+  "start": 26.244,
+  "end": 26.324
+ },
+ {
+  "word": "common",
+  "start": 26.444,
+  "end": 26.564
+ },
+ {
+  "word": "mistake,",
+  "start": 26.644,
+  "end": 27.177
+ },
+ {
+  "word": "and",
+  "start": 27.231,
+  "end": 27.284
+ },
+ {
+  "word": "what",
+  "start": 27.324,
+  "end": 27.364
+ },
+ {
+  "word": "it",
+  "start": 27.444,
+  "end": 27.524
+ },
+ {
+  "word": "prints.",
+  "start": 27.604,
+  "end": 28.404
+ },
+ {
+  "word": "Then",
+  "start": 28.484,
+  "end": 28.804
+ },
+ {
+  "word": "you",
+  "start": 28.884,
+  "end": 28.964
+ },
+ {
+  "word": "practice.",
+  "start": 29.204,
+  "end": 29.764
+ },
+ {
+  "word": "Eight",
+  "start": 29.884,
+  "end": 30.004
+ },
+ {
+  "word": "original",
+  "start": 30.244,
+  "end": 30.484
+ },
+ {
+  "word": "Bronze",
+  "start": 30.564,
+  "end": 30.804
+ },
+ {
+  "word": "problems,",
+  "start": 30.884,
+  "end": 31.444
+ },
+ {
+  "word": "in",
+  "start": 31.524,
+  "end": 31.604
+ },
+ {
+  "word": "Java,",
+  "start": 31.684,
+  "end": 32.164
+ },
+ {
+  "word": "C",
+  "start": 32.244,
+  "end": 32.324
+ },
+ {
+  "word": "plus",
+  "start": 32.444,
+  "end": 32.564
+ },
+ {
+  "word": "plus,",
+  "start": 32.724,
+  "end": 32.964
+ },
+ {
+  "word": "or",
+  "start": 33.004,
+  "end": 33.044
+ },
+ {
+  "word": "Python.",
+  "start": 33.124,
+  "end": 33.844
+ },
+ {
+  "word": "This",
+  "start": 33.924,
+  "end": 34.004
+ },
+ {
+  "word": "one's",
+  "start": 34.084,
+  "end": 34.244
+ },
+ {
+  "word": "called",
+  "start": 34.324,
+  "end": 34.484
+ },
+ {
+  "word": "Pencil",
+  "start": 34.564,
+  "end": 34.804
+ },
+ {
+  "word": "Packs.",
+  "start": 34.884,
+  "end": 35.524
+ },
+ {
+  "word": "Here's",
+  "start": 35.564,
+  "end": 35.684
+ },
+ {
+  "word": "a",
+  "start": 35.764,
+  "end": 35.844
+ },
+ {
+  "word": "first",
+  "start": 35.964,
+  "end": 36.084
+ },
+ {
+  "word": "try,",
+  "start": 36.244,
+  "end": 36.564
+ },
+ {
+  "word": "with",
+  "start": 36.684,
+  "end": 36.804
+ },
+ {
+  "word": "a",
+  "start": 36.884,
+  "end": 36.964
+ },
+ {
+  "word": "classic",
+  "start": 37.044,
+  "end": 37.364
+ },
+ {
+  "word": "mistake",
+  "start": 37.444,
+  "end": 37.764
+ },
+ {
+  "word": "in",
+  "start": 37.844,
+  "end": 37.924
+ },
+ {
+  "word": "it.",
+  "start": 37.964,
+  "end": 38.404
+ },
+ {
+  "word": "And",
+  "start": 38.564,
+  "end": 38.724
+ },
+ {
+  "word": "submit.",
+  "start": 38.804,
+  "end": 39.284
+ },
+ {
+  "word": "Wrong",
+  "start": 39.764,
+  "end": 40.004
+ },
+ {
+  "word": "answer",
+  "start": 40.084,
+  "end": 40.324
+ },
+ {
+  "word": "again.",
+  "start": 40.524,
+  "end": 40.804
+ },
+ {
+  "word": "But",
+  "start": 41.124,
+  "end": 41.284
+ },
+ {
+  "word": "this",
+  "start": 41.364,
+  "end": 41.524
+ },
+ {
+  "word": "time",
+  "start": 41.604,
+  "end": 41.844
+ },
+ {
+  "word": "it",
+  "start": 41.924,
+  "end": 42.004
+ },
+ {
+  "word": "shows",
+  "start": 42.124,
+  "end": 42.244
+ },
+ {
+  "word": "me",
+  "start": 42.324,
+  "end": 42.364
+ },
+ {
+  "word": "the",
+  "start": 42.404,
+  "end": 42.564
+ },
+ {
+  "word": "smallest",
+  "start": 42.644,
+  "end": 43.044
+ },
+ {
+  "word": "input",
+  "start": 43.124,
+  "end": 43.444
+ },
+ {
+  "word": "that",
+  "start": 43.484,
+  "end": 43.524
+ },
+ {
+  "word": "breaks",
+  "start": 43.604,
+  "end": 43.884
+ },
+ {
+  "word": "my",
+  "start": 43.924,
+  "end": 44.004
+ },
+ {
+  "word": "code.",
+  "start": 44.084,
+  "end": 44.724
+ },
+ {
+  "word": "Three",
+  "start": 44.844,
+  "end": 44.964
+ },
+ {
+  "word": "students,",
+  "start": 45.044,
+  "end": 45.684
+ },
+ {
+  "word": "almost",
+  "start": 45.844,
+  "end": 46.004
+ },
+ {
+  "word": "a",
+  "start": 46.084,
+  "end": 46.204
+ },
+ {
+  "word": "billion",
+  "start": 46.324,
+  "end": 46.644
+ },
+ {
+  "word": "pencils",
+  "start": 46.724,
+  "end": 47.044
+ },
+ {
+  "word": "each.",
+  "start": 47.124,
+  "end": 47.684
+ },
+ {
+  "word": "That's",
+  "start": 47.764,
+  "end": 47.884
+ },
+ {
+  "word": "about",
+  "start": 47.924,
+  "end": 48.164
  },
  {
   "word": "three",
-  "start": 37.36,
-  "end": 37.44
+  "start": 48.324,
+  "end": 48.564
+ },
+ {
+  "word": "billion",
+  "start": 48.804,
+  "end": 49.124
+ },
+ {
+  "word": "pencils.",
+  "start": 49.204,
+  "end": 50.004
+ },
+ {
+  "word": "My",
+  "start": 50.084,
+  "end": 50.164
+ },
+ {
+  "word": "code",
+  "start": 50.284,
+  "end": 50.404
+ },
+ {
+  "word": "says",
+  "start": 50.484,
+  "end": 50.724
+ },
+ {
+  "word": "negative",
+  "start": 50.804,
+  "end": 51.124
+ },
+ {
+  "word": "one",
+  "start": 51.204,
+  "end": 51.284
+ },
+ {
+  "word": "point",
+  "start": 51.444,
+  "end": 51.604
+ },
+ {
+  "word": "three",
+  "start": 51.764,
+  "end": 51.924
  },
  {
   "word": "billion.",
-  "start": 37.6,
-  "end": 38.16
+  "start": 52.004,
+  "end": 52.644
  },
  {
   "word": "So",
-  "start": 38.28,
-  "end": 38.4
+  "start": 52.724,
+  "end": 52.964
  },
  {
   "word": "something",
-  "start": 38.64,
-  "end": 38.96
+  "start": 53.204,
+  "end": 53.524
  },
  {
   "word": "overflowed.",
-  "start": 39.04,
-  "end": 39.84
+  "start": 53.604,
+  "end": 54.484
  }
 ]

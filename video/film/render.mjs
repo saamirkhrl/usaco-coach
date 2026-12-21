@@ -43,6 +43,7 @@ ff.stdin.on('error', () => {});
 
 async function shot(f) {
   await page.evaluate((t) => window.seek(t), f / fps);
+  await page.evaluate(() => (window.settle ? window.settle() : null));
   return page.screenshot({ type: 'jpeg', quality: 92 });
 }
 const t0 = Date.now();
